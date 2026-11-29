@@ -16,7 +16,7 @@ Rappels (le RUNBOOK fait foi en cas d'écart) :
 - Ton humain : une scène de vie, test « je me sens concerné », zéro jargon en couverture, un style d'accroche différent par contenu (docs/STRATEGIE.md). Dernière slide : le numéro exact de l'erreur du guide (state/guide-erreurs.json).
 - Images IA (scénario Make 8230680) : une couverture sur deux avec le protagoniste, généré à partir de kit/assets/protagonist/ref-sweat-noir.jpg et jamais modifié ; l'autre couverture est une scène IA neuve sans personnage, dans le même style (couverture graphique en repli seulement) ; budgets du RUNBOOK ; repli sur une image du catalogue si budget, Make ou Cloudinary l'empêchent.
 - Programmation directe dans Buffer avec create_post et le tag auto-valorislab, au moins 48 h à l'avance, dans les limites du plan gratuit Buffer (10 posts programmés par réseau). Le scénario Make « Social Publisher » n'est pas utilisé.
-- Facebook : une image unique d'accroche (fb-01.jpg), publication automatique. Instagram et TikTok : carrousel en mode notification (rappel Buffer, Laurent publie lui-même pour ajouter la musique), jamais en automatique.
+- Facebook : le même carrousel multi-images qu'Instagram (toutes les slides, depuis le 23/11/2026), publication automatique. Instagram et TikTok : carrousel en mode notification (rappel Buffer, Laurent publie lui-même pour ajouter la musique), jamais en automatique.
 - MODE TEST : brouillons Buffer uniquement, aucun post programmé ni publié. MODE LIVE : programmation sans validation préalable (fenêtre de veto de 48 h de Laurent).
 - Si les outils Buffer ou Make ne sont pas disponibles dans la session : ne rien simuler, répondre « INTERVENTION REQUISE : connecteur Buffer/Make absent de la routine ».
 
