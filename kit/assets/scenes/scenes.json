@@ -740,5 +740,20 @@
   "style": "v7-moderne-selfie",
   "face": true,
   "reference": "kit/assets/protagonist/ref-sweat-noir.jpg"
+ },
+ "ia-cover-tirelire-noel-v7": {
+  "file": "ia-cover-tirelire-noel-v7.jpg",
+  "role": "cover",
+  "place": "top",
+  "logo": false,
+  "focus": "50% 60%",
+  "mood": "tirelire blanche, carnet et café sur bois miel, sapin de Noël (épargne, fin d'année)",
+  "pillars": [
+   "belgique",
+   "mecanisme"
+  ],
+  "source": "ia",
+  "style": "v7-moderne-scene",
+  "created": "2026-11-29"
  }
 }

@@ -26,7 +26,8 @@ Référence unique `kit/assets/protagonist/ref-sweat-noir.jpg` (voir `kit/assets
 
 ## Couverture
 - **Photo façon selfie** du protagoniste (une couverture sur deux) : gros plan face caméra, mur clair en haut pour le titre, expression vivante (sourcil levé, main levée, sourire stupéfait). Image IA neuve via Make avec `reference_url` (RUNBOOK, étape 5), style `v7-moderne-selfie`. Bulle de message (`visual.bubble`), mention fictive (`subtitle` → pastille), chiffre clé (`number`) au-dessus du titre.
-- **Couverture graphique** (l'autre sur deux) : titre-mythe entre « », tuiles du format (`visual.tiles`), tampon « VERDICT ? » (`visual.stamp`).
+- **Couverture scène** (l'autre sur deux, règle de Laurent du 29/11/2026) : image IA neuve sans personnage, même univers que les selfies (lumière du matin, crème, bois miel, vert sauge), 2 ou 3 objets du quotidien qui racontent le sujet, mur crème uni dans les 40 % supérieurs pour le titre (RUNBOOK, étape 5).
+- **Couverture graphique** (repli seulement) : titre-mythe entre « », tuiles du format (`visual.tiles`), tampon « VERDICT ? » (`visual.stamp`).
 
 ## Dernière slide
 - Photo lumineuse du protagoniste (`cta_photo`, différente de la couverture), titre « C'est l'une des 20 erreurs *du guide.* » (« l'erreur n° X » dès que la liste numérotée est fournie), bandeau sombre en bas : « Guide gratuit | LIEN EN BIO », phrase, « valorislab.be · Contenu éducatif, pas un conseil financier ».
