@@ -569,16 +569,13 @@
      "id": "6b094585658222306cf9791f",
      "dueAt": "2026-11-30T09:34:00+01:00"
     },
-    "instagram": {
-     "id": "6b094594062ed764a8fc4fb9",
-     "dueAt": "2026-12-01T19:26:00+01:00"
-    },
     "facebook": {
      "id": "6b0945a1e94385a8fd8bfb7c",
      "dueAt": "2026-12-02T09:54:00+01:00"
     }
    },
-   "requeued_from": "2026-11-16-empoisonnement-adresse"
+   "requeued_from": "2026-11-16-empoisonnement-adresse",
+   "note": "Publié sur TikTok (28/11) et Facebook (29/11) ; post Instagram introuvable dans Buffer au 04/12/2026 (supprimé)"
   },
   {
    "id": "2026-11-30-episode-prime-fin-annee",
@@ -601,17 +598,11 @@
    "buffer": {
     "instagram": {
      "id": "6b0945b1658222306cf98752",
-     "dueAt": "2026-12-02T18:06:00+01:00"
-    },
-    "facebook": {
-     "id": "6b0945be1fd46e62e72ac6ac",
-     "dueAt": "2026-12-03T09:26:00+01:00"
-    },
-    "tiktok": {
-     "id": "6b0945cc049983dcfba330bd",
-     "dueAt": "2026-12-05T08:36:00+01:00"
+     "dueAt": "2026-12-02T18:06:00+01:00",
+     "status": "sent"
     }
-   }
+   },
+   "note": "Publié sur Instagram (rappel, 02/12) ; posts Facebook et TikTok introuvables dans Buffer au 04/12/2026 (supprimés avant publication)"
   },
   {
    "id": "2026-11-30-dossier-epargne-pension",
@@ -631,21 +622,9 @@
    "hook_style": "personnage",
    "bg": "champagne",
    "cover": "dossier",
-   "buffer": {
-    "instagram": {
-     "id": "6b0945de776ce21276ff89be",
-     "dueAt": "2026-12-03T10:51:00+01:00"
-    },
-    "facebook": {
-     "id": "6b0945ee1fd46e62e72ad278",
-     "dueAt": "2026-12-04T08:45:00+01:00"
-    },
-    "tiktok": {
-     "id": "6b0945fe776ce21276ff9a95",
-     "dueAt": "2026-12-06T09:41:00+01:00"
-    }
-   },
-   "requeued_from": "2026-11-23-epargne-pension-plafond"
+   "requeued_from": "2026-11-23-epargne-pension-plafond",
+   "note": "Posts IG/FB/TikTok W49 introuvables dans Buffer au 04/12/2026 (supprimés avant publication) ; repris en W50 sous 2026-12-07-dossier-epargne-pension",
+   "requeued": true
   },
   {
    "id": "2026-11-16-empoisonnement-adresse",
@@ -659,6 +638,97 @@
    ],
    "requeued": true,
    "requeued_as": "2026-11-30-adresse-crypto-historique"
+  },
+  {
+   "id": "2026-12-07-dossier-epargne-pension",
+   "date": "2026-12-07",
+   "source": "auto",
+   "pillar": "fiscalite",
+   "theme": "bourse",
+   "format": "F3",
+   "topic": "Dossier n° 01 : Julie, 41 ans (cas fictif), plafond supérieur d'épargne-pension, combien verser avant le 31/12 ? 1 050 € = 315 €, 1 100 € = 275 €, 1 350 € = 337,50 € (revenus 2026, Wikifin) ; reprise de 2026-11-30-dossier-epargne-pension (posts W49 supprimés avant publication), couverture scène IA",
+   "keywords": [
+    "épargne-pension",
+    "plafond",
+    "réduction d'impôt",
+    "31 décembre",
+    "revenus 2026"
+   ],
+   "buffer": {
+    "tiktok": {
+     "id": "6b127f8be76b3bcd56c82b93",
+     "dueAt": "2026-12-07T09:34:00+01:00"
+    },
+    "instagram": {
+     "id": "6b127f9c4176f049f217611f",
+     "dueAt": "2026-12-08T19:26:00+01:00"
+    },
+    "facebook": {
+     "id": "6b127fabf7e4c2b6c303d753",
+     "dueAt": "2026-12-09T09:54:00+01:00"
+    }
+   },
+   "requeued": true
+  },
+  {
+   "id": "2026-12-07-episode-abonnements-oublies",
+   "date": "2026-12-07",
+   "source": "auto",
+   "pillar": "budget",
+   "theme": "budget",
+   "format": "F8",
+   "topic": "Épisode 2 : il découvre 3 abonnements qu'il n'ouvre plus (12,99 + 9,99 + 7,99 = 30,97 € par mois, fictif), remet à plus tard ; 371,64 € par an, 1 858,20 € en 5 ans ; réflexe : 10 minutes par mois pour relire ses prélèvements",
+   "keywords": [
+    "abonnements",
+    "budget",
+    "prélèvements",
+    "relevé bancaire",
+    "résilier"
+   ],
+   "buffer": {
+    "instagram": {
+     "id": "6b127fb9ff444ce6affcfdcd",
+     "dueAt": "2026-12-09T18:06:00+01:00"
+    },
+    "facebook": {
+     "id": "6b127fc6f7e4c2b6c303e111",
+     "dueAt": "2026-12-10T09:26:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b127fd34176f049f217712d",
+     "dueAt": "2026-12-12T08:36:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-07-mythe-rendement-garanti",
+   "date": "2026-12-07",
+   "source": "auto",
+   "pillar": "arnaque",
+   "theme": "arnaque",
+   "format": "F2",
+   "topic": "Tribunal du mythe : « 1 % par semaine, garanti, c'est raisonnable » ; verdict FAUX : 1,01^52 = +67,8 % par an (1 000 € → 1 677,69 €, 13 290,99 € en 5 ans), rendement élevé et garanti = signal de fraude (Wikifin)",
+   "keywords": [
+    "rendement garanti",
+    "arnaque crypto",
+    "1 % par semaine",
+    "FSMA",
+    "fraude à l'investissement"
+   ],
+   "buffer": {
+    "instagram": {
+     "id": "6b127fe2e76b3bcd56c845cd",
+     "dueAt": "2026-12-10T10:51:00+01:00"
+    },
+    "facebook": {
+     "id": "6b127fef4176f049f2178038",
+     "dueAt": "2026-12-11T08:45:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b127ffb4176f049f2178767",
+     "dueAt": "2026-12-13T09:41:00+01:00"
+    }
+   }
   }
  ],
  "ai_decors": [
@@ -1014,6 +1084,33 @@
    "content_id": "ia-cover-test-scene-v7",
    "reference": false,
    "note": "test couverture scène v7 sans personnage (option A, demande de Laurent)"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "ia-cover-dossier-epargne-pension-v7",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "2026-12-07-dossier-epargne-pension",
+   "reference": false,
+   "note": "couverture scène v7 sans personnage"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "ia-cover-episode-abonnements-v7",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "2026-12-07-episode-abonnements-oublies",
+   "reference": true,
+   "note": "couverture selfie v7"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "ia-cover-rendement-garanti-v7",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "2026-12-07-mythe-rendement-garanti",
+   "reference": false,
+   "note": "couverture scène v7 sans personnage"
   }
  ]
 }
