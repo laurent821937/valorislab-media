@@ -1,0 +1,188 @@
+{
+ "id": "2026-12-07-episode-abonnements-oublies",
+ "date": "2026-12-07",
+ "charte": "v7",
+ "format": "F8",
+ "tag": "Épisode 2",
+ "bg": "light",
+ "theme": "budget",
+ "pillar": "budget",
+ "topic": "Épisode 2 : il découvre 3 abonnements qu'il n'ouvre plus (12,99 + 9,99 + 7,99 = 30,97 € par mois, fictif), remet à plus tard ; 371,64 € par an, 1 858,20 € en 5 ans ; réflexe : 10 minutes par mois pour relire ses prélèvements",
+ "keywords": [
+  "abonnements",
+  "budget",
+  "prélèvements",
+  "relevé bancaire",
+  "résilier"
+ ],
+ "seo": {
+  "keyword": "abonnements",
+  "secondary": [
+   "budget",
+   "relevé bancaire"
+  ],
+  "cluster": "epargne-belgique"
+ },
+ "guide_error": {
+  "chapter": "bonus_finances",
+  "n": 1,
+  "title": "Budget et flux d'argent"
+ },
+ "kicker": "Budget",
+ "hook_style": "chiffre-choc",
+ "cta_photo": "ia-cta-guide-v7b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "31 € par mois. *Pour 3 applis oubliées.*",
+   "subtitle": "Histoire fictive",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-cover-episode-abonnements-v7",
+    "pos": "50% 50%"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La situation",
+   "icon": "1",
+   "title": "Ses abonnements : *dimanche, il vérifie.*",
+   "receipt": {
+    "title": "Prélèvements du mois",
+    "rows": [
+     [
+      "Streaming vidéo",
+      "12,99 €"
+     ],
+     [
+      "Appli de sport",
+      "9,99 €"
+     ],
+     [
+      "Stockage photos",
+      "7,99 €"
+     ]
+    ],
+    "total": [
+     "Par mois",
+     "30,97 €"
+    ]
+   },
+   "note": "Il ne les ouvre plus depuis l'été. Exemple fictif.",
+   "next": "sa décision"
+  },
+  {
+   "type": "text",
+   "kicker": "Sa décision",
+   "icon": "2",
+   "title": "« Ce n'est que *31 € par mois.* »",
+   "body": "Il se dit qu'il triera **en janvier**. Comme l'an dernier.",
+   "dots": {
+    "count": 12,
+    "on": 12,
+    "cols": 6,
+    "label": "12 prélèvements par an, chaque mois"
+   },
+   "next": "la conséquence"
+  },
+  {
+   "type": "text",
+   "kicker": "La conséquence",
+   "icon": "3",
+   "title": "Sur un an : *371,64 €.*",
+   "receipt": {
+    "title": "Sur 12 mois",
+    "rows": [
+     [
+      "Streaming vidéo",
+      "155,88 €"
+     ],
+     [
+      "Appli de sport",
+      "119,88 €"
+     ],
+     [
+      "Stockage photos",
+      "95,88 €"
+     ]
+    ],
+    "total": [
+     "Pour rien",
+     "371,64 €"
+    ]
+   },
+   "note": "En 5 ans : 1 858,20 €, sans rien utiliser.",
+   "next": "ce qu'il aurait dû faire"
+  },
+  {
+   "type": "text",
+   "kicker": "Ce qu'il aurait dû faire",
+   "icon": "✓",
+   "title": "Le réflexe : *10 minutes par mois.*",
+   "recap": {
+    "head": "À enregistrer",
+    "items": [
+     "Relis chaque prélèvement de ton relevé.",
+     "Pas ouvert depuis un mois ? Résilie.",
+     "Garde ceux que tu aimes, sans culpabilité."
+    ]
+   },
+   "note": "Épisode 3 bientôt."
+  },
+  {
+   "type": "cta",
+   "title": "C'est l'étape 1 *du bonus du guide.*",
+   "body": "Budget et flux d'argent : savoir où part ton argent."
+  }
+ ],
+ "alt": "Carrousel VALORISLAB, épisode 2 : le protagoniste découvre 3 abonnements qu'il n'utilise plus (30,97 € par mois, exemple fictif), soit 371,64 € par an ; le réflexe pour relire ses prélèvements et faire le tri dans ses abonnements.",
+ "captions": {
+  "instagram": "Abonnements : dimanche soir, il relit son relevé bancaire et tombe sur 3 applis qu'il n'ouvre plus. « Ce n'est que 31 € par mois. »\nSur un an, la note grimpe. Ce qu'il aurait dû faire est en slide 5.\nEt toi, combien d'abonnements tu paies sans les ouvrir ?\n\nHistoire et montants fictifs, pour comprendre son budget : des petits abonnements oubliés pèsent sur un an. Garde ceux que tu aimes, résilie ceux que tu n'utilises plus. Contenu éducatif, pas un conseil financier.\n\n#budget #abonnements #epargne #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "facebook": "Abonnements : dimanche soir, il relit son relevé et tombe sur 3 applis qu'il n'ouvre plus. « Ce n'est que 31 € par mois. »\nCe qu'il aurait dû faire est en slide 5.\nEt toi, combien d'abonnements tu paies sans les ouvrir ?\n\nHistoire et montants fictifs, pour comprendre son budget. Contenu éducatif, pas un conseil financier.\n\n#budget #abonnements #epargne #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "tiktok_title": "Épisode 2 : ses abonnements oubliés, 31 € par mois",
+  "tiktok": "Abonnements : 3 applis qu'il n'ouvre plus, « ce n'est que 31 € par mois ». Ce qu'il aurait dû faire est en slide 5. Et toi, combien d'abonnements tu paies sans les ouvrir ? Histoire fictive. Contenu éducatif, pas un conseil financier. #budget #abonnements #epargne #belgique Guide gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Histoire, personnage et montants fictifs (exemple pédagogique, aucun chiffre officiel)",
+  "Calcul VALORISLAB en Python : 12,99 + 9,99 + 7,99 = 30,97 € par mois ; × 12 = 155,88 + 119,88 + 95,88 = 371,64 € par an ; × 5 = 1 858,20 €"
+ ],
+ "virality": {
+  "score": 81,
+  "detail": {
+   "retention": 20,
+   "couverture": 17,
+   "situation": 20,
+   "difference": 14,
+   "guide": 7,
+   "conformite": 10
+  },
+  "note": "Épisode 2 de la série F8 (selfie neuf du protagoniste, fond ivoire, entre deux couvertures scène champagne). Situation que tout le monde vit (abonnements oubliés), émotion « gêne qui fait sourire », fin positive (garder ceux qu'on aime). Accroche chiffre-choc, différente de l'épisode 1.",
+  "hook_variants": [
+   "31 € par mois. *Pour 3 applis oubliées.*",
+   "Toi aussi, tu paies *des applis que tu n'ouvres plus ?*",
+   "Dimanche soir. *Il relit son relevé.*",
+   "Épisode 2 · *Ce n'est que 31 €.*",
+   "3 lignes de ton relevé *que tu ne lis plus.*"
+  ],
+  "hook_variant_styles": [
+   "chiffre-choc",
+   "miroir",
+   "scene",
+   "episode",
+   "liste"
+  ],
+  "mecanismes": [
+   "Rendre un montant visible avec des objets (pastilles : 12 prélèvements)",
+   "Dépenser sans culpabilité (garder ceux qu'on aime)",
+   "Un plan en étapes à enregistrer (recap)",
+   "Un rendez-vous récurrent (épisode numéroté)"
+  ]
+ },
+ "spoilers": [
+  "10 minutes",
+  "371",
+  "1 858",
+  "relis chaque"
+ ],
+ "fb": {}
+}

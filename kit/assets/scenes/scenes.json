@@ -755,5 +755,52 @@
   "source": "ia",
   "style": "v7-moderne-scene",
   "created": "2026-11-29"
+ },
+ "ia-cover-dossier-epargne-pension-v7": {
+  "file": "ia-cover-dossier-epargne-pension-v7.jpg",
+  "role": "cover",
+  "place": "top",
+  "logo": false,
+  "focus": "50% 60%",
+  "mood": "enveloppe blanche, carnet vert sauge et stylo, café et branche de sapin sur bois miel (papiers de fin d'année, épargne-pension)",
+  "pillars": [
+   "fiscalite",
+   "bourse"
+  ],
+  "source": "ia",
+  "style": "v7-moderne-scene",
+  "created": "2026-12-04"
+ },
+ "ia-cover-episode-abonnements-v7": {
+  "file": "ia-cover-episode-abonnements-v7.jpg",
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "mood": "le protagoniste en selfie, sweat noir et montre, cuisine claire, téléphone en main, sourcil levé et main ouverte (je paie encore ça ?)",
+  "pillars": [
+   "budget"
+  ],
+  "source": "ia",
+  "created": "2026-12-04",
+  "style": "v7-moderne-selfie",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-sweat-noir.jpg",
+  "note": "mur prolongé en haut (recadrage) pour le titre"
+ },
+ "ia-cover-rendement-garanti-v7": {
+  "file": "ia-cover-rendement-garanti-v7.jpg",
+  "role": "cover",
+  "place": "top",
+  "logo": false,
+  "focus": "50% 60%",
+  "mood": "smartphone retourné, loupe noire et plante verte sur bois miel (vérifier une offre trop belle)",
+  "pillars": [
+   "arnaque",
+   "crypto"
+  ],
+  "source": "ia",
+  "style": "v7-moderne-scene",
+  "created": "2026-12-04"
  }
 }

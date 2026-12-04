@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-07-mythe-rendement-garanti",
+ "date": "2026-12-07",
+ "charte": "v7",
+ "format": "F2",
+ "bg": "champagne",
+ "theme": "arnaque",
+ "pillar": "arnaque",
+ "topic": "Tribunal du mythe : « 1 % par semaine, garanti, c'est raisonnable » ; verdict FAUX : 1,01^52 = +67,8 % par an (1 000 € → 1 677,69 €, 13 290,99 € en 5 ans), rendement élevé et garanti = signal de fraude (Wikifin)",
+ "keywords": [
+  "rendement garanti",
+  "arnaque crypto",
+  "1 % par semaine",
+  "FSMA",
+  "fraude à l'investissement"
+ ],
+ "seo": {
+  "keyword": "rendement garanti",
+  "secondary": [
+   "arnaque crypto",
+   "FSMA"
+  ],
+  "cluster": "arnaques-finance"
+ },
+ "guide_error": {
+  "chapter": "crypto",
+  "n": 10,
+  "title": "Croire aux rendements garantis"
+ },
+ "kicker": "Arnaque",
+ "hook_style": "mythe",
+ "cta_photo": "ia-cta-guide-v7b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "« 1 % par semaine, *c'est raisonnable.* »",
+   "subtitle": "Conversation fictive",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-cover-rendement-garanti-v7",
+    "pos": "50% 60%",
+    "stamp": "Verdict ?"
+   }
+  },
+  {
+   "type": "chat",
+   "kicker": "L'accusation",
+   "icon": "1",
+   "title": "Un rendement garanti *de 1 % par semaine.*",
+   "phone": {
+    "time": "12:41",
+    "contact": "Un collègue",
+    "status": "Conversation fictive"
+   },
+   "messages": [
+    {
+     "from": "them",
+     "text": "Ma plateforme crypto : 1 % par semaine. Garanti."
+    },
+    {
+     "from": "me",
+     "text": "1 %, c'est peu…"
+    },
+    {
+     "from": "them",
+     "text": "Donc sérieux ! Tu entres avant vendredi ?",
+     "flag": true
+    }
+   ],
+   "ann": [
+    "« petit » donc\nrassurant ?"
+   ],
+   "next": "la défense"
+  },
+  {
+   "type": "text",
+   "kicker": "La défense",
+   "icon": "2",
+   "title": "Ça a l'air petit. *Mais ça se cumule.*",
+   "body": "Chaque semaine, le 1 % s'ajoute à **un montant déjà plus grand**. Et une année compte 52 semaines.",
+   "next": "la preuve"
+  },
+  {
+   "type": "text",
+   "kicker": "La preuve",
+   "icon": "3",
+   "title": "1 000 € placés *à 1 % par semaine.*",
+   "tiles": [
+    {
+     "name": "Après 1 an",
+     "price": "52 semaines",
+     "change": "+67,8 %",
+     "gain": "1 677,69 €",
+     "sub": "si la promesse tenait"
+    },
+    {
+     "name": "Après 5 ans",
+     "price": "260 semaines",
+     "change": "× 13",
+     "gain": "13 290,99 €",
+     "sub": "si la promesse tenait"
+    }
+   ],
+   "note": "Calcul : 1 000 € × 1,01 puissance 52. Exemple fictif.",
+   "next": "le verdict"
+  },
+  {
+   "type": "verdict",
+   "kicker": "Le verdict",
+   "icon": "⚖",
+   "stamp": "Faux",
+   "title": "+68 % par an, *garanti ?* Impossible.",
+   "body": "Selon Wikifin, une offre trop belle pour être vraie cache **bien souvent une fraude**.",
+   "source": "Wikifin, « Qu'est-ce qu'une fraude à l'investissement ? »"
+  },
+  {
+   "type": "cta",
+   "title": "C'est l'erreur Crypto *n° 10 du guide.*",
+   "body": "Croire aux rendements garantis."
+  }
+ ],
+ "alt": "Carrousel VALORISLAB, le tribunal du mythe : un rendement garanti de 1 % par semaine sur une plateforme crypto (conversation fictive) ; calcul de 1 000 € sur 1 an et 5 ans, puis le verdict sur cette promesse d'arnaque crypto, avec les signaux de Wikifin.",
+ "captions": {
+  "instagram": "Rendement garanti de 1 % par semaine : un collègue te parle de sa plateforme crypto. « 1 %, c'est petit, donc c'est sérieux. »\nAccusation, défense, preuve chiffrée : le verdict tombe en slide 5.\nTon verdict avant de swiper ?\n\nConversation et exemple fictifs : 1 000 € à 1 % par semaine pendant 52 semaines, calcul avant frais et impôts, uniquement pour montrer l'effet cumulé de la promesse. Un rendement garanti élevé est un signal d'alerte d'arnaque crypto : vérifie toujours la plateforme sur fsma.be. Source : Wikifin (wikifin.be), escroqueries à l'investissement. Contenu éducatif, pas un conseil financier.\n\n#arnaquecrypto #crypto #rendementgaranti #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "facebook": "Rendement garanti de 1 % par semaine : un collègue te parle de sa plateforme crypto. « 1 %, c'est petit, donc c'est sérieux. »\nAccusation, défense, preuve chiffrée : le verdict tombe en slide 5.\nTon verdict avant de swiper ?\n\nConversation et exemple fictifs : 1 000 € à 1 % par semaine pendant 52 semaines, avant frais et impôts. Vérifie toujours une plateforme sur fsma.be. Source : Wikifin. Contenu éducatif, pas un conseil financier.\n\n#arnaquecrypto #crypto #rendementgaranti #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "tiktok_title": "Rendement garanti de 1 % par semaine : raisonnable ?",
+  "tiktok": "Rendement garanti de 1 % par semaine sur une plateforme crypto : « c'est petit, donc sérieux ». Le verdict est en slide 5. Ton verdict ? Conversation et exemple fictifs, source Wikifin. Contenu éducatif, pas un conseil financier. #arnaquecrypto #crypto #rendementgaranti #belgique Guide gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Wikifin (FSMA), « Qu'est-ce qu'une fraude à l'investissement ? » : wikifin.be/fr/epargner-et-investir/fraudes-et-escroqueries-linvestissement/quest-ce-quune-fraude-linvestissement (« On vous fait une proposition incroyable avec des rendements élevés » ; « Une proposition trop belle pour être vraie cache bien souvent une fraude »), consulté le 04/12/2026",
+  "Calcul VALORISLAB en Python : 1 000 × 1,01^52 = 1 677,69 € (+67,8 %) ; 1 000 × 1,01^260 = 13 290,99 € (× 13,3) ; conversation, plateforme et montants fictifs"
+ ],
+ "virality": {
+  "score": 80,
+  "detail": {
+   "retention": 21,
+   "couverture": 16,
+   "situation": 18,
+   "difference": 13,
+   "guide": 10,
+   "conformite": 10
+  },
+  "note": "Format F2 avec un mythe contre-intuitif (un petit pourcentage rassure). Situation vécue (collègue, plateforme crypto, pression « avant vendredi »). Couverture scène IA neuve (téléphone retourné, loupe, plante) sur champagne. Lien direct avec l'erreur Crypto n° 10.",
+  "hook_variants": [
+   "« 1 % par semaine, *c'est raisonnable.* »",
+   "1 % par semaine. *Ça fait combien par an ?*",
+   "Ton collègue a trouvé *un placement garanti.*",
+   "« Garanti, sans risque. » *Tu signes ?*",
+   "1 000 € deviennent 13 000 €. *Vraiment ?*"
+  ],
+  "hook_variant_styles": [
+   "mythe",
+   "defi",
+   "personnage",
+   "message",
+   "chiffre-choc"
+  ],
+  "mecanismes": [
+   "Des scripts mot à mot (la phrase du collègue)",
+   "Un seul graphique, un seul message (tuiles)",
+   "Montrer l'écran réel (téléphone fictif)"
+  ]
+ },
+ "spoilers": [
+  "faux",
+  "68",
+  "impossible",
+  "fraude",
+  "1 677",
+  "13 290"
+ ],
+ "fb": {}
+}
