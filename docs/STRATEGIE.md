@@ -1,24 +1,37 @@
 # Stratégie éditoriale VALORISLAB (validée par Laurent le 27/10/2026, ligne éditoriale refondue le 20/11/2026, **humanisée le 05/12/2026**)
 
-## Ligne éditoriale v8 : des problèmes humains, des solutions (demande de Laurent du 05/12/2026, prioritaire sur les sections suivantes en cas d'écart)
-**Le but** : que chaque personne se retrouve dans la publication. On ne parle plus d'abord de finance : on parle d'un **problème humain lié à l'argent**, qu'on vit vraiment, puis on apporte **une solution simple**. La notion financière arrive comme un outil, jamais comme le sujet.
+## Ligne éditoriale v8.1 : éducation financière, douleur et solution, au service de l'acquisition (Laurent, 05/12/2026, prioritaire sur tout le reste du document)
 
-**1. Chaque contenu = 1 problème humain réel + 1 solution.** Le problème vient de la vie : peur, honte, comparaison, pression sociale, évitement, fatigue, culpabilité, conflit dans le couple, sentiment d'être en retard, découragement, peur de rater. La solution tient en 3 gestes faisables (vérifier, écrire, fixer un montant, dire non, comparer, porter plainte…), sans conseil personnalisé ni recommandation de produit.
+**Le but de chaque post : l'acquisition.** Faire sentir à la personne qu'elle a un vrai problème d'argent, qu'elle n'est pas seule, qu'il existe une solution… et qu'elle a besoin de VALORISLAB pour savoir quoi faire. Le chemin : post → abonnement → guide gratuit (lien en bio) → communauté → formations plus tard. Chaque post fait avancer d'une étape, sans jamais vendre frontalement.
 
-**2. Arc narratif en 7 slides** (`format: "ARC"`, détail dans `docs/HOOKS.md`) : le hook, le problème, le contre-pied, la réalité, la méthode, le déclic (révélation, slide 6), la conclusion avec l'erreur du guide. Les 8 formats F1 à F8 restent possibles comme mécanisme de la slide 4 (« trouve l'erreur », ticket, conversation, verdict), sans être obligatoires.
+**1. Plus aucun post technique.** Pas de TOB, ETF, taux, plafonds ou produits comme sujet. On parle de **la vie avec l'argent, avant d'investir** : fins de mois, peur, honte, comparaison, couple, famille, dettes, impulsivité, culpabilité, sentiment d'être en retard, ne rien comprendre, se faire avoir. Une notion n'apparaît que si elle sert la solution, en mots simples.
 
-**3. Hooks experts** : bibliothèque `docs/HOOKS.md` (18 styles : contre-pied, vérité cachée, miroir, scène, comparaison, chiffre-choc, conséquence, mythe, erreur commune, confession, identité, POV, histoire, question-choc, urgence, autorité, permission, liste). Un style différent par contenu dans la semaine, 5 variantes par contenu, couverture ≤ 12 mots, contre-pied en or.
+**2. Faire sentir la douleur (sans humilier).** La personne doit se reconnaître et ressentir : la scène précise (le 20 du mois, l'appli bancaire qu'on n'ose pas ouvrir, le « non » qu'on n'ose pas dire), puis **ce que ça lui coûte vraiment** (stress, disputes, années perdues, argent qui fuit). On décrit, on ne juge jamais : la faute n'est pas la sienne, personne ne lui a appris. Fin toujours positive : une porte de sortie existe.
 
-**4. Banque de problèmes humains** (point de départ, la veille hebdomadaire en ajoute) :
-- *Budget et vie quotidienne* : n'oser plus ouvrir son appli bancaire · la fin de mois qui commence le 20 · dire oui à toutes les sorties · la pression des cadeaux · les abonnements oubliés · le couple qui se dispute sur l'argent · aider sa famille et s'oublier · le premier salaire qui disparaît · le loyer qui mange tout · les factures annuelles qui tombent d'un coup · se comparer aux amis qui achètent une maison.
-- *Investir* : la peur de commencer · se sentir trop vieux ou trop en retard · paniquer quand ça baisse · copier un collègue qui « a tout gagné » · attendre le bon moment · le conseiller qui vend un produit · ne pas savoir par où commencer avec 50 €.
-- *Arnaques et sécurité* : la honte après une arnaque · l'arnaque à la récupération · le crédit rapide sur les réseaux · le « match » qui parle de crypto · le faux conseiller bancaire au téléphone · l'influenceur qui vend une méthode · le placement « garanti ».
+**3. Donner la solution… mais pas tout.** Le post donne **le premier pas** (le quoi et un geste faisable aujourd'hui) et montre qu'il existe une suite (le plan complet, l'ordre des étapes, les erreurs à éviter) : c'est ce qui crée le besoin d'en savoir plus et de suivre le compte. Jamais une solution creuse ni un faux mystère : le premier pas doit vraiment aider.
 
-**5. Répartition par semaine** inchangée : 1 sujet Bourse/investir, 1 sujet budget du quotidien, 1 sujet arnaque/crypto, choisis parmi les meilleurs sujets de la **veille hebdomadaire** (`docs/VEILLE.md`).
+**4. Les leviers psychologiques à utiliser (éthiques)** — au moins 3 par post, notés dans `virality.levers` :
+- *Identification* : « c'est moi » dès la couverture (scène, âge, situation).
+- *Douleur et coût caché* (PAS : problème, agitation, solution) : rendre visible ce que le problème coûte.
+- *Boucle ouverte* : la couverture pose une question, la réponse arrive en slide 6.
+- *Déculpabilisation* : « ce n'est pas ta faute, on ne te l'a jamais appris ».
+- *Contre-pied* : casser la croyance qui bloque.
+- *Écart* : où tu es / où tu pourrais être avec un plan.
+- *Gain rapide* : un geste faisable en 2 minutes, qui prouve que ça marche.
+- *Appartenance* : « tu n'es pas seul », « dans la communauté, on… » (sans inventer de chiffres ni de témoignages).
+- *Autorité douce* : source officielle quand c'est utile, ton d'ami qui s'y connaît.
+- *Appel à l'action progressif* : guide gratuit pour aller plus loin (lien en bio), question en commentaire, enregistrer le post.
+Interdits : peur gratuite, fausse urgence, faux témoignages ou chiffres de communauté inventés, promesse de gain, recommandation de produit.
 
-**6. Visuels** : charte v8 (`docs/STYLE-CARROUSEL.md`), 1 à 2 images IA par post avec le protagoniste.
+**5. Arc en 7 slides (format `ARC`)** : 1 la douleur en une phrase (hook) · 2 la scène vécue · 3 ce que ça te coûte vraiment · 4 le contre-pied (ce n'est pas ta faute / la vraie cause) · 5 le premier pas (la solution, 3 gestes maximum) · 6 le déclic et la suite (ce n'est que le début, il existe un plan) · 7 la conclusion : l'erreur du guide + « Guide gratuit : lien dans ma bio ». Hooks : `docs/HOOKS.md`.
 
-**7. Toujours** : chiffres vérifiés sur source officielle du jour ou exemple fictif signalé, calculs en Python, aucune promesse, mention « Contenu éducatif, pas un conseil financier », dernière slide avec l'erreur exacte du guide.
+**6. Répartition par semaine** (3 posts) : 1 **argent du quotidien** (budget, fins de mois, dettes, dépenses impulsives) · 1 **relation à l'argent** (peur, honte, comparaison, couple, famille, se sentir en retard) · 1 **avant d'investir** (par où commencer, ce qu'il faut régler d'abord, les pièges et arnaques qui guettent les débutants). Champ `theme` : `quotidien`, `relation`, `avant-investir`.
+
+**7. Banque de douleurs** (la veille en ajoute) : la fin de mois qui commence le 20 · ne plus oser ouvrir son appli bancaire · le salaire qui disparaît en 10 jours · dire oui à tout pour ne pas paraître radin · les disputes d'argent dans le couple · aider sa famille et s'oublier · se sentir en retard à 30 ans · ne rien mettre de côté malgré un bon salaire · le découvert « normal » · acheter pour se consoler · avoir peur d'investir et culpabiliser d'attendre · ne pas savoir par où commencer · s'être fait avoir une fois et ne plus faire confiance à personne · croire qu'il faut beaucoup d'argent pour commencer · vivre au jour le jour sans plan.
+
+**8. Toujours** : chiffres vérifiés sur source officielle du jour ou exemple fictif signalé, calculs en Python, mention « Contenu éducatif, pas un conseil financier », légende sans révélation, une seule question, dernière ligne « Guide gratuit : lien dans ma bio. ».
+
+**9. Visuels** : charte v8 (`docs/STYLE-CARROUSEL.md`) ; protagoniste **un post sur deux** ; la couverture est **toujours une image IA neuve**.
 
 ---
 

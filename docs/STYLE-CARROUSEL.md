@@ -14,7 +14,7 @@ Modèles fournis par Laurent : `kit/assets/references/carrousel-v8/ref-01.jpg` �
 - **Pas de faux bouton de swipe** (DA du 01/12/2026). Seul bouton : sur la dernière slide, pilule or « Guide gratuit : lien dans ma bio ».
 
 ## Images IA (1 à 2 par post, demande de Laurent du 05/12/2026)
-- Chaque contenu a **2 images neuves** (Make 8230680, `reference_url` = URL raw GitHub au SHA de `kit/assets/protagonist/ref-polo-noir.jpg`) : **A** (couverture : le problème, émotion visible) et **B** (la solution : calme, reprise de contrôle), ou B sans personnage (objets). Les slides alternent A et B (`photo` sur chaque slide, `photo_pos` si besoin) ; la dernière slide reprend A ou B (`cta_photo`).
+- **Protagoniste un post sur deux** ; l'autre post : scène de vie sans personne identifiable, même univers. **La couverture est toujours une image neuve.** Une seconde image (neuve ou du catalogue selon le budget, RUNBOOK étape 5) sert aux slides intérieures. Ancienne règle : chaque contenu a **2 images neuves** (Make 8230680, `reference_url` = URL raw GitHub au SHA de `kit/assets/protagonist/ref-polo-noir.jpg`) : **A** (couverture : le problème, émotion visible) et **B** (la solution : calme, reprise de contrôle), ou B sans personnage (objets). Les slides alternent A et B (`photo` sur chaque slide, `photo_pos` si besoin) ; la dernière slide reprend A ou B (`cta_photo`).
 - Prompt (testé le 05/12/2026, 6 images acceptées du premier coup) : voir `docs/RUNBOOK.md`, étape 5.
 - Contrôle : relecture en grand (visage fidèle à la référence, aucun texte, chiffre, logo, enseigne ni écran lisible, pas de main déformée, moitié gauche dégagée). Image rejetée : un seul nouvel essai, sinon image v8 du catalogue (`style: "v8-premium-bruxelles"`).
 

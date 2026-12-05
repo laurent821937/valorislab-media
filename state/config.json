@@ -42,8 +42,15 @@
     "version": "v8",
     "since": "2026-12-05",
     "slides": 7,
-    "ai_images_per_post": 2,
+    "ai_images_per_post": "1 neuve (couverture) + 1 neuve si < 30 générations dans le mois, sinon catalogue",
     "protagonist_reference": "kit/assets/protagonist/ref-polo-noir.jpg",
-    "cta": "Guide gratuit : lien dans ma bio"
+    "cta": "Guide gratuit : lien dans ma bio",
+    "protagonist": "un post sur deux",
+    "editorial": "v8.1 éducation financière, douleur puis solution, acquisition",
+    "weekly_themes": [
+      "quotidien",
+      "relation",
+      "avant-investir"
+    ]
   }
 }

@@ -37,13 +37,13 @@ Sources de méthode (recherche du 05/12/2026, mécanismes seulement, jamais leur
 
 Les anciens styles v7 (`defi`, `avant-apres`, `moment`, `message`, `contre-intuitif`, `personnage`, `episode`, `objet`) restent acceptés.
 
-## Structure de rétention (arc v8 en 7 slides)
-1. **Le hook** (couverture) : tension humaine + sous-titre qui ouvre la boucle.
-2. **Le problème** : la scène vécue, l'émotion, les mots du lecteur (« tu lis, tu compares, tu attends »).
-3. **Le contre-pied** : ce n'est pas ce que tu crois.
-4. **La réalité** : le chiffre (sourcé ou exemple fictif signalé), le document, la conversation.
-5. **La méthode** : 3 gestes simples, faisables en une minute, à enregistrer.
-6. **Le déclic** : la phrase qui change le regard (c'est la « révélation », jamais dans la légende).
+## Structure de rétention (arc v8.1 en 7 slides, douleur puis solution)
+1. **La douleur** (couverture) : une phrase où l'on se reconnaît + sous-titre qui ouvre la boucle.
+2. **La scène** : le moment vécu, avec les mots du lecteur.
+3. **Le coût caché** : ce que ça coûte vraiment (stress, argent, années, relations), chiffre sourcé ou exemple fictif signalé.
+4. **Le contre-pied** : ce n'est pas ta faute, la vraie cause est ailleurs.
+5. **Le premier pas** : 3 gestes maximum, faisables aujourd'hui.
+6. **Le déclic et la suite** : la phrase qui change le regard + « ce n'est que le début : il existe un plan » (révélation, jamais dans la légende).
 7. **La conclusion** : une phrase forte + « C'est l'erreur n° X du guide » + bouton « Guide gratuit : lien dans ma bio ».
 
 ## Légende
