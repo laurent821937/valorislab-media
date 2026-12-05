@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-07-peur-investir",
+ "date": "2026-12-07",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Investir en bourse · Le premier pas",
+ "bg": "light",
+ "theme": "bourse",
+ "pillar": "bourse",
+ "topic": "Peur de commencer à investir en bourse : on lit, on compare, on attend ; le blocage vient d'un cadre absent (objectif, coussin de sécurité, montant mensuel), pas d'un manque d'info",
+ "keywords": [
+  "investir en bourse",
+  "peur d'investir",
+  "commencer à investir",
+  "débutant",
+  "objectif"
+ ],
+ "seo": {
+  "keyword": "investir en bourse",
+  "secondary": [
+   "débutant",
+   "objectif"
+  ],
+  "cluster": "investir-debutant"
+ },
+ "guide_error": {
+  "chapter": "bourse",
+  "n": 1,
+  "title": "Investir sans objectif précis"
+ },
+ "hook_style": "contre-pied",
+ "cta_photo": "ia-v8-peur-investir-a",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Pas peur de la Bourse. *Peur de mal faire.*",
+   "subtitle": "Et si ton blocage venait d'une question que personne ne t'a posée ?",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-peur-investir-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "Le blocage",
+   "photo": "ia-v8-peur-investir-b",
+   "title": "Tu lis, tu compares, *tu attends encore.*",
+   "body": "Des mois de vidéos. Zéro euro investi. Et chaque mois, la même petite culpabilité."
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-peur-investir-a",
+   "photo_pos": "60% 50%",
+   "title": "Ce n'est pas un manque d'info. *C'est un manque de cadre.*",
+   "body": "Sans cadre, plus tu en sais, plus chaque choix fait peur."
+  },
+  {
+   "type": "text",
+   "kicker": "La réalité",
+   "photo": "ia-v8-peur-investir-b",
+   "title": "Le vrai risque : investir *sans savoir pourquoi.*",
+   "qbox": "Sans objectif, on vend à la première baisse. Puis on n'ose plus revenir."
+  },
+  {
+   "type": "text",
+   "kicker": "La méthode",
+   "photo": "ia-v8-peur-investir-a",
+   "title": "Ton cadre en *3 réponses.*",
+   "steps": [
+    {
+     "title": "Mon objectif",
+     "sub": "pour quoi, et dans combien d'années"
+    },
+    {
+     "title": "Mon coussin de sécurité",
+     "sub": "mis de côté avant tout placement"
+    },
+    {
+     "title": "Mon montant mensuel",
+     "sub": "ce que je peux laisser sans y toucher"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-peur-investir-b",
+   "title": "Tu n'as pas besoin d'être sûr. *Tu as besoin d'être prêt.*",
+   "body": "Trois réponses écrites transforment la peur en **décision**."
+  },
+  {
+   "type": "cta",
+   "title": "Le bon moment, c'est quand *ton cadre est prêt.*",
+   "body": "C'est l'erreur Bourse n° 1 du guide : **investir sans objectif précis**."
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur la peur d'investir en bourse : le protagoniste hésite devant son téléphone à la Grand-Place de Bruxelles ; le blocage vient d'un cadre absent ; la méthode en 3 réponses (objectif, coussin de sécurité, montant mensuel) pour commencer à investir en bourse sans peur.",
+ "captions": {
+  "instagram": "Investir en bourse te fait peur. Et si ce n'était pas la Bourse, le problème…\nTu lis, tu compares, tu attends. Le déclic est en slide 6.\nEt toi, qu'est-ce qui te bloque le plus ?\n\nPour un débutant, le premier pas n'est pas de choisir un placement : c'est d'écrire son objectif, son coussin de sécurité et ce qu'on peut laisser investi sans y toucher. Contenu éducatif, pas un conseil financier.\n\n#investir #bourse #debutant #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "facebook": "Investir en bourse te fait peur. Et si ce n'était pas la Bourse, le problème…\nTu lis, tu compares, tu attends. Le déclic est en slide 6.\nEt toi, qu'est-ce qui te bloque le plus ?\n\nContenu éducatif, pas un conseil financier.\n\n#investir #bourse #debutant #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "tiktok_title": "Investir en bourse te fait peur ? Le vrai blocage",
+  "tiktok": "Investir en bourse te fait peur. Tu lis, tu compares, tu attends. Le déclic est en slide 6. Et toi, qu'est-ce qui te bloque le plus ? Contenu éducatif, pas un conseil financier. #investir #bourse #debutant #belgique Guide gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Situation et méthode pédagogiques, sans chiffre externe ; guide VALORISLAB, erreur Bourse n° 1"
+ ],
+ "virality": {
+  "score": 82,
+  "detail": {
+   "retention": 21,
+   "couverture": 18,
+   "situation": 20,
+   "difference": 14,
+   "guide": 9,
+   "conformite": 10
+  },
+  "note": "Problème humain (peur de mal faire, culpabilité de l'attente), contre-pied en couverture, solution concrète en 3 réponses, fin positive. Arc v8 en 7 slides.",
+  "hook_variants": [
+   "Pas peur de la Bourse. *Peur de mal faire.*",
+   "Personne ne t'a dit pourquoi *tu n'oses pas investir.*",
+   "Toi aussi, tu regardes des vidéos *sans jamais te lancer ?*",
+   "Tu ne manques pas d'infos. *Tu manques d'un cadre.*",
+   "Arrête de chercher le bon moment. *Cherche le bon cadre.*"
+  ],
+  "hook_variant_styles": [
+   "contre-pied",
+   "verite-cachee",
+   "miroir",
+   "contre-pied",
+   "permission"
+  ],
+  "mecanismes": [
+   "Un plan en étapes à enregistrer (3 réponses)",
+   "Parler comme un ami qui s'y connaît"
+  ]
+ },
+ "spoilers": [
+  "pas besoin d'être sûr",
+  "besoin d'être prêt",
+  "cadre"
+ ],
+ "fb": {}
+}

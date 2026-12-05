@@ -1,4 +1,27 @@
-# Stratégie éditoriale VALORISLAB (validée par Laurent le 27/10/2026, ligne éditoriale refondue le 20/11/2026)
+# Stratégie éditoriale VALORISLAB (validée par Laurent le 27/10/2026, ligne éditoriale refondue le 20/11/2026, **humanisée le 05/12/2026**)
+
+## Ligne éditoriale v8 : des problèmes humains, des solutions (demande de Laurent du 05/12/2026, prioritaire sur les sections suivantes en cas d'écart)
+**Le but** : que chaque personne se retrouve dans la publication. On ne parle plus d'abord de finance : on parle d'un **problème humain lié à l'argent**, qu'on vit vraiment, puis on apporte **une solution simple**. La notion financière arrive comme un outil, jamais comme le sujet.
+
+**1. Chaque contenu = 1 problème humain réel + 1 solution.** Le problème vient de la vie : peur, honte, comparaison, pression sociale, évitement, fatigue, culpabilité, conflit dans le couple, sentiment d'être en retard, découragement, peur de rater. La solution tient en 3 gestes faisables (vérifier, écrire, fixer un montant, dire non, comparer, porter plainte…), sans conseil personnalisé ni recommandation de produit.
+
+**2. Arc narratif en 7 slides** (`format: "ARC"`, détail dans `docs/HOOKS.md`) : le hook, le problème, le contre-pied, la réalité, la méthode, le déclic (révélation, slide 6), la conclusion avec l'erreur du guide. Les 8 formats F1 à F8 restent possibles comme mécanisme de la slide 4 (« trouve l'erreur », ticket, conversation, verdict), sans être obligatoires.
+
+**3. Hooks experts** : bibliothèque `docs/HOOKS.md` (18 styles : contre-pied, vérité cachée, miroir, scène, comparaison, chiffre-choc, conséquence, mythe, erreur commune, confession, identité, POV, histoire, question-choc, urgence, autorité, permission, liste). Un style différent par contenu dans la semaine, 5 variantes par contenu, couverture ≤ 12 mots, contre-pied en or.
+
+**4. Banque de problèmes humains** (point de départ, la veille hebdomadaire en ajoute) :
+- *Budget et vie quotidienne* : n'oser plus ouvrir son appli bancaire · la fin de mois qui commence le 20 · dire oui à toutes les sorties · la pression des cadeaux · les abonnements oubliés · le couple qui se dispute sur l'argent · aider sa famille et s'oublier · le premier salaire qui disparaît · le loyer qui mange tout · les factures annuelles qui tombent d'un coup · se comparer aux amis qui achètent une maison.
+- *Investir* : la peur de commencer · se sentir trop vieux ou trop en retard · paniquer quand ça baisse · copier un collègue qui « a tout gagné » · attendre le bon moment · le conseiller qui vend un produit · ne pas savoir par où commencer avec 50 €.
+- *Arnaques et sécurité* : la honte après une arnaque · l'arnaque à la récupération · le crédit rapide sur les réseaux · le « match » qui parle de crypto · le faux conseiller bancaire au téléphone · l'influenceur qui vend une méthode · le placement « garanti ».
+
+**5. Répartition par semaine** inchangée : 1 sujet Bourse/investir, 1 sujet budget du quotidien, 1 sujet arnaque/crypto, choisis parmi les meilleurs sujets de la **veille hebdomadaire** (`docs/VEILLE.md`).
+
+**6. Visuels** : charte v8 (`docs/STYLE-CARROUSEL.md`), 1 à 2 images IA par post avec le protagoniste.
+
+**7. Toujours** : chiffres vérifiés sur source officielle du jour ou exemple fictif signalé, calculs en Python, aucune promesse, mention « Contenu éducatif, pas un conseil financier », dernière slide avec l'erreur exacte du guide.
+
+---
+
 
 Ce document est la référence pour toute génération automatique de contenu.
 Toute modification de la stratégie passe par Laurent.

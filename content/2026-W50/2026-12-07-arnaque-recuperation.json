@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-07-arnaque-recuperation",
+ "date": "2026-12-07",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Arnaque · Le deuxième piège",
+ "bg": "light",
+ "theme": "arnaque",
+ "pillar": "arnaque",
+ "topic": "Fraude « recovery room » (mise en garde FSMA du 26/11/2026) : après une arnaque, de faux avocats ou de fausses autorités promettent de récupérer l'argent contre des frais d'avance ou un accès à l'ordinateur ; réflexes : ne rien payer, ne rien installer, porter plainte",
+ "keywords": [
+  "arnaque",
+  "récupérer argent arnaque",
+  "recovery room",
+  "FSMA",
+  "fraude à l'investissement"
+ ],
+ "seo": {
+  "keyword": "arnaque",
+  "secondary": [
+   "FSMA",
+   "récupérer ton argent"
+  ],
+  "cluster": "arnaques-finance"
+ },
+ "guide_error": {
+  "chapter": "crypto",
+  "n": 10,
+  "title": "Croire aux rendements garantis"
+ },
+ "hook_style": "histoire",
+ "cta_photo": "ia-v8-recovery-room-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Tu t'es fait arnaquer. *Et on te rappelle.*",
+   "subtitle": "Pour te promettre de tout récupérer. C'est souvent la deuxième arnaque.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-recovery-room-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La honte",
+   "photo": "ia-v8-recovery-room-b",
+   "title": "Après une perte, *on veut juste réparer.*",
+   "body": "On se sent bête. On n'en parle à personne. Et on cherche une solution, vite."
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-recovery-room-a",
+   "title": "Celui qui t'appelle *n'est pas là pour t'aider.*",
+   "body": "Faux avocat, faux enquêteur, fausse autorité : la FSMA appelle ça la fraude « recovery room »."
+  },
+  {
+   "type": "chat",
+   "kicker": "Comment ça marche",
+   "photo": "ia-v8-recovery-room-b",
+   "title": "Ils te demandent *de payer d'abord.*",
+   "phone": {
+    "time": "10:12",
+    "contact": "Cabinet « juridique »",
+    "status": "Conversation fictive"
+   },
+   "messages": [
+    {
+     "from": "them",
+     "text": "Nous pouvons récupérer vos 4 000 €."
+    },
+    {
+     "from": "them",
+     "text": "Payez d'abord les frais de dossier.",
+     "flag": true
+    },
+    {
+     "from": "them",
+     "text": "Installez cette appli.",
+     "flag": true
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Les réflexes",
+   "photo": "ia-v8-recovery-room-a",
+   "title": "3 réflexes *qui te protègent.*",
+   "steps": [
+    {
+     "title": "Ne paie aucun frais d'avance",
+     "sub": "ce sont des coûts fictifs"
+    },
+    {
+     "title": "N'installe rien à leur demande",
+     "sub": "aucun accès à ton ordinateur"
+    },
+    {
+     "title": "Porte plainte à la police locale",
+     "sub": "puis coupe tout contact"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-recovery-room-b",
+   "title": "La FSMA ne t'appellera jamais *pour récupérer ton argent.*",
+   "body": "Elle n'a pas ce pouvoir. Si quelqu'un le prétend, **coupe le contact**.",
+   "source": "FSMA, mise en garde du 26/11/2026"
+  },
+  {
+   "type": "cta",
+   "title": "Tu n'as pas à avoir honte. *Tu dois juste savoir.*",
+   "body": "C'est l'erreur Crypto n° 10 du guide : **croire aux rendements garantis**, même quand on te garantit de tout récupérer."
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur l'arnaque à la récupération d'argent (fraude recovery room décrite par la FSMA) : le protagoniste au téléphone, méfiant ; conversation fictive avec un faux cabinet qui réclame des frais d'avance ; 3 réflexes contre cette arnaque.",
+ "captions": {
+  "instagram": "Arnaque : tu as perdu de l'argent, et quelqu'un t'appelle pour tout récupérer. Ça ressemble à une aide.\nLa FSMA décrit ce deuxième piège, les réflexes sont dans le carrousel. Le déclic est en slide 6.\nTu connais quelqu'un à qui c'est arrivé ?\n\nFraude « recovery room » : de faux avocats, enquêteurs ou autorités demandent des frais d'avance ou un accès à ton ordinateur pour « récupérer ton argent ». Ne paie rien, n'installe rien, porte plainte auprès de ta police locale. Source : FSMA, mise en garde du 26/11/2026. Contenu éducatif, pas un conseil financier.\n\n#arnaque #fsma #arnaquecrypto #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "facebook": "Arnaque : tu as perdu de l'argent, et quelqu'un t'appelle pour tout récupérer. Ça ressemble à une aide.\nLa FSMA décrit ce deuxième piège. Le déclic est en slide 6.\nTu connais quelqu'un à qui c'est arrivé ?\n\nSource : FSMA, mise en garde du 26/11/2026. Contenu éducatif, pas un conseil financier.\n\n#arnaque #fsma #arnaquecrypto #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "tiktok_title": "Arnaque : on te promet de récupérer ton argent",
+  "tiktok": "Arnaque : après une perte, quelqu'un t'appelle pour tout récupérer. C'est le deuxième piège décrit par la FSMA. Le déclic est en slide 6. Tu connais quelqu'un à qui c'est arrivé ? Source FSMA. Contenu éducatif, pas un conseil financier. #arnaque #fsma #arnaquecrypto #belgique Guide gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "FSMA, « La FSMA met à nouveau en garde contre la fraude de type « recovery room » », mise en garde du 26/11/2026 : fsma.be/fr/warnings/la-fsma-met-nouveau-en-garde-contre-la-fraude-de-type-recovery-room (faux avocats, comptables, police ou autorités ; frais d'avance « purement fictifs » ; accès à distance à l'ordinateur ; les autorités de supervision n'ont pas compétence pour récupérer des fonds et ne contactent pas les victimes dans ce but ; porter plainte auprès de la police locale), consultée le 05/12/2026",
+  "Conversation et montant (4 000 €) fictifs"
+ ],
+ "virality": {
+  "score": 84,
+  "detail": {
+   "retention": 21,
+   "couverture": 18,
+   "situation": 19,
+   "difference": 15,
+   "guide": 7,
+   "conformite": 10
+  },
+  "note": "Actualité FSMA récente, émotion forte mais sortie positive (pas de honte, réflexes simples), conversation fictive qui fait voir le piège.",
+  "hook_variants": [
+   "Tu t'es fait arnaquer. *Et on te rappelle.*",
+   "La deuxième arnaque *est souvent la plus cruelle.*",
+   "« Nous pouvons récupérer vos 4 000 €. » *Raccroche.*",
+   "La FSMA ne t'appellera jamais *pour ça.*",
+   "Personne ne t'a dit que *les victimes sont ciblées deux fois.*"
+  ],
+  "hook_variant_styles": [
+   "histoire",
+   "verite-cachee",
+   "message",
+   "autorite",
+   "verite-cachee"
+  ],
+  "mecanismes": [
+   "Montrer l'écran réel (conversation fictive)",
+   "Des scripts : les phrases du piège",
+   "Un plan en étapes à enregistrer"
+  ]
+ },
+ "spoilers": [
+  "ne t'appellera jamais",
+  "n'a pas ce pouvoir",
+  "coupe le contact"
+ ],
+ "fb": {}
+}

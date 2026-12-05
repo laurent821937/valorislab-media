@@ -4,7 +4,7 @@
 set -euo pipefail
 KIT="$(cd "$(dirname "$0")" && pwd)"
 TMP="$(mktemp -d)"
-( cd "$TMP" && npm init -y >/dev/null 2>&1 && npm install --silent @fontsource/plus-jakarta-sans@5.3.0 @fontsource/inter@5.2.8 @fontsource/playfair-display@5.2.8 )
+( cd "$TMP" && npm init -y >/dev/null 2>&1 && npm install --silent @fontsource/plus-jakarta-sans@5.3.0 @fontsource/inter@5.2.8 @fontsource/playfair-display@5.2.8 @fontsource/outfit@5.2.8 @fontsource/cormorant-garamond@5.2.11 )
 mkdir -p "$KIT/fonts"
 for w in 400 500 600 700 800; do
   cp "$TMP/node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-$w-normal.woff2" "$KIT/fonts/"
@@ -14,6 +14,12 @@ for w in 400 500 600 700 800; do
 done
 for w in 500 600 700; do for s in normal italic; do for r in latin latin-ext; do  # charte v6 premium: serif titles
   cp "$TMP/node_modules/@fontsource/playfair-display/files/playfair-display-$r-$w-$s.woff2" "$KIT/fonts/"
+done; done; done
+for w in 300 400 500 600 700; do for r in latin latin-ext; do  # charte v8 premium : Outfit (titres, texte)
+  cp "$TMP/node_modules/@fontsource/outfit/files/outfit-$r-$w-normal.woff2" "$KIT/fonts/"
+done; done
+for w in 500 600; do for s in normal italic; do for r in latin latin-ext; do  # charte v8 : Cormorant (citations, logo)
+  cp "$TMP/node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-$r-$w-$s.woff2" "$KIT/fonts/"
 done; done; done
 rm -rf "$TMP"
 # Python Playwright is not always preinstalled: install the version matching the preinstalled Chromium

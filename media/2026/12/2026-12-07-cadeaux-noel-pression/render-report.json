@@ -1,0 +1,879 @@
+{
+ "id": "2026-12-07-cadeaux-noel-pression",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2026/12/2026-12-07-cadeaux-noel-pression/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-cadeaux-noel-a",
+   "note": null,
+   "scale": 0.98,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 315592,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 565.375,
+     "h": 52,
+     "font": 21.56,
+     "color": "rgb(62, 58, 47)",
+     "text": "BUDGET DE NOËL · PRESSION SOCIALE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 574,
+     "h": 382.25,
+     "font": 90.16,
+     "color": "rgb(43, 36, 32)",
+     "text": "Tu offres pour faire plaisir. Ou pour ne pas décevoir ?"
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 746.75,
+     "w": 574,
+     "h": 94.53125,
+     "font": 35.28,
+     "color": "rgb(74, 64, 56)",
+     "text": "Ton budget de Noël paie parfois ta culpabilité."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-07-cadeaux-noel-pression/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-cadeaux-noel-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 280875,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 234.3125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA PRESSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 235.3125,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Chaque prénom sur ta liste coûte un peu plus."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 599.8125,
+     "w": 568,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Collègues, famille, amis. Tu compares, tu montes d'un cran, pour ne pa"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-07-cadeaux-noel-pression/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-cadeaux-noel-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 295729,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 286.734375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE CONTRE-PIED"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 235.3125,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Un cadeau cher ne dit pas « je tiens à toi »."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 599.8125,
+     "w": 568,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Ce dont on se souvient : l'attention. Rarement le prix."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-07-cadeaux-noel-pression/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-cadeaux-noel-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 284422,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 456.46875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA RÉALITÉ · EXEMPLE FICTIF"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Même liste, deux Noëls."
+    },
+    {
+     "role": "body",
+     "x": 116,
+     "y": 926.4375,
+     "w": 474,
+     "h": 100.78125,
+     "font": 42,
+     "color": "rgb(43, 36, 32)",
+     "text": "200 € qui restent sur ton compte en janvier."
+    },
+    {
+     "role": "stat",
+     "x": 442.890625,
+     "y": 555.5625,
+     "w": 150.109375,
+     "h": 61,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "400 €"
+    },
+    {
+     "role": "stat",
+     "x": 444.734375,
+     "y": 758.34375,
+     "w": 148.265625,
+     "h": 61,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "200 €"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 568,
+     "h": 182.375,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "A 8 personnes × 50 € sans budget 400 €"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 699.25,
+     "w": 568,
+     "h": 179.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "B Budget fixé 25 € par personne 200 €"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 900.4375,
+     "w": 568,
+     "h": 152.78125,
+     "font": 42,
+     "color": "rgb(43, 36, 32)",
+     "text": "200 € qui restent sur ton compte en janvier."
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 519.875,
+     "w": 206.390625,
+     "h": 86.375,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "8 personnes × 50 €"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 612.25,
+     "w": 206.390625,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "sans budget"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 724.25,
+     "w": 208.234375,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Budget fixé"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 773.4375,
+     "w": 208.234375,
+     "h": 80,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "25 € par personne"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-07-cadeaux-noel-pression/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-cadeaux-noel-a",
+   "note": null,
+   "scale": 0.96,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 307058,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 227.765625,
+     "h": 50,
+     "font": 21.12,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA MÉTHODE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 296,
+     "w": 568,
+     "h": 225.890625,
+     "font": 71.04,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ton budget de Noël en 3 gestes."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 561.890625,
+     "w": 568,
+     "h": 175.46875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "1 Fixe un montant total avant d'entrer dans un magasin"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 759.359375,
+     "w": 568,
+     "h": 136.46875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "2 Divise-le par prénom 200 € ÷ 8 = 25 € chacun"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 917.828125,
+     "w": 568,
+     "h": 216.9375,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 Propose un tirage au sort un cadeau par personne, pas huit"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 586.890625,
+     "w": 380.5,
+     "h": 41.46875,
+     "font": 34.56,
+     "color": "rgb(43, 36, 32)",
+     "text": "Fixe un montant total"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 634.359375,
+     "w": 380.5,
+     "h": 78,
+     "font": 30.72,
+     "color": "rgb(74, 64, 56)",
+     "text": "avant d'entrer dans un magasin"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 784.359375,
+     "w": 380.5,
+     "h": 41.46875,
+     "font": 34.56,
+     "color": "rgb(43, 36, 32)",
+     "text": "Divise-le par prénom"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 831.828125,
+     "w": 380.5,
+     "h": 39,
+     "font": 30.72,
+     "color": "rgb(74, 64, 56)",
+     "text": "200 € ÷ 8 = 25 € chacun"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 942.828125,
+     "w": 380.5,
+     "h": 82.9375,
+     "font": 34.56,
+     "color": "rgb(43, 36, 32)",
+     "text": "Propose un tirage au sort"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 1031.765625,
+     "w": 380.5,
+     "h": 78,
+     "font": 30.72,
+     "color": "rgb(74, 64, 56)",
+     "text": "un cadeau par personne, pas huit"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-07-cadeaux-noel-pression/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-cadeaux-noel-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 274172,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 313.75,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Le plus beau cadeau, c'est un janvier serein."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 678.25,
+     "w": 568,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Pour eux comme pour toi : moins de stress, autant d'attention."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-07-cadeaux-noel-pression/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-cadeaux-noel-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 292113,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 313.75,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Offre avec le cœur. Pas avec ton découvert."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 678.25,
+     "w": 568,
+     "h": 93.59375,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "C'est l'étape 1 du bonus du guide : budget et flux d'argent."
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 811.84375,
+     "w": 568,
+     "h": 140,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Guide gratuit : lien dans ma bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "fb": {
+  "file": "media/2026/12/2026-12-07-cadeaux-noel-pression/fb-01.jpg",
+  "scale": 0.98,
+  "overflow": false,
+  "scene": "ia-v8-cadeaux-noel-a",
+  "bytes": 313930,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 565.375,
+    "h": 52,
+    "font": 21.56,
+    "color": "rgb(62, 58, 47)",
+    "text": "BUDGET DE NOËL · PRESSION SOCIALE"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 298,
+    "w": 574,
+    "h": 382.25,
+    "font": 90.16,
+    "color": "rgb(43, 36, 32)",
+    "text": "Tu offres pour faire plaisir. Ou pour ne pas décevoir ?"
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 746.75,
+    "w": 574,
+    "h": 94.53125,
+    "font": 35.28,
+    "color": "rgb(74, 64, 56)",
+    "text": "Ton budget de Noël paie parfois ta culpabilité."
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 62,
+    "w": 312.8125,
+    "h": 40,
+    "font": 40,
+    "color": "rgb(43, 36, 32)",
+    "text": "VALORISLAB"
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 110,
+    "w": 312.8125,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(142, 106, 44)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(74, 64, 56)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

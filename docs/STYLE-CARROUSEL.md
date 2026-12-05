@@ -1,4 +1,31 @@
-# Charte carrousel VALORISLAB v7 « moderne » (validée définitivement par Laurent le 20/11/2026, en vigueur pour tous les posts)
+# Charte carrousel VALORISLAB v8 « premium Bruxelles » (demande de Laurent du 05/12/2026, en vigueur pour tous les nouveaux posts)
+
+Modèles fournis par Laurent : `kit/assets/references/carrousel-v8/ref-01.jpg` à `ref-10.jpg` (référence de STYLE uniquement : jamais leurs sujets, leurs textes ni leurs chiffres). Direction artistique de départ : canvas « VALORISLAB — DA réseaux sociaux » (01/12/2026). Gabarit `kit/templates/slide-v8.html.j2`, contenu `"charte": "v8"`, rendu par `kit/render.py` (`render_v8`). La v7 et les chartes antérieures ne servent plus qu'à re-rendre d'anciens contenus.
+
+## Ce qu'on voit sur chaque slide
+- **Photo IA pleine page** (1080 × 1350) : le protagoniste (polo noir, pantalon noir, montre, carrure athlétique, référence `kit/assets/protagonist/ref-polo-noir.jpg`) dans une scène lumineuse de Bruxelles (Grand-Place, terrasse, appartement clair, rue décorée), lumière dorée naturelle, palette ivoire, beige, pierre, touches d'or, plantes vertes. Le protagoniste est dans la **moitié droite** ; la moitié gauche et le haut restent clairs pour le texte. Variante sans personnage : objets du quotidien sur marbre ou bois (café, carnet ivoire, téléphone retourné, fleurs blanches), texte en haut.
+- **Voile ivoire** côté texte (`veil` : `side` = gauche, par défaut avec le protagoniste ; `top` = haut, pour une scène d'objets ; `soft` = voile plein, rare).
+- **En-tête** : emblème V doré + filet + « VALORISLAB » (capitales espacées) / « Finance Belgique » (or), compteur « 01 / 07 » dans une pilule à bord or, filet or sous l'en-tête.
+- **Pastille de rubrique** (beige, capitales espacées) : sur la couverture le `tag` (« INVESTIR EN BOURSE · LE PREMIER PAS »), ensuite le `kicker` de l'arc (« LE BLOCAGE », « LE CONTRE-PIED », « LA RÉALITÉ », « LA MÉTHODE », « LE DÉCLIC », « LA CONCLUSION »).
+- **Titre** Outfit Medium, casse de phrase, noir encre `#2B2420` ; la partie entre `*…*` passe **en or `#8E6A2C` sur sa propre ligne** (le contre-pied, la chute). Couverture 92 px (80 minimum, 5 lignes maximum), intérieur 74 px.
+- **Filet or court**, puis le **sous-texte** Outfit Regular 36 px (gras = encre) ou une **citation** en Cormorant italique (`quote`, `qbox`, `note`).
+- **Cartes vitrées** (`steps`, `options`) : fond ivoire translucide, bord or, carré beige avec numéro ou lettre, filet or vertical, pastille de valeur à droite. Aussi : `recap`, `receipt`, `phone` + `messages` (conversation fictive, bulle `flag` cerclée d'or), `big`.
+- **Pied** discret : « valorislab.be · Contenu éducatif, pas un conseil financier » (au-dessus de la zone TikTok de 160 px).
+- **Pas de faux bouton de swipe** (DA du 01/12/2026). Seul bouton : sur la dernière slide, pilule or « Guide gratuit : lien dans ma bio ».
+
+## Images IA (1 à 2 par post, demande de Laurent du 05/12/2026)
+- Chaque contenu a **2 images neuves** (Make 8230680, `reference_url` = URL raw GitHub au SHA de `kit/assets/protagonist/ref-polo-noir.jpg`) : **A** (couverture : le problème, émotion visible) et **B** (la solution : calme, reprise de contrôle), ou B sans personnage (objets). Les slides alternent A et B (`photo` sur chaque slide, `photo_pos` si besoin) ; la dernière slide reprend A ou B (`cta_photo`).
+- Prompt (testé le 05/12/2026, 6 images acceptées du premier coup) : voir `docs/RUNBOOK.md`, étape 5.
+- Contrôle : relecture en grand (visage fidèle à la référence, aucun texte, chiffre, logo, enseigne ni écran lisible, pas de main déformée, moitié gauche dégagée). Image rejetée : un seul nouvel essai, sinon image v8 du catalogue (`style: "v8-premium-bruxelles"`).
+
+## Contrôles (bloquants)
+`render.py` (v8) : 5 à 7 slides (7 par défaut), couverture photo obligatoire, titre ≤ 12 mots, ≥ 80 px, ≤ 5 lignes, rien hors zone (40 px, 160 px en bas), rien coupé ni sous l'en-tête ou le pied, bulles dans l'écran, texte réduit sous 90 % signalé. Puis `text_check.py`, `seo_check.py`, `validate.py`, `qa.py` (contraste mesuré sur la photo, zones TikTok, tailles ≥ 30 px).
+
+---
+
+# Archive : charte v7 « moderne » (20/11/2026)
+
+Charte v7 (validée par Laurent le 20/11/2026, remplacée par la v8 le 05/12/2026)
 
 Inspiration : style des carrousels « studio » modernes envoyés par Laurent (référence de STYLE uniquement : aucune de leurs images, aucun texte, aucune couleur de marque reprise). Gabarit `kit/templates/slide-v7.html.j2`, contenu `"charte": "v7"`, rendu par `kit/render.py` (même chaîne que la v6). Maquette de départ : `reports/maquettes/maquette-v7-moderne.jpg`, prototype `kit/prototypes/v7-moderne.py`. Le brief (`docs/brief-refonte-carrousels-2026-11.md`, sections 2 à 7) reste la règle éditoriale.
 

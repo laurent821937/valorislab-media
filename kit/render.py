@@ -407,6 +407,161 @@ def render_v6(c, a, ver="v6"):
     sys.exit(1 if report["errors"] else 0)
 
 
+# ---------------------------------------------------------------- charte v8 « premium Bruxelles » (Laurent, 05/12/2026)
+LAYOUT_JS_V8 = """() => {
+  const roles = {kicker: '.pill', title: '.title', lead: '.sub,.cta-line', body: '.quote span,.qbox span',
+    stat: '.big,.card .v,.rt span:last-child', statLabel: '.big-l,.chead b,.chead span,.rh,.rt span:first-child',
+    card: '.card,.phone,.receipt,.recap,.qbox', note: '.note,.source,.fict', listItem: '.msg,.card .t b,.card .t span,.rr,.recap .r',
+    button: '.cta', brand: '.brand b,.brand span', count: '.count', disclaimer: '.foot'};
+  const boxes = [];
+  for (const [role, q] of Object.entries(roles)) {
+    document.querySelectorAll(q).forEach(e => {
+      const r = e.getBoundingClientRect(), cs = getComputedStyle(e);
+      boxes.push({role, x: r.x, y: r.y, w: r.width, h: r.height, font: parseFloat(cs.fontSize),
+                  color: cs.color, text: (e.innerText || '').replace(/\\s+/g, ' ').slice(0, 70)});
+    });
+  }
+  return {boxes, hero: null};
+}"""
+
+CLIP_JS_V8 = """() => {
+  const out = [], W = innerWidth, H = innerHeight;
+  const lab = e => (e.innerText || e.className).replace(/\\s+/g, ' ').slice(0, 40);
+  document.querySelectorAll('.pill,.title,.sub,.quote,.card,.phone,.receipt,.recap,.qbox,.big,.note,.source,.cta,.cta-line,.fict,.count,.foot').forEach(e => {
+    const r = e.getBoundingClientRect();
+    if (r.width < 2) return;
+    if (r.left < 40 || r.right > W - 40 || r.top < 40 || r.bottom > H - 160)
+      out.push(`élément « ${lab(e)} » hors zone (${Math.round(r.left)}–${Math.round(r.right)} × ${Math.round(r.top)}–${Math.round(r.bottom)} px)`);
+  });
+  const M = document.getElementById('main').getBoundingClientRect();
+  document.querySelectorAll('#main > *, #main .stage > *').forEach(e => { const r = e.getBoundingClientRect();
+    if (r.bottom > M.bottom + 0.5 || r.right > M.right + 0.5) out.push(`élément « ${lab(e)} » coupé en bas ou à droite`); });
+  document.querySelectorAll('.screen').forEach(sc => { const S = sc.getBoundingClientRect();
+    sc.querySelectorAll('.msg').forEach(e => { const r = e.getBoundingClientRect();
+      if (r.left < S.left + 14 || r.right > S.right - 14 || r.bottom > S.bottom - 10) out.push(`bulle « ${lab(e)} » coupée ou collée au bord de l'écran`); }); });
+  document.querySelectorAll('.msg,.card .t b,.card .v,.big,.rr span').forEach(e => {
+    if (e.scrollWidth > e.clientWidth + 1) out.push(`texte coupé dans « ${lab(e)} »`); });
+  const hit = (a, b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
+  const blockers = [...document.querySelectorAll('.head,.fict,.foot')];
+  document.querySelectorAll('#main > *').forEach(e => { const r = e.getBoundingClientRect();
+    blockers.forEach(b => { if (hit(r, b.getBoundingClientRect())) out.push(`« ${lab(e)} » chevauche « ${lab(b)} »`); }); });
+  return out;
+}"""
+
+
+def render_v8(c, a):
+    """Charte v8: AI photo per slide (protagonist or scene), ivory veil on the text side, brand header and
+    counter on every slide, kicker pill, Outfit title ending in gold, glass cards, guide CTA last."""
+    cid, date, slides = c["id"], c["date"], c["slides"]
+    n = len(slides)
+    f = FORMATS["feed"]
+    tag = c.get("tag") or FORMAT_TAGS.get(c.get("format", ""), "")
+    cover = next(s for s in slides if s["type"] == "cover")
+    cat = scene_catalog()
+
+    def photo_of(key, pos=None):
+        if not key:
+            return None
+        meta = cat.get(key, {})
+        src = KIT / "assets" / "scenes" / meta.get("file", "")
+        if not meta or not src.exists():
+            print(f"photo introuvable dans le catalogue : {key}", file=sys.stderr)
+            sys.exit(2)
+        return dict(src=f"../assets/scenes/{src.name}", pos=pos or meta.get("focus", "50% 50%"), name=key,
+                    veil=meta.get("veil", "side"))
+
+    def slide_photo(s):
+        if s["type"] in ("cover", "hook"):
+            v = cover.get("visual") or {}
+            return photo_of(v.get("photo"), v.get("pos"))
+        if s["type"] == "cta":
+            return photo_of(s.get("photo") or c.get("cta_photo"), s.get("photo_pos") or c.get("cta_photo_pos"))
+        return photo_of(s.get("photo"), s.get("photo_pos"))
+
+    out_dir = pathlib.Path(a.out) / date[:4] / date[5:7] / cid
+    out_dir.mkdir(parents=True, exist_ok=True)
+    env = Environment(loader=FileSystemLoader(str(KIT / "templates")), autoescape=True)
+    env.filters["md"] = md
+    tpl = env.get_template("slide-v8.html.j2")
+    kit_version = (KIT / "RENDER_VERSION").read_text().strip()
+    report = {"id": cid, "charte": "v8", "kit_version": kit_version, "format": c.get("format", ""), "bg": "light",
+              "cover_visual": "photo", "files": [], "errors": [], "warnings": []}
+    if words(cover["title"]) + (1 if cover.get("number") else 0) > 12:
+        report["errors"].append(f"couverture : titre de {words(cover['title'])} mots (+ chiffre), 12 au maximum")
+    if cover.get("subtitle") and words(cover["subtitle"]) > 14:
+        report["errors"].append(f"couverture : sous-titre de {words(cover['subtitle'])} mots, 14 au maximum")
+    if not 5 <= n <= 7:
+        report["errors"].append(f"{n} slides : la charte v8 en demande 5 à 7")
+    if slides[-1]["type"] != "cta":
+        report["errors"].append("la dernière slide doit être la conclusion avec le guide (type cta)")
+    if not (cover.get("visual") or {}).get("photo"):
+        report["errors"].append("couverture : photo IA obligatoire en charte v8 (visual.photo)")
+    for i, s in enumerate(slides[1:-1], 2):
+        txt = " ".join(str(s.get(k) or "") for k in ("title", "body", "quote", "note", "qbox"))
+        txt += " " + " ".join(m.get("text", "") for m in s.get("messages", []))
+        txt += " " + " ".join(f"{o.get('label', '')} {o.get('detail', '')}" for o in s.get("options", []) + s.get("steps", []))
+        if words(txt) > 32 + 6 * len(s.get("messages", [])):
+            report["warnings"].append(f"slide {i} : {words(txt)} mots (une idée par slide, 32 mots maximum hors bulles)")
+    tmp = pathlib.Path(tempfile.mkdtemp(dir=KIT / "templates"))
+    tmp_html = KIT / "templates" / "_render.html"
+    emblem = "../assets/logo-emblem.webp"
+
+    def shoot(page, s, i, nn, name):
+        hx, hy = halo_for(f"{cid}-{name}")
+        ph = slide_photo(s)
+        veil = s.get("veil") or ((cover.get("visual") or {}).get("veil") if s["type"] in ("cover", "hook") else None) \
+            or (ph["veil"] if ph else "none")
+        tmp_html.write_text(tpl.render(s=s, i=i, n=nn, tag=tag, emblem=emblem, veil=veil,
+                                       photo_src=ph["src"] if ph else None, photo_pos=ph["pos"] if ph else None,
+                                       halo_x=hx, halo_y=hy, **f), encoding="utf-8")
+        page.goto(tmp_html.as_uri())
+        fit, layout = page.evaluate("window.__fit()"), page.evaluate(LAYOUT_JS_V8)
+        fit["clipped"] = page.evaluate(CLIP_JS_V8)
+        png = tmp / f"{name}.png"
+        page.screenshot(path=str(png), type="png")
+        jpg = out_dir / f"{name}.jpg"
+        Image.open(png).convert("RGB").resize((f["W"], f["H"]), Image.LANCZOS).save(
+            jpg, "JPEG", quality=a.quality, optimize=True, progressive=False, subsampling=0)
+        return fit, layout, jpg, ph
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": f["W"], "height": f["H"]}, device_scale_factor=SS)
+        for i, s in enumerate(slides, 1):
+            fit, layout, jpg, ph = shoot(page, s, i, n, f"feed-{i:02d}")
+            report["files"].append({"file": str(jpg.relative_to(ROOT)), "format": "feed", "slide": i, "type": s["type"],
+                                    "pose": None, "scene": ph["name"] if ph else None, "note": None,
+                                    "scale": fit["scale"], "overflow": fit["overflow"], "title_lines": fit["title_lines"],
+                                    "bytes": jpg.stat().st_size, "W": f["W"], "H": f["H"], "boxes": layout["boxes"], "hero": None})
+            if fit["overflow"]:
+                report["errors"].append(f"feed slide {i}: text overflows even at scale {fit['scale']} -> shorten it")
+            for m in fit["clipped"]:
+                report["errors"].append(f"feed slide {i}: {m}")
+            if fit["scale"] < 0.9:
+                report["warnings"].append(f"feed slide {i}: texte réduit à {int(fit['scale'] * 100)} % (raccourcir)")
+            if s["type"] == "cover":
+                tb = next((b for b in layout["boxes"] if b["role"] == "title"), None)
+                if tb and tb["font"] < 80:
+                    report["errors"].append(f"couverture : titre à {tb['font']:.0f} px après ajustement (80 px minimum) -> raccourcir")
+                if fit["title_lines"] > 5:
+                    report["errors"].append(f"couverture : titre sur {fit['title_lines']} lignes (5 au maximum)")
+        hook = dict(cover, type="hook")
+        fit, layout, jpg, ph = shoot(page, hook, 1, 1, "fb-01")
+        report["fb"] = {"file": str(jpg.relative_to(ROOT)), "scale": fit["scale"], "overflow": fit["overflow"],
+                        "scene": ph["name"] if ph else None, "bytes": jpg.stat().st_size,
+                        "W": f["W"], "H": f["H"], "boxes": layout["boxes"]}
+        browser.close()
+    tmp_html.unlink(missing_ok=True)
+    for x in tmp.iterdir():
+        x.unlink()
+    tmp.rmdir()
+    (out_dir / "render-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps({"out": str(out_dir.relative_to(ROOT)), "charte": "v8", "slides": n,
+                      "min_scale": min(r["scale"] for r in report["files"]),
+                      "warnings": report["warnings"], "errors": report["errors"]}, ensure_ascii=False))
+    sys.exit(1 if report["errors"] else 0)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("content")
@@ -415,6 +570,8 @@ def main():
     a = ap.parse_args()
 
     c = json.loads(pathlib.Path(a.content).read_text(encoding="utf-8"))
+    if c.get("charte") == "v8":
+        return render_v8(c, a)
     if c.get("charte") in ("v6", "v7"):
         return render_v6(c, a, c["charte"])
     cid, date = c["id"], c["date"]  # date: YYYY-MM-DD (planned publication week)

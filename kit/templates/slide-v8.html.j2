@@ -1,0 +1,154 @@
+<!doctype html>
+{# Charte v8 « premium Bruxelles » (demande de Laurent du 05/12/2026, modèles kit/assets/references/carrousel-v8/) :
+   photo IA pleine page (protagoniste en polo noir, Grand-Place, lumière dorée, ivoire), voile ivoire côté texte,
+   en-tête emblème + VALORISLAB | Finance Belgique + compteur 01 / 07, pastille de rubrique, titre Outfit
+   (fin en or), filet or, sous-texte, cartes vitrées à bord or, pas de faux bouton de swipe. #}
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:O;font-weight:300;src:url(../fonts/outfit-latin-300-normal.woff2)}
+@font-face{font-family:O;font-weight:400;src:url(../fonts/outfit-latin-400-normal.woff2)}
+@font-face{font-family:O;font-weight:500;src:url(../fonts/outfit-latin-500-normal.woff2)}
+@font-face{font-family:O;font-weight:600;src:url(../fonts/outfit-latin-600-normal.woff2)}
+@font-face{font-family:O;font-weight:700;src:url(../fonts/outfit-latin-700-normal.woff2)}
+@font-face{font-family:O;font-weight:400;src:url(../fonts/outfit-latin-ext-400-normal.woff2);unicode-range:U+0100-024F,U+20AC}
+@font-face{font-family:O;font-weight:500;src:url(../fonts/outfit-latin-ext-500-normal.woff2);unicode-range:U+0100-024F,U+20AC}
+@font-face{font-family:O;font-weight:600;src:url(../fonts/outfit-latin-ext-600-normal.woff2);unicode-range:U+0100-024F,U+20AC}
+@font-face{font-family:C;font-weight:500;font-style:italic;src:url(../fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:C;font-weight:600;font-style:italic;src:url(../fonts/cormorant-garamond-latin-600-italic.woff2)}
+@font-face{font-family:C;font-weight:600;src:url(../fonts/cormorant-garamond-latin-600-normal.woff2)}
+:root{--s:1;--iv:250,246,239;--ink:#2B2420;--mute:#4A4038;--gold:#8E6A2C;--gold-l:#C9A86E;--pill:rgba(228,226,211,.92);
+  --glass:rgba(255,253,248,.88);--right:{{ 56 if (veil in ["top","soft","none"] or s.type in ["cover","hook"] and not photo_src) else 0 }}px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:{{ W }}px;height:{{ H }}px;overflow:hidden}
+body{font-family:O,sans-serif;color:var(--ink);position:relative;
+  background:radial-gradient(900px 700px at {{ halo_x }}% {{ halo_y }}%,rgba(255,255,255,.95) 0,transparent 70%),rgb(var(--iv))}
+.photo{position:absolute;inset:0}.photo img{width:100%;height:100%;object-fit:cover;object-position:{{ photo_pos or "50% 50%" }}}
+.veil{position:absolute;inset:0}
+.veil.side{background:linear-gradient(90deg,rgba(var(--iv),.96) 0,rgba(var(--iv),.9) 36%,rgba(var(--iv),.55) 52%,rgba(var(--iv),0) 66%),
+  linear-gradient(180deg,rgba(var(--iv),.9) 0,rgba(var(--iv),0) 16%)}
+.veil.top{background:linear-gradient(180deg,rgba(var(--iv),.97) 0,rgba(var(--iv),.93) 44%,rgba(var(--iv),.45) 62%,rgba(var(--iv),0) 76%)}
+.veil.soft{background:linear-gradient(180deg,rgba(var(--iv),.96) 0,rgba(var(--iv),.9) 58%,rgba(var(--iv),.55) 82%,rgba(var(--iv),.35) 100%)}
+.head{position:absolute;left:56px;right:56px;top:48px;height:104px;display:flex;align-items:center;gap:22px}
+.head img{width:100px;height:100px;object-fit:contain}
+.head .sep{width:1.5px;height:66px;background:var(--gold-l)}
+.brand b{display:block;font-weight:400;font-size:40px;letter-spacing:.2em;line-height:1}
+.brand span{display:block;margin-top:8px;font-weight:400;font-size:22px;letter-spacing:.16em;color:var(--gold)}
+.count{margin-left:auto;border:1.5px solid var(--gold-l);background:rgba(var(--iv),.82);border-radius:999px;padding:12px 30px;font-size:30px;font-weight:400;letter-spacing:.04em}
+.hair{position:absolute;left:56px;right:56px;top:172px;height:1.5px;background:linear-gradient(90deg,var(--gold-l),rgba(201,168,110,.15))}
+#main{position:absolute;left:56px;right:{{ 104 if veil in ["top","soft","none"] else 456 }}px;top:212px;bottom:{{ 214 }}px;display:flex;flex-direction:column;overflow:visible}
+body.t-cover #main,body.t-hook #main{right:{{ 104 if veil in ["top","soft","none"] else 450 }}px}
+.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:14px;background:var(--pill);border-radius:999px;padding:12px 30px;
+  font-weight:600;font-size:calc(22px * var(--s));letter-spacing:.16em;text-transform:uppercase;color:#3E3A2F;margin-bottom:34px;white-space:nowrap}
+.title{font-weight:500;font-size:calc({{ 92 if s.type in ["cover","hook"] else 74 }}px * var(--s));line-height:1.06;letter-spacing:-.02em}
+.title em{font-style:normal;color:var(--gold);display:block}
+.title br+em,.title em.nl{display:block}
+.rule{width:72px;height:2.5px;background:var(--gold-l);margin:34px 0 30px}
+.sub{font-size:calc(36px * var(--s));line-height:1.34;color:var(--mute);font-weight:400}
+.sub strong{color:var(--ink);font-weight:600}.sub em{font-style:normal;color:var(--gold);font-weight:600}
+.quote{display:flex;gap:22px;align-items:stretch;font-family:C;font-style:italic;font-weight:500;font-size:calc(46px * var(--s));line-height:1.2;color:var(--ink)}
+.quote i{flex:none;width:3px;background:var(--gold-l)}
+.stage{position:relative;margin-top:40px;display:flex;flex-direction:column;gap:22px}
+.card{background:var(--glass);border:1.5px solid rgba(201,168,110,.75);border-radius:30px;padding:24px 30px;display:flex;gap:24px;align-items:center;
+  box-shadow:0 16px 40px rgba(90,70,40,.10)}
+.card .l{flex:none;width:76px;height:76px;border-radius:20px;background:#F1EADC;color:var(--gold);display:grid;place-items:center;font-weight:600;font-size:34px}
+.card .bar{flex:none;width:1.5px;align-self:stretch;background:var(--gold-l)}
+.card .t{flex:1;min-width:0}.card .t b{display:block;font-size:calc(36px * var(--s));font-weight:500;line-height:1.2}
+.card .t span{display:block;margin-top:6px;font-size:calc(32px * var(--s));color:var(--mute)}
+.card .v{flex:none;background:var(--pill);border-radius:999px;padding:8px 24px;font-weight:600;font-size:calc(36px * var(--s));white-space:nowrap}
+.card.out{opacity:.62}.card.out .v{text-decoration:line-through}
+.card.win{border-color:var(--gold);box-shadow:0 0 0 3px rgba(142,106,44,.25),0 16px 40px rgba(90,70,40,.12)}
+.qbox{background:var(--pill);border-radius:30px;padding:26px 34px;display:flex;gap:24px;align-items:center;font-family:C;font-style:italic;font-weight:600;
+  font-size:calc(42px * var(--s));line-height:1.2}
+.qbox i{flex:none;width:2px;align-self:stretch;background:var(--gold)}
+.big{font-weight:600;font-size:calc(150px * var(--s));letter-spacing:-.04em;line-height:1;color:var(--gold);white-space:nowrap}
+.big-l{font-size:calc(34px * var(--s));color:var(--mute);margin-top:8px}
+.recap{background:var(--glass);border:1.5px solid rgba(201,168,110,.75);border-radius:30px;padding:30px 36px;display:flex;flex-direction:column;gap:16px}
+.recap .sh{font-size:22px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.recap div.r{display:flex;gap:18px;align-items:baseline;font-size:calc(36px * var(--s));font-weight:500;line-height:1.25}.recap div.r b{color:var(--gold)}
+.receipt{width:600px;background:#fff;border-radius:22px;padding:30px 36px 32px;box-shadow:0 26px 60px rgba(90,70,40,.16)}
+.rh{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:22px;color:var(--gold);padding-bottom:16px;border-bottom:1.5px solid #EDE3D3}
+.rr,.rt{display:flex;justify-content:space-between;gap:20px;font-size:30px;padding:12px 0}.rr{border-bottom:1px solid #F1EADC}
+.rt{font-weight:600;font-size:38px;padding-top:20px}.rt span:last-child{background:var(--pill);border-radius:14px;padding:2px 16px}
+.phone{width:470px;height:560px;border-radius:64px;background:#1b1a18;padding:12px;box-shadow:0 34px 70px rgba(60,45,25,.22)}
+.screen{width:100%;height:100%;border-radius:52px;background:#FBF9F5;overflow:hidden;position:relative;padding:60px 20px 18px}
+.isl{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:32px;border-radius:18px;background:#1b1a18}
+.tm{position:absolute;top:18px;left:40px;font-weight:600;font-size:20px}
+.chead{display:flex;align-items:center;gap:12px;padding:4px 6px 16px;border-bottom:1px solid #EDE3D3;margin-bottom:16px}
+.av{width:50px;height:50px;border-radius:50%;background:#E4DCCB;display:grid;place-items:center;font-weight:600;color:#fff;font-size:22px}
+.chead b{display:block;font-size:26px;font-weight:600}.chead span{font-size:18px;color:#6c6257}
+.msg{max-width:84%;font-size:30px;line-height:1.28;padding:14px 20px;border-radius:24px;margin:0 6px 12px 4px;width:fit-content}
+.msg.them{background:#fff;border-bottom-left-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.msg.me{background:#8E6A2C;color:#fff;margin-left:auto;border-bottom-right-radius:8px}
+.msg.flag{outline:3px solid var(--gold-l);outline-offset:3px}
+.note{margin-top:22px;font-family:C;font-style:italic;font-size:calc(30px * var(--s));color:var(--mute);line-height:1.3}
+.source{margin-top:14px;font-size:22px;color:var(--mute)}
+.fict{position:absolute;left:56px;bottom:214px;background:rgba(var(--iv),.86);border:1px solid var(--gold-l);border-radius:999px;font-size:22px;color:var(--mute);padding:8px 20px}
+.foot{position:absolute;left:56px;bottom:176px;font-size:20px;color:var(--mute);letter-spacing:.02em;background:rgba(var(--iv),.7);border-radius:999px;padding:4px 14px}
+.cta{display:inline-flex;align-self:flex-start;align-items:center;gap:20px;margin-top:40px;color:#FAF6EF;border-radius:999px;padding:22px 40px 22px 30px;
+  background:linear-gradient(180deg,#A8803A 0,#7E5D24 100%);box-shadow:0 18px 40px rgba(110,80,30,.32),inset 0 1px 0 rgba(255,255,255,.35);font-weight:600;font-size:calc(38px * var(--s))}
+.cta svg{width:44px;height:44px}
+.cta-line{font-size:calc(36px * var(--s));line-height:1.3;color:var(--mute)}.cta-line strong{color:var(--ink);font-weight:600}
+</style></head>
+{% set v = s.visual or {} %}
+<body class="t-{{ s.type }}">
+{% if photo_src %}<div class="photo"><img src="{{ photo_src }}" alt=""></div><div class="veil {{ veil }}"></div>{% endif %}
+<div class="head"><img src="{{ emblem }}" alt=""><div class="sep"></div><div class="brand"><b>VALORISLAB</b><span>Finance Belgique</span></div>
+  {% if s.type != "hook" %}<div class="count">{{ "%02d"|format(i) }} / {{ "%02d"|format(n) }}</div>{% endif %}</div>
+<div class="hair"></div>
+<div id="main">
+{% if s.type in ["cover", "hook"] %}
+  {% if tag %}<div class="pill">{{ tag }}</div>{% endif %}
+  {% if s.number %}<div class="big">{{ s.number }}</div>{% endif %}
+  <div class="title">{{ s.title|md }}</div>
+  {% if s.subtitle %}<div class="rule"></div><div class="sub">{{ s.subtitle|md }}</div>{% endif %}
+{% elif s.type == "cta" %}
+  <div class="pill">{{ s.kicker or "La conclusion" }}</div>
+  <div class="title">{{ s.title|md }}</div>
+  <div class="rule"></div>
+  <div class="cta-line">{{ s.body|md }}</div>
+  <div class="cta"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H8l-4 4z"/></svg>{{ s.button or "Guide gratuit : lien dans ma bio" }}</div>
+{% else %}
+  {% if s.kicker %}<div class="pill">{{ s.kicker }}</div>{% endif %}
+  {% if s.type == "verdict" and s.stamp %}<div class="big">{{ s.stamp }}</div>{% endif %}
+  {% if s.title %}<div class="title">{{ s.title|md }}</div>{% endif %}
+  {% if s.body or s.quote %}<div class="rule"></div>{% endif %}
+  {% if s.body %}<div class="sub">{{ s.body|md }}</div>{% endif %}
+  {% if s.quote %}<div class="quote"><i></i><span>{{ s.quote|md }}</span></div>{% endif %}
+  {% set has_vis = s.phone or s.receipt or s.options or s.steps or s.big or s.recap or s.qbox %}
+  {% if has_vis %}
+  <div class="stage">
+    {% if s.phone %}<div class="phone"><div class="screen"><div class="isl"></div><div class="tm">{{ s.phone.time or "21:47" }}</div>
+      <div class="chead"><div class="av">?</div><div><b>{{ s.phone.contact or "Inconnu" }}</b><span>{{ s.phone.status or "Conversation fictive" }}</span></div></div>
+      {% for m in s.messages %}<div class="msg {{ m.from or 'them' }}{% if m.flag %} flag{% endif %}">{{ m.text|md }}</div>{% endfor %}</div></div>{% endif %}
+    {% if s.receipt %}<div class="receipt"><div class="rh">{{ s.receipt.title }}</div>{% for r in s.receipt.rows %}<div class="rr"><span>{{ r[0] }}</span><span>{{ r[1] }}</span></div>{% endfor %}
+      <div class="rt"><span>{{ s.receipt.total[0] }}</span><span>{{ s.receipt.total[1] }}</span></div></div>{% endif %}
+    {% if s.options %}{% for o in s.options %}<div class="card{% if o.state == 'out' %} out{% endif %}{% if o.state == 'win' %} win{% endif %}"><div class="l">{{ o.letter }}</div><div class="bar"></div><div class="t"><b>{{ o.label|md }}</b>{% if o.detail %}<span>{{ o.detail|md }}</span>{% endif %}</div>{% if o.value %}<div class="v">{{ o.value }}</div>{% endif %}</div>{% endfor %}{% endif %}
+    {% if s.steps %}{% for it in s.steps %}<div class="card"><div class="l">{{ it.icon or loop.index }}</div><div class="bar"></div><div class="t"><b>{{ it.title|md }}</b>{% if it.sub %}<span>{{ it.sub|md }}</span>{% endif %}</div>{% if it.value %}<div class="v">{{ it.value }}</div>{% endif %}</div>{% endfor %}{% endif %}
+    {% if s.big %}<div><div class="big">{{ s.big.value }}</div>{% if s.big.label %}<div class="big-l">{{ s.big.label|md }}</div>{% endif %}</div>{% endif %}
+    {% if s.recap %}<div class="recap"><div class="sh">{{ s.recap.head or "À enregistrer" }}</div>{% for r in s.recap['items'] %}<div class="r"><b>✓</b><span>{{ r|md }}</span></div>{% endfor %}</div>{% endif %}
+    {% if s.qbox %}<div class="qbox"><i></i><span>{{ s.qbox|md }}</span></div>{% endif %}
+  </div>
+  {% endif %}
+  {% if s.note %}<div class="note">{{ s.note|md }}</div>{% endif %}
+  {% if s.source %}<div class="source">Source : {{ s.source }}</div>{% endif %}
+{% endif %}
+</div>
+{% if s.type in ["cover", "hook"] and v.fict %}<div class="fict">{{ v.fict }}</div>{% endif %}
+<div class="foot">valorislab.be · Contenu éducatif, pas un conseil financier</div>
+<script>
+window.__fit = async () => {
+  await document.fonts.ready;
+  await Promise.all([...document.images].map(im => im.complete ? 1 : new Promise(r => { im.onload = im.onerror = r; })));
+  const m = document.getElementById('main');
+  let s = 1;
+  const root = document.documentElement;
+  root.style.setProperty('--s', s);
+  const wide = () => [...m.querySelectorAll('.big,.card .v,.title,.cta')].some(e => e.getBoundingClientRect().right > m.getBoundingClientRect().right + 1);
+  const over = () => m.scrollHeight > m.clientHeight + 1 || m.scrollWidth > m.clientWidth + 1 || wide();
+  while (over() && s > 0.6) { s = +(s - 0.02).toFixed(2); root.style.setProperty('--s', s); }
+  const t = document.querySelector('.title');
+  const lines = t ? Math.round(t.getBoundingClientRect().height / (parseFloat(getComputedStyle(t).fontSize) * 1.06)) : 0;
+  return {scale: s, overflow: over(), title_lines: lines};
+};
+</script>
+</body></html>

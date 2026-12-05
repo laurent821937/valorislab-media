@@ -40,7 +40,7 @@ def check(path):
     slides = c.get("slides", [])
     cover = next((s for s in slides if s.get("type") == "cover"), {})
     second = slides[1] if len(slides) > 1 else {}
-    on_screen = " ".join(str(x) for x in (cover.get("title"), cover.get("subtitle"), cover.get("kicker") or c.get("kicker"),
+    on_screen = " ".join(str(x) for x in (cover.get("title"), cover.get("subtitle"), cover.get("kicker") or c.get("kicker"), c.get("tag"),
                                             second.get("title")))
     if not has(on_screen, kw):
         errors.append(f"mot-clé « {kw} » absent du texte de la couverture et du titre de la slide 2")

@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-07-cadeaux-noel-pression",
+ "date": "2026-12-07",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Budget de Noël · Pression sociale",
+ "bg": "light",
+ "theme": "budget",
+ "pillar": "budget",
+ "topic": "Cadeaux de Noël et pression sociale : offrir pour ne pas décevoir ; exemple fictif 8 personnes × 50 € = 400 € contre un budget fixé de 200 € (25 € par personne) ; méthode : montant total, division par prénom, tirage au sort",
+ "keywords": [
+  "budget de Noël",
+  "cadeaux de Noël",
+  "pression sociale",
+  "dépenses de fin d'année",
+  "budget"
+ ],
+ "seo": {
+  "keyword": "budget de Noël",
+  "secondary": [
+   "cadeaux",
+   "budget"
+  ],
+  "cluster": "epargne-belgique"
+ },
+ "guide_error": {
+  "chapter": "bonus_finances",
+  "n": 1,
+  "title": "Budget et flux d'argent"
+ },
+ "hook_style": "miroir",
+ "cta_photo": "ia-v8-cadeaux-noel-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Tu offres pour faire plaisir. *Ou pour ne pas décevoir ?*",
+   "subtitle": "Ton budget de Noël paie parfois ta culpabilité.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-cadeaux-noel-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La pression",
+   "photo": "ia-v8-cadeaux-noel-b",
+   "title": "Chaque prénom sur ta liste *coûte un peu plus.*",
+   "body": "Collègues, famille, amis. Tu compares, tu montes d'un cran, pour ne pas paraître radin."
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-cadeaux-noel-a",
+   "title": "Un cadeau cher ne dit pas *« je tiens à toi ».*",
+   "body": "Ce dont on se souvient : l'attention. Rarement le prix."
+  },
+  {
+   "type": "text",
+   "kicker": "La réalité · exemple fictif",
+   "photo": "ia-v8-cadeaux-noel-b",
+   "title": "Même liste, *deux Noëls.*",
+   "steps": [
+    {
+     "icon": "A",
+     "title": "8 personnes × 50 €",
+     "sub": "sans budget",
+     "value": "400 €"
+    },
+    {
+     "icon": "B",
+     "title": "Budget fixé",
+     "sub": "25 € par personne",
+     "value": "200 €"
+    }
+   ],
+   "qbox": "200 € qui restent sur ton compte en janvier."
+  },
+  {
+   "type": "text",
+   "kicker": "La méthode",
+   "photo": "ia-v8-cadeaux-noel-a",
+   "title": "Ton budget de Noël *en 3 gestes.*",
+   "steps": [
+    {
+     "title": "Fixe un montant total",
+     "sub": "avant d'entrer dans un magasin"
+    },
+    {
+     "title": "Divise-le par prénom",
+     "sub": "200 € ÷ 8 = 25 € chacun"
+    },
+    {
+     "title": "Propose un tirage au sort",
+     "sub": "un cadeau par personne, pas huit"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-cadeaux-noel-b",
+   "title": "Le plus beau cadeau, *c'est un janvier serein.*",
+   "body": "Pour eux comme pour toi : moins de stress, **autant d'attention**."
+  },
+  {
+   "type": "cta",
+   "title": "Offre avec le cœur. *Pas avec ton découvert.*",
+   "body": "C'est l'étape 1 du bonus du guide : **budget et flux d'argent**."
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur le budget de Noël et la pression des cadeaux : le protagoniste dans une rue de Bruxelles décorée, sacs cadeaux à la main ; exemple fictif 8 personnes × 50 € = 400 € contre un budget fixé de 200 € ; méthode en 3 gestes pour garder un budget de Noël serein.",
+ "captions": {
+  "instagram": "Budget de Noël : tu offres pour faire plaisir… ou pour ne pas décevoir.\nChaque prénom sur la liste coûte un peu plus. Le déclic est en slide 6.\nEt toi, tu fixes un budget cadeaux avant de commencer ?\n\nExemple fictif avec 8 personnes sur la liste. Fixer un budget de Noël avant les magasins évite les mauvaises surprises en janvier. Contenu éducatif, pas un conseil financier.\n\n#budget #noel #cadeaux #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "facebook": "Budget de Noël : tu offres pour faire plaisir… ou pour ne pas décevoir.\nChaque prénom sur la liste coûte un peu plus. Le déclic est en slide 6.\nEt toi, tu fixes un budget cadeaux avant de commencer ?\n\nExemple fictif. Contenu éducatif, pas un conseil financier.\n\n#budget #noel #cadeaux #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "tiktok_title": "Budget de Noël : offrir pour ne pas décevoir ?",
+  "tiktok": "Budget de Noël : tu offres pour faire plaisir… ou pour ne pas décevoir. Le déclic est en slide 6. Et toi, tu fixes un budget cadeaux avant de commencer ? Exemple fictif. Contenu éducatif, pas un conseil financier. #budget #noel #cadeaux #belgique Guide gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Exemple et montants fictifs (aucun chiffre officiel)",
+  "Calcul VALORISLAB en Python : 8 × 50 = 400 € ; 200 ÷ 8 = 25 € ; 400 − 200 = 200 €"
+ ],
+ "virality": {
+  "score": 83,
+  "detail": {
+   "retention": 21,
+   "couverture": 18,
+   "situation": 20,
+   "difference": 14,
+   "guide": 8,
+   "conformite": 10
+  },
+  "note": "Moment du calendrier (cadeaux de décembre), émotion assumée (peur de décevoir), contre-pied sur la valeur d'un cadeau, méthode simple, fin positive.",
+  "hook_variants": [
+   "Tu offres pour faire plaisir. *Ou pour ne pas décevoir ?*",
+   "Un cadeau cher ne dit pas *« je tiens à toi ».*",
+   "8 cadeaux à 50 €. *Ton janvier dit merci ?*",
+   "Personne ne t'oblige à offrir *plus que tu ne peux.*",
+   "POV : tu montes d'un cran *pour ne pas paraître radin.*"
+  ],
+  "hook_variant_styles": [
+   "miroir",
+   "contre-pied",
+   "chiffre-choc",
+   "permission",
+   "pov"
+  ],
+  "mecanismes": [
+   "Dépenser sans culpabilité",
+   "Un plan en étapes à enregistrer (3 gestes)"
+  ]
+ },
+ "spoilers": [
+  "janvier serein",
+  "tirage au sort"
+ ],
+ "fb": {}
+}

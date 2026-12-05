@@ -21,7 +21,10 @@ import json, pathlib, re, sys, unicodedata
 
 END = "Guide gratuit : lien dans ma bio."
 HOOK_STYLES = {"scene", "miroir", "chiffre-choc", "mythe", "defi", "avant-apres", "moment", "message",
-               "contre-intuitif", "liste", "personnage", "episode", "pov", "objet"}
+               "contre-intuitif", "liste", "personnage", "episode", "pov", "objet",
+               # charte v8 (05/12/2026) : bibliothèque docs/HOOKS.md
+               "contre-pied", "verite-cachee", "comparaison", "confession", "erreur-commune", "identite",
+               "consequence", "urgence", "histoire", "question-choc", "autorite", "permission"}
 JARGON = ["etf", "tob", "taeg", "ter", "précompte", "capitalisant", "distribuant", "cfd", "levier", "reynders",
           "domiciliation", "staking", "wallet", "dividende", "obligation", "tracker", "plus-value"]
 
@@ -92,7 +95,7 @@ def check(path):
             if len(first.split("\n")) > 3:
                 errors.append(f"{net} : {len(first.splitlines())} lignes avant la première ligne vide (3 au maximum)")
     cover = next((s for s in slides if s.get("type") == "cover"), {})
-    if c.get("charte") == "v7":
+    if c.get("charte") in ("v7", "v8"):
         # human tone (Laurent, 20/11/2026): hook style in rotation, no jargon on the cover
         hs = c.get("hook_style")
         if hs not in HOOK_STYLES:
