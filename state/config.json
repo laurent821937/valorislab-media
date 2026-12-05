@@ -37,5 +37,13 @@
     "repo": "laurent821937/valorislab-media",
     "branch": "main",
     "rawBase": "https://raw.githubusercontent.com/laurent821937/valorislab-media"
+  },
+  "charte": {
+    "version": "v8",
+    "since": "2026-12-05",
+    "slides": 7,
+    "ai_images_per_post": 2,
+    "protagonist_reference": "kit/assets/protagonist/ref-polo-noir.jpg",
+    "cta": "Guide gratuit : lien dans ma bio"
   }
 }
