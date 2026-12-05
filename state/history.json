@@ -638,6 +638,102 @@
    ],
    "requeued": true,
    "requeued_as": "2026-11-30-adresse-crypto-historique"
+  },
+  {
+   "id": "2026-12-07-peur-investir",
+   "date": "2026-12-07",
+   "source": "auto",
+   "charte": "v8",
+   "pillar": "bourse",
+   "theme": "bourse",
+   "format": "ARC",
+   "hook_style": "contre-pied",
+   "topic": "Peur de commencer à investir en bourse : on lit, on compare, on attend ; le blocage vient d'un cadre absent (objectif, coussin de sécurité, montant mensuel), pas d'un manque d'info",
+   "keywords": [
+    "investir en bourse",
+    "peur d'investir",
+    "commencer à investir",
+    "débutant",
+    "objectif"
+   ],
+   "buffer": {
+    "tiktok": {
+     "id": "6b13e87ad04dd1d045f50b1a",
+     "dueAt": "2026-12-08T12:30:00+01:00"
+    },
+    "instagram": {
+     "id": "6b13e888e0bb41a28e5372b3",
+     "dueAt": "2026-12-08T19:26:00+01:00"
+    },
+    "facebook": {
+     "id": "6b13e895518ba082af142429",
+     "dueAt": "2026-12-09T09:54:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-07-cadeaux-noel-pression",
+   "date": "2026-12-07",
+   "source": "auto",
+   "charte": "v8",
+   "pillar": "budget",
+   "theme": "budget",
+   "format": "ARC",
+   "hook_style": "miroir",
+   "topic": "Cadeaux de Noël et pression sociale : offrir pour ne pas décevoir ; exemple fictif 8 personnes × 50 € = 400 € contre un budget fixé de 200 € (25 € par personne) ; méthode : montant total, division par prénom, tirage au sort",
+   "keywords": [
+    "budget de Noël",
+    "cadeaux de Noël",
+    "pression sociale",
+    "dépenses de fin d'année",
+    "budget"
+   ],
+   "buffer": {
+    "instagram": {
+     "id": "6b13e8a7e0bb41a28e538394",
+     "dueAt": "2026-12-09T18:06:00+01:00"
+    },
+    "facebook": {
+     "id": "6b13e8b767dfba605a86feb6",
+     "dueAt": "2026-12-10T09:26:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b13e8c7ef6176db34ea643b",
+     "dueAt": "2026-12-12T08:36:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-07-arnaque-recuperation",
+   "date": "2026-12-07",
+   "source": "auto",
+   "charte": "v8",
+   "pillar": "arnaque",
+   "theme": "arnaque",
+   "format": "ARC",
+   "hook_style": "histoire",
+   "topic": "Fraude « recovery room » (mise en garde FSMA du 26/11/2026) : après une arnaque, de faux avocats ou de fausses autorités promettent de récupérer l'argent contre des frais d'avance ou un accès à l'ordinateur ; réflexes : ne rien payer, ne rien installer, porter plainte",
+   "keywords": [
+    "arnaque",
+    "récupérer argent arnaque",
+    "recovery room",
+    "FSMA",
+    "fraude à l'investissement"
+   ],
+   "buffer": {
+    "instagram": {
+     "id": "6b13e8d967dfba605a8712ed",
+     "dueAt": "2026-12-10T10:51:00+01:00"
+    },
+    "facebook": {
+     "id": "6b13e8e867dfba605a871b6d",
+     "dueAt": "2026-12-11T08:45:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b13e8f8ef6176db34ea80f6",
+     "dueAt": "2026-12-13T09:41:00+01:00"
+    }
+   }
   }
  ],
  "ai_decors": [
