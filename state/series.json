@@ -2,6 +2,6 @@
  "note": "Numérotation continue des séries de la charte v6 (brief, F3 et F8). Incrémenter à chaque contenu programmé du format.",
  "dossier": 1,
  "episode": 1,
- "last_post_protagonist": true,
+ "last_post_protagonist": false,
  "note_protagonist": "Alternance v8 (05/12/2026) : true = le dernier post programmé montrait le protagoniste ; le prochain post sera sans lui."
 }

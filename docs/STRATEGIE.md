@@ -207,6 +207,7 @@ Chaque contenu reçoit une note sur 100, calculée et justifiée dans le champ `
 
 ### Angles et exemples chiffrés déjà publiés (ne pas réutiliser avant 120 jours)
 Un même exemple chiffré, une même comparaison ou une même statistique qu'un post récent est un doublon, même si le titre change.
+- Semaine du 14/12/2026 (v8) : faux crédit avant les fêtes (FSMA 28/10/2026, 34 faux prêteurs, conversation fictive 2 000 € / 150 € de frais) ; argent dans le couple (prorata fictif 2 400 € et 1 600 € = 60 % / 40 %) ; envie de crypto au repas de Noël (attendre 7 jours, erreur Crypto n° 2).
 - Semaine du 07/12/2026 (v8) : peur de commencer à investir (cadre en 3 réponses) ; cadeaux de Noël 8 × 50 € = 400 € contre 200 € (25 € par personne) ; fraude « recovery room » (FSMA 26/11/2026, faux cabinet, 4 000 € fictifs).
 - 26/10/2026 (carrousel banques belges) : frais de fonds 1,5 % vs ETF 0,2 % sur 10 000 € pendant 30 ans à 6 % ; 97 % des fonds actions Europe sous leur indice sur 10 ans (SPIVA) ; compte à vue à 0 % ; prime de fidélité après 12 mois ; exonération des dividendes (833 €) ; conseil bancaire non indépendant.
 - 27/10/2026 : intérêts composés (centime qui double 30 jours, Emma vs Lucas, règle de 72) ; 100 € par mois jusqu'à 65 ans.

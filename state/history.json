@@ -734,6 +734,102 @@
      "dueAt": "2026-12-13T09:41:00+01:00"
     }
    }
+  },
+  {
+   "id": "2026-12-14-faux-credit-fetes",
+   "date": "2026-12-14",
+   "source": "auto",
+   "charte": "v8",
+   "pillar": "arnaque",
+   "theme": "quotidien",
+   "format": "ARC",
+   "hook_style": "scene",
+   "topic": "Besoin d'argent avant les fêtes : faux prêteurs en ligne qui réclament des frais avant le prêt (FSMA, mise en garde du 28/10/2026, 34 nouveaux faux prêteurs) ; 3 réflexes et le vrai filet : un petit coussin de sécurité",
+   "keywords": [
+    "besoin d'argent",
+    "faux crédit",
+    "prêt en ligne",
+    "arnaque au crédit",
+    "FSMA"
+   ],
+   "buffer": {
+    "tiktok": {
+     "id": "6b1bba3efed779e34346faf9",
+     "dueAt": "2026-12-14T09:34:00+01:00"
+    },
+    "instagram": {
+     "id": "6b1bba52052cc8c73fdd75d2",
+     "dueAt": "2026-12-15T19:26:00+01:00"
+    },
+    "facebook": {
+     "id": "6b1bba6460700427ded1b3ec",
+     "dueAt": "2026-12-16T09:54:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-14-argent-couple-non-dits",
+   "date": "2026-12-14",
+   "source": "auto",
+   "charte": "v8",
+   "pillar": "budget",
+   "theme": "relation",
+   "format": "ARC",
+   "hook_style": "verite-cachee",
+   "topic": "Argent dans le couple : les non-dits et les disputes ; le problème vient de l'absence de règles, pas d'amour ; 3 gestes : rendez-vous argent mensuel de 15 minutes, charges communes au prorata (exemple fictif 2 400 € et 1 600 € → 60 % / 40 %), une somme libre chacun",
+   "keywords": [
+    "argent dans le couple",
+    "dispute argent",
+    "budget de couple",
+    "compte commun",
+    "budget"
+   ],
+   "buffer": {
+    "instagram": {
+     "id": "6b1bba76fed779e343470c98",
+     "dueAt": "2026-12-16T18:06:00+01:00"
+    },
+    "facebook": {
+     "id": "6b1bba874e88544f85955e9c",
+     "dueAt": "2026-12-17T09:26:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b1bba9860700427ded1c047",
+     "dueAt": "2026-12-19T08:36:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-14-cousin-crypto-envie",
+   "date": "2026-12-14",
+   "source": "auto",
+   "charte": "v8",
+   "pillar": "crypto",
+   "theme": "avant-investir",
+   "format": "ARC",
+   "hook_style": "pov",
+   "topic": "Au repas de Noël, un proche dit avoir « tout gagné » en crypto ; peur de rater le train (FOMO) ; acheter parce que ça monte, c'est acheter après la hausse ; 3 règles : attendre 7 jours, expliquer l'actif en une phrase, seulement de l'argent qui peut attendre",
+   "keywords": [
+    "investir en crypto",
+    "peur de rater",
+    "acheter crypto",
+    "débutant crypto",
+    "crypto"
+   ],
+   "buffer": {
+    "instagram": {
+     "id": "6b1bbaabfed779e34347119b",
+     "dueAt": "2026-12-17T10:51:00+01:00"
+    },
+    "facebook": {
+     "id": "6b1bbabc4e88544f85956b3d",
+     "dueAt": "2026-12-18T08:45:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b1bbacee7ce130975e503a8",
+     "dueAt": "2026-12-20T09:41:00+01:00"
+    }
+   }
   }
  ],
  "ai_decors": [
