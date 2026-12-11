@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-14-faux-credit-fetes",
+ "date": "2026-12-14",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Besoin d'argent · Faux crédit",
+ "bg": "light",
+ "theme": "quotidien",
+ "pillar": "arnaque",
+ "topic": "Besoin d'argent avant les fêtes : faux prêteurs en ligne qui réclament des frais avant le prêt (FSMA, mise en garde du 28/10/2026, 34 nouveaux faux prêteurs) ; 3 réflexes et le vrai filet : un petit coussin de sécurité",
+ "keywords": [
+  "besoin d'argent",
+  "faux crédit",
+  "prêt en ligne",
+  "arnaque au crédit",
+  "FSMA"
+ ],
+ "seo": {
+  "keyword": "besoin d'argent",
+  "secondary": [
+   "crédit",
+   "arnaque"
+  ],
+  "cluster": "arnaques-finance"
+ },
+ "guide_error": {
+  "chapter": "bonus_finances",
+  "n": 2,
+  "title": "Épargne de précaution"
+ },
+ "hook_style": "scene",
+ "cta_photo": "ia-v8-faux-credit-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Le 18 du mois, compte vide. *Une pub te promet un crédit.*",
+   "subtitle": "Besoin d'argent avant les fêtes ? Lis ceci avant de cliquer.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-faux-credit-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-faux-credit-b",
+   "title": "Les fêtes arrivent. *Le compte ne suit pas.*",
+   "body": "Cadeaux, repas, factures. Une pub promet un prêt facile, sans question. **Tu cliques presque.**"
+  },
+  {
+   "type": "chat",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-faux-credit-a",
+   "title": "Payer *avant de recevoir.*",
+   "phone": {
+    "time": "21:40",
+    "contact": "« Prêteur » en ligne",
+    "status": "Conversation fictive"
+   },
+   "messages": [
+    {
+     "from": "them",
+     "text": "Prêt de 2 000 € accordé."
+    },
+    {
+     "from": "them",
+     "text": "Payez d'abord 150 € de frais.",
+     "flag": true
+    },
+    {
+     "from": "them",
+     "text": "Puis l'argent arrive.",
+     "flag": true
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-faux-credit-b",
+   "title": "Ce n'est pas un crédit. *C'est une arnaque connue.*",
+   "body": "La FSMA a repéré **34 nouveaux faux prêteurs**. Tu n'es pas naïf : ils copient les vraies banques.",
+   "source": "FSMA, mise en garde du 28/10/2026"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-faux-credit-a",
+   "title": "3 réflexes *avant tout crédit en ligne.*",
+   "steps": [
+    {
+     "title": "Aucun frais avant le prêt",
+     "sub": "un vrai prêteur ne demande rien d'avance"
+    },
+    {
+     "title": "Vérifie le prêteur sur fsma.be",
+     "sub": "agrément ou enregistrement"
+    },
+    {
+     "title": "Offre non demandée : stop",
+     "sub": "pub, Facebook, WhatsApp"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-faux-credit-b",
+   "title": "Ton vrai filet de sécurité, *c'est un coussin à toi.*",
+   "body": "Même un petit montant, mis de côté le jour du salaire. **Ce n'est que le début : il existe un plan.**"
+  },
+  {
+   "type": "cta",
+   "title": "Ne paie jamais *pour emprunter.*",
+   "body": "C'est l'étape 2 du bonus du guide : **épargne de précaution**."
+  }
+ ],
+ "alt": "Carrousel VALORISLAB : besoin d'argent avant les fêtes et faux crédit en ligne. Console d'entrée avec enveloppes et portefeuille vide ; conversation fictive avec un faux prêteur qui réclame 150 € de frais avant un prêt de 2 000 € ; 3 réflexes d'après la mise en garde de la FSMA ; un carnet et un bocal près d'une fenêtre sur Bruxelles.",
+ "captions": {
+  "instagram": "Besoin d'argent avant les fêtes : une pub te promet un crédit facile, sans question.\nLa FSMA a repéré 34 nouveaux faux prêteurs en ligne. Le déclic est en slide 6.\nTu as déjà vu passer ce genre d'offre ?\n\nLes faux prêteurs promettent un crédit rapide puis réclament des frais avant de verser quoi que ce soit. Une fois l'argent payé, ils disparaissent. Si tu as besoin d'argent, vérifie toujours le prêteur sur le site de la FSMA. Source : FSMA, mise en garde du 28/10/2026. Conversation fictive. Contenu éducatif, pas un conseil financier.\n\n#arnaque #credit #fsma #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "facebook": "Besoin d'argent avant les fêtes : une pub te promet un crédit facile, sans question.\nLa FSMA a repéré 34 nouveaux faux prêteurs en ligne. Le déclic est en slide 6.\nTu as déjà vu passer ce genre d'offre ?\n\nSource : FSMA, mise en garde du 28/10/2026. Conversation fictive. Contenu éducatif, pas un conseil financier.\n\n#arnaque #credit #fsma #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "tiktok_title": "Besoin d'argent avant les fêtes ? Attention à ce crédit",
+  "tiktok": "Besoin d'argent avant les fêtes : une pub te promet un crédit facile. La FSMA a repéré 34 nouveaux faux prêteurs. Le déclic est en slide 6. Tu as déjà vu passer ce genre d'offre ? Source FSMA, 28/10/2026. Contenu éducatif, pas un conseil financier. #arnaque #credit #fsma #belgique Guide gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "FSMA, « Besoin d'argent rapidement ? Soyez prudent avec les offres de crédit sur les réseaux sociaux », mise en garde du 28/10/2026 : fsma.be/fr/warnings/besoin-dargent-rapidement-soyez-prudent-avec-les-offres-de-credit-sur-les-reseaux-1 (34 nouveaux prêteurs frauduleux ; contact non sollicité par e-mail, réseaux sociaux, publicités ; frais demandés avant le prêt ; « une fois le montant versé, le prêteur disparaît » ; vérifier l'agrément), consultée le 11/12/2026",
+  "Conversation et montants (2 000 €, 150 €) fictifs"
+ ],
+ "virality": {
+  "score": 82,
+  "detail": {
+   "retention": 20,
+   "couverture": 17,
+   "situation": 20,
+   "difference": 13,
+   "guide": 8,
+   "conformite": 10
+  },
+  "note": "Moment du calendrier (fin de mois avant les fêtes), douleur forte et fréquente, actualité FSMA, conversation fictive qui fait voir le piège, sortie positive (coussin).",
+  "levers": [
+   "identification",
+   "douleur et coût caché",
+   "déculpabilisation",
+   "autorité douce",
+   "boucle ouverte"
+  ],
+  "hook_variants": [
+   "Le 18 du mois, compte vide. *Une pub te promet un crédit.*",
+   "Besoin d'argent avant Noël ? *Ce prêt va te coûter.*",
+   "La FSMA a repéré *34 nouveaux faux prêteurs.*",
+   "Personne ne te dit que *le prêt facile se paie d'avance.*",
+   "POV : *tu cliques sur « crédit sans question ».*"
+  ],
+  "hook_variant_styles": [
+   "scene",
+   "urgence",
+   "autorite",
+   "verite-cachee",
+   "pov"
+  ],
+  "mecanismes": [
+   "Montrer l'écran réel (conversation fictive)",
+   "Un plan en étapes à enregistrer (3 réflexes)"
+  ]
+ },
+ "spoilers": [
+  "coussin"
+ ],
+ "fb": {}
+}

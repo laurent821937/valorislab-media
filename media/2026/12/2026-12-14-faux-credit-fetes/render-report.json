@@ -1,0 +1,849 @@
+{
+ "id": "2026-12-14-faux-credit-fetes",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2026/12/2026-12-14-faux-credit-fetes/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-faux-credit-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 267399,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 506.140625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "BESOIN D'ARGENT · FAUX CRÉDIT"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 390.0625,
+     "font": 92,
+     "color": "rgb(43, 36, 32)",
+     "text": "Le 18 du mois, compte vide. Une pub te promet un crédit."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 754.5625,
+     "w": 920,
+     "h": 48.234375,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Besoin d'argent avant les fêtes ? Lis ceci avant de cliquer."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-faux-credit-fetes/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-faux-credit-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 288898,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 189.5625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA SCÈNE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Les fêtes arrivent. Le compte ne suit pas."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Cadeaux, repas, factures. Une pub promet un prêt facile, sans question"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-faux-credit-fetes/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "chat",
+   "pose": null,
+   "scene": "ia-v8-faux-credit-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 239240,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 274.109375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE COÛT CACHÉ"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Payer avant de recevoir."
+    },
+    {
+     "role": "statLabel",
+     "x": 156,
+     "y": 570.875,
+     "w": 220.359375,
+     "h": 33,
+     "font": 26,
+     "color": "rgb(43, 36, 32)",
+     "text": "« Prêteur » en ligne"
+    },
+    {
+     "role": "statLabel",
+     "x": 156,
+     "y": 603.875,
+     "w": 158.484375,
+     "h": 23,
+     "font": 18,
+     "color": "rgb(108, 98, 87)",
+     "text": "Conversation fictive"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 470,
+     "h": 560,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "21:40 ? « Prêteur » en ligne Conversation fictive Prêt de 2 000 € acco"
+    },
+    {
+     "role": "listItem",
+     "x": 92,
+     "y": 659.875,
+     "w": 341.03125,
+     "h": 104.78125,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "Prêt de 2 000 € accordé."
+    },
+    {
+     "role": "listItem",
+     "x": 92,
+     "y": 776.65625,
+     "w": 341.03125,
+     "h": 104.78125,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "Payez d'abord 150 € de frais."
+    },
+    {
+     "role": "listItem",
+     "x": 92,
+     "y": 893.4375,
+     "w": 295.0625,
+     "h": 66.390625,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "Puis l'argent arrive."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-faux-credit-fetes/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-faux-credit-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 301935,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 286.734375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE CONTRE-PIED"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ce n'est pas un crédit. C'est une arnaque connue."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "La FSMA a repéré 34 nouveaux faux prêteurs. Tu n'es pas naïf : ils cop"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 631.84375,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(74, 64, 56)",
+     "text": "Source : FSMA, mise en garde du 28/10/2026"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-faux-credit-fetes/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-faux-credit-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 270898,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 275.953125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE PREMIER PAS"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 réflexes avant tout crédit en ligne."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "1 Aucun frais avant le prêt un vrai prêteur ne demande rien d'avance"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 656.0625,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "2 Vérifie le prêteur sur fsma.be agrément ou enregistrement"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 817.25,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 Offre non demandée : stop pub, Facebook, WhatsApp"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 519.875,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Aucun frais avant le prêt"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 569.0625,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "un vrai prêteur ne demande rien d'avance"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 681.0625,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Vérifie le prêteur sur fsma.be"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 730.25,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "agrément ou enregistrement"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 842.25,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Offre non demandée : stop"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 891.4375,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "pub, Facebook, WhatsApp"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-faux-credit-fetes/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-faux-credit-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 292622,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ton vrai filet de sécurité, c'est un coussin à toi."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Même un petit montant, mis de côté le jour du salaire. Ce n'est que le"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-faux-credit-fetes/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-faux-credit-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 288970,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ne paie jamais pour emprunter."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 46.796875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "C'est l'étape 2 du bonus du guide : épargne de précaution."
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 608.171875,
+     "w": 662.140625,
+     "h": 92,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Guide gratuit : lien dans ma bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "fb": {
+  "file": "media/2026/12/2026-12-14-faux-credit-fetes/fb-01.jpg",
+  "scale": 1,
+  "overflow": false,
+  "scene": "ia-v8-faux-credit-a",
+  "bytes": 264000,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 506.140625,
+    "h": 52,
+    "font": 22,
+    "color": "rgb(62, 58, 47)",
+    "text": "BESOIN D'ARGENT · FAUX CRÉDIT"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 298,
+    "w": 920,
+    "h": 390.0625,
+    "font": 92,
+    "color": "rgb(43, 36, 32)",
+    "text": "Le 18 du mois, compte vide. Une pub te promet un crédit."
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 754.5625,
+    "w": 920,
+    "h": 48.234375,
+    "font": 36,
+    "color": "rgb(74, 64, 56)",
+    "text": "Besoin d'argent avant les fêtes ? Lis ceci avant de cliquer."
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 62,
+    "w": 312.8125,
+    "h": 40,
+    "font": 40,
+    "color": "rgb(43, 36, 32)",
+    "text": "VALORISLAB"
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 110,
+    "w": 312.8125,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(142, 106, 44)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(74, 64, 56)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

@@ -884,5 +884,81 @@
   "source": "ia",
   "created": "2026-12-05",
   "style": "v8-premium-bruxelles"
+ },
+ "ia-v8-faux-credit-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-11",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-faux-credit-a.jpg",
+  "veil": "top",
+  "mood": "entrée d'appartement, console en bois clair : enveloppes, téléphone, portefeuille vide, clés (fin de mois tendue) — lieu : entrée, sans personne"
+ },
+ "ia-v8-faux-credit-b": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-11",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-faux-credit-b.jpg",
+  "veil": "top",
+  "mood": "rebord de fenêtre en pierre avec vue sur Bruxelles : bocal vide, carnet ouvert, café, fleurs blanches (reprise de contrôle) — lieu : fenêtre, sans personne"
+ },
+ "ia-v8-couple-argent-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-11",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-couple-argent-a.jpg",
+  "veil": "side",
+  "mood": "cuisine claire en marbre, protagoniste debout adossé à l'îlot, bras croisés, regard contrarié hors champ (dispute d'argent) — lieu : cuisine, pose : debout bras croisés",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-couple-argent-b": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-11",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-couple-argent-b.jpg",
+  "veil": "side",
+  "mood": "café bruxellois à boiseries, protagoniste assis sur une banquette, souriant, tasse à la main (apaisement) — lieu : café intérieur, pose : assis, sourit, boit",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-cousin-crypto-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-11",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-cousin-crypto-a.jpg",
+  "veil": "top",
+  "mood": "table de réveillon après le repas : verres, bougies, sapin, téléphone posé sur la nappe (envie, peur de rater) — lieu : salle à manger, sans personne"
+ },
+ "ia-v8-cousin-crypto-b": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-11",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-cousin-crypto-b.jpg",
+  "veil": "top",
+  "mood": "banc en bois dans un parc de Bruxelles en hiver : écharpe, tasse, carnet fermé (décision posée) — lieu : parc, sans personne"
  }
 }

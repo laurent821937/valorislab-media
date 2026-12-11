@@ -1,0 +1,789 @@
+{
+ "id": "2026-12-14-argent-couple-non-dits",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2026/12/2026-12-14-argent-couple-non-dits/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-couple-argent-a",
+   "note": null,
+   "scale": 0.9,
+   "overflow": false,
+   "title_lines": 5,
+   "bytes": 288097,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 565.90625,
+     "h": 49,
+     "font": 19.8,
+     "color": "rgb(62, 58, 47)",
+     "text": "ARGENT DANS LE COUPLE · LES NON-DITS"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 295,
+     "w": 574,
+     "h": 438.75,
+     "font": 82.8,
+     "color": "rgb(43, 36, 32)",
+     "text": "Personne ne te dit que l'argent fâche les couples en silence."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 800.25,
+     "w": 574,
+     "h": 43.421875,
+     "font": 32.4,
+     "color": "rgb(74, 64, 56)",
+     "text": "Et si le problème n'était pas le montant ?"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-argent-couple-non-dits/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-couple-argent-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 292742,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 189.5625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA SCÈNE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 313.75,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Un achat, une remarque. Et la soirée bascule."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 678.25,
+     "w": 568,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Parler d'argent dans le couple devient tendu. Alors chacun compte, et "
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-argent-couple-non-dits/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-couple-argent-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 269486,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 274.109375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE COÛT CACHÉ"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ce silence coûte plus que l'argent."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 568,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Des reproches qui s'accumulent, des projets repoussés, la confiance qu"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-argent-couple-non-dits/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-couple-argent-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 302238,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 286.734375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE CONTRE-PIED"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 313.75,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Vous ne manquez pas d'amour. Vous manquez de règles."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 678.25,
+     "w": 568,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Sans règles claires, chaque dépense devient un jugement. Ce n'est la f"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-argent-couple-non-dits/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-couple-argent-a",
+   "note": null,
+   "scale": 0.96,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 296247,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 267.234375,
+     "h": 50,
+     "font": 21.12,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE PREMIER PAS"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 296,
+     "w": 568,
+     "h": 225.890625,
+     "font": 71.04,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 gestes pour en parler sans dispute."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 561.890625,
+     "w": 568,
+     "h": 175.46875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "1 15 minutes par mois un rendez-vous argent, au calme"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 759.359375,
+     "w": 568,
+     "h": 216.9375,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "2 Charges communes au prorata exemple fictif : 2 400 € et 1 600 € = 60"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 998.296875,
+     "w": 568,
+     "h": 136.46875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 Une somme libre chacun sans devoir se justifier"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 586.890625,
+     "w": 380.5,
+     "h": 41.46875,
+     "font": 34.56,
+     "color": "rgb(43, 36, 32)",
+     "text": "15 minutes par mois"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 634.359375,
+     "w": 380.5,
+     "h": 78,
+     "font": 30.72,
+     "color": "rgb(74, 64, 56)",
+     "text": "un rendez-vous argent, au calme"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 784.359375,
+     "w": 380.5,
+     "h": 82.9375,
+     "font": 34.56,
+     "color": "rgb(43, 36, 32)",
+     "text": "Charges communes au prorata"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 873.296875,
+     "w": 380.5,
+     "h": 78,
+     "font": 30.72,
+     "color": "rgb(74, 64, 56)",
+     "text": "exemple fictif : 2 400 € et 1 600 € = 60 % / 40 %"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 1023.296875,
+     "w": 380.5,
+     "h": 41.46875,
+     "font": 34.56,
+     "color": "rgb(43, 36, 32)",
+     "text": "Une somme libre chacun"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 1070.765625,
+     "w": 380.5,
+     "h": 39,
+     "font": 30.72,
+     "color": "rgb(74, 64, 56)",
+     "text": "sans devoir se justifier"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-argent-couple-non-dits/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-couple-argent-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 293763,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 235.3125,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Parler d'argent, c'est protéger votre couple."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 599.8125,
+     "w": 568,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Et ce n'est qu'un début : budget, coussin, projets se construisent ens"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-14-argent-couple-non-dits/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-couple-argent-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 296205,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 235.3125,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Moins de non-dits. Plus de projets."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 599.8125,
+     "w": 568,
+     "h": 93.59375,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "C'est l'étape 1 du bonus du guide : budget et flux d'argent."
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 733.40625,
+     "w": 568,
+     "h": 140,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Guide gratuit : lien dans ma bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "fb": {
+  "file": "media/2026/12/2026-12-14-argent-couple-non-dits/fb-01.jpg",
+  "scale": 0.9,
+  "overflow": false,
+  "scene": "ia-v8-couple-argent-a",
+  "bytes": 285976,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 565.90625,
+    "h": 49,
+    "font": 19.8,
+    "color": "rgb(62, 58, 47)",
+    "text": "ARGENT DANS LE COUPLE · LES NON-DITS"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 295,
+    "w": 574,
+    "h": 438.75,
+    "font": 82.8,
+    "color": "rgb(43, 36, 32)",
+    "text": "Personne ne te dit que l'argent fâche les couples en silence."
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 800.25,
+    "w": 574,
+    "h": 43.421875,
+    "font": 32.4,
+    "color": "rgb(74, 64, 56)",
+    "text": "Et si le problème n'était pas le montant ?"
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 62,
+    "w": 312.8125,
+    "h": 40,
+    "font": 40,
+    "color": "rgb(43, 36, 32)",
+    "text": "VALORISLAB"
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 110,
+    "w": 312.8125,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(142, 106, 44)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(74, 64, 56)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

@@ -1170,6 +1170,60 @@
    "content_id": "v8-recovery-room-b",
    "reference": false,
    "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "ia-v8-faux-credit-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-faux-credit-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "ia-v8-faux-credit-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-faux-credit-b",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "ia-v8-couple-argent-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-couple-argent-a",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "ia-v8-couple-argent-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-couple-argent-b",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "ia-v8-cousin-crypto-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-cousin-crypto-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "ia-v8-cousin-crypto-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-cousin-crypto-b",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
   }
  ]
 }

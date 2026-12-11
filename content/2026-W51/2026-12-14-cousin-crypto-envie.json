@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-14-cousin-crypto-envie",
+ "date": "2026-12-14",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Investir en crypto · L'envie",
+ "bg": "light",
+ "theme": "avant-investir",
+ "pillar": "crypto",
+ "topic": "Au repas de Noël, un proche dit avoir « tout gagné » en crypto ; peur de rater le train (FOMO) ; acheter parce que ça monte, c'est acheter après la hausse ; 3 règles : attendre 7 jours, expliquer l'actif en une phrase, seulement de l'argent qui peut attendre",
+ "keywords": [
+  "investir en crypto",
+  "peur de rater",
+  "acheter crypto",
+  "débutant crypto",
+  "crypto"
+ ],
+ "seo": {
+  "keyword": "investir en crypto",
+  "secondary": [
+   "crypto",
+   "acheter"
+  ],
+  "cluster": "investir-debutant"
+ },
+ "guide_error": {
+  "chapter": "crypto",
+  "n": 2,
+  "title": "Acheter parce que le prix monte vite"
+ },
+ "hook_style": "pov",
+ "cta_photo": "ia-v8-cousin-crypto-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "POV : au repas de Noël, ton cousin *a « tout gagné » en crypto.*",
+   "subtitle": "Et toi, tu as envie d'acheter dès lundi ?",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-cousin-crypto-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-cousin-crypto-b",
+   "title": "Il montre son appli. *Tout le monde l'écoute.*",
+   "body": "Tu rentres avec une idée fixe : investir en crypto, **vite, avant de rater le train.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-cousin-crypto-a",
+   "title": "Acheter parce que ça monte, *c'est souvent acheter cher.*",
+   "body": "Il montre ses gains. Rarement ses pertes. Et toi, **tu achèterais après la hausse.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-cousin-crypto-b",
+   "title": "Ce n'est pas l'envie d'investir. *C'est la peur de rater.*",
+   "body": "Comparer, c'est humain. Mais une décision prise sous pression **se paie souvent plus tard.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-cousin-crypto-a",
+   "title": "3 règles *avant ton premier achat.*",
+   "steps": [
+    {
+     "title": "Attends 7 jours",
+     "sub": "l'envie retombe, la question reste"
+    },
+    {
+     "title": "Explique l'actif en une phrase",
+     "sub": "sinon, tu ne sais pas ce que tu achètes"
+    },
+    {
+     "title": "Seulement l'argent qui peut attendre",
+     "sub": "jamais celui des factures"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-cousin-crypto-b",
+   "title": "Le bon moment, *c'est quand tu as un plan.*",
+   "body": "Pas quand ton cousin en parle. **Ce n'est que le début : il existe un plan.**"
+  },
+  {
+   "type": "cta",
+   "title": "Ne copie pas ses gains. *Construis ton plan.*",
+   "body": "C'est l'erreur Crypto n° 2 du guide : **acheter parce que le prix monte vite**."
+  }
+ ],
+ "alt": "Carrousel VALORISLAB : investir en crypto sous le coup de l'envie après un repas de Noël. Table de fête avec un téléphone posé sur la nappe ; la peur de rater le train ; 3 règles avant un premier achat (attendre 7 jours, comprendre l'actif, n'utiliser que de l'argent qui peut attendre) ; un banc dans un parc de Bruxelles au matin.",
+ "captions": {
+  "instagram": "Investir en crypto parce que ton cousin a « tout gagné » au repas de Noël : l'envie est forte.\nCe qu'il ne montre pas compte plus. Le déclic est en slide 6.\nTu as déjà acheté sous le coup de l'envie ?\n\nAvant d'acheter, la vraie question n'est pas « est-ce que ça monte ? » mais « est-ce que je comprends ce que j'achète, et avec quel argent ? ». Aucune crypto citée, aucune recommandation d'achat. Contenu éducatif, pas un conseil financier.\n\n#crypto #investir #debutant #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "facebook": "Investir en crypto parce que ton cousin a « tout gagné » au repas de Noël : l'envie est forte.\nCe qu'il ne montre pas compte plus. Le déclic est en slide 6.\nTu as déjà acheté sous le coup de l'envie ?\n\nAucune crypto citée, aucune recommandation d'achat. Contenu éducatif, pas un conseil financier.\n\n#crypto #investir #debutant #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "tiktok_title": "Investir en crypto parce que ton cousin a tout gagné ?",
+  "tiktok": "Investir en crypto parce que ton cousin a « tout gagné » au repas de Noël : l'envie est forte. Le déclic est en slide 6. Tu as déjà acheté sous le coup de l'envie ? Contenu éducatif, pas un conseil financier. #crypto #investir #debutant #belgique Guide gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Pédagogique, aucun chiffre externe ; situation fictive",
+  "Guide VALORISLAB, erreur Crypto n° 2 : acheter parce que le prix monte vite"
+ ],
+ "virality": {
+  "score": 83,
+  "detail": {
+   "retention": 20,
+   "couverture": 18,
+   "situation": 20,
+   "difference": 14,
+   "guide": 10,
+   "conformite": 10
+  },
+  "note": "Scène des fêtes vécue par beaucoup (le proche qui se vante), émotion claire (envie, peur de rater), contre-pied psychologique, 3 règles simples, lien direct avec l'erreur Crypto n° 2.",
+  "levers": [
+   "identification",
+   "contre-pied",
+   "écart",
+   "gain rapide",
+   "boucle ouverte"
+  ],
+  "hook_variants": [
+   "POV : au repas de Noël, ton cousin *a « tout gagné » en crypto.*",
+   "Ce n'est pas l'envie d'investir. *C'est la peur de rater.*",
+   "Ton cousin a « tout gagné ». *Il ne t'a pas tout dit.*",
+   "Acheter parce que ça monte, *c'est souvent acheter cher.*",
+   "Toi aussi, *tu as eu envie d'acheter dès lundi ?*"
+  ],
+  "hook_variant_styles": [
+   "pov",
+   "contre-pied",
+   "histoire",
+   "consequence",
+   "miroir"
+  ],
+  "mecanismes": [
+   "Dépasser la peur de rater",
+   "Un plan en étapes à enregistrer (3 règles)"
+  ]
+ },
+ "spoilers": [
+  "quand tu as un plan"
+ ],
+ "fb": {}
+}

@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-14-argent-couple-non-dits",
+ "date": "2026-12-14",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Argent dans le couple · Les non-dits",
+ "bg": "champagne",
+ "theme": "relation",
+ "pillar": "budget",
+ "topic": "Argent dans le couple : les non-dits et les disputes ; le problème vient de l'absence de règles, pas d'amour ; 3 gestes : rendez-vous argent mensuel de 15 minutes, charges communes au prorata (exemple fictif 2 400 € et 1 600 € → 60 % / 40 %), une somme libre chacun",
+ "keywords": [
+  "argent dans le couple",
+  "dispute argent",
+  "budget de couple",
+  "compte commun",
+  "budget"
+ ],
+ "seo": {
+  "keyword": "argent dans le couple",
+  "secondary": [
+   "budget",
+   "dispute"
+  ],
+  "cluster": "epargne-belgique"
+ },
+ "guide_error": {
+  "chapter": "bonus_finances",
+  "n": 1,
+  "title": "Budget et flux d'argent"
+ },
+ "hook_style": "verite-cachee",
+ "cta_photo": "ia-v8-couple-argent-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Personne ne te dit que *l'argent fâche les couples en silence.*",
+   "subtitle": "Et si le problème n'était pas le montant ?",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-couple-argent-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-couple-argent-b",
+   "title": "Un achat, une remarque. *Et la soirée bascule.*",
+   "body": "Parler d'argent dans le couple devient tendu. Alors chacun compte, **et personne ne dit rien.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-couple-argent-a",
+   "title": "Ce silence coûte *plus que l'argent.*",
+   "body": "Des reproches qui s'accumulent, des projets repoussés, **la confiance qui s'use.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-couple-argent-b",
+   "title": "Vous ne manquez pas d'amour. *Vous manquez de règles.*",
+   "body": "Sans règles claires, chaque dépense devient un jugement. **Ce n'est la faute de personne.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-couple-argent-a",
+   "title": "3 gestes *pour en parler sans dispute.*",
+   "steps": [
+    {
+     "title": "15 minutes par mois",
+     "sub": "un rendez-vous argent, au calme"
+    },
+    {
+     "title": "Charges communes au prorata",
+     "sub": "exemple fictif : 2 400 € et 1 600 € = 60 % / 40 %"
+    },
+    {
+     "title": "Une somme libre chacun",
+     "sub": "sans devoir se justifier"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-couple-argent-b",
+   "title": "Parler d'argent, *c'est protéger votre couple.*",
+   "body": "Et ce n'est qu'un début : **budget, coussin, projets** se construisent ensuite, à deux."
+  },
+  {
+   "type": "cta",
+   "title": "Moins de non-dits. *Plus de projets.*",
+   "body": "C'est l'étape 1 du bonus du guide : **budget et flux d'argent**."
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur l'argent dans le couple : le protagoniste contrarié, bras croisés dans une cuisine claire à Bruxelles, puis souriant dans un café ; le coût des non-dits ; 3 gestes pour en parler sans dispute, dont un partage des charges au prorata (exemple fictif 2 400 € et 1 600 €, soit 60 % / 40 %).",
+ "captions": {
+  "instagram": "Argent dans le couple : un achat, une remarque, et la soirée bascule.\nCe silence coûte plus que l'argent. Le déclic est en slide 6.\nVous en parlez à quel moment, vous deux ?\n\nParler d'argent dans le couple, ce n'est pas compter chaque euro : c'est se donner des règles simples pour que chaque dépense ne devienne pas un reproche ou une dispute. Le budget de couple commence par une conversation. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#couple #argent #budget #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "facebook": "Argent dans le couple : un achat, une remarque, et la soirée bascule.\nCe silence coûte plus que l'argent. Le déclic est en slide 6.\nVous en parlez à quel moment, vous deux ?\n\nExemple fictif. Contenu éducatif, pas un conseil financier.\n\n#couple #argent #budget #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "tiktok_title": "Argent dans le couple : le silence qui coûte cher",
+  "tiktok": "Argent dans le couple : un achat, une remarque, et la soirée bascule. Le déclic est en slide 6. Vous en parlez à quel moment, vous deux ? Exemple fictif. Contenu éducatif, pas un conseil financier. #couple #argent #budget #belgique Guide gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Exemple et montants fictifs (aucun chiffre officiel)",
+  "Calcul VALORISLAB en Python : 2 400 ÷ (2 400 + 1 600) = 60 % ; 1 600 ÷ 4 000 = 40 %"
+ ],
+ "virality": {
+  "score": 81,
+  "detail": {
+   "retention": 20,
+   "couverture": 17,
+   "situation": 20,
+   "difference": 14,
+   "guide": 8,
+   "conformite": 10
+  },
+  "note": "Douleur intime et très fréquente, moment des fêtes (dépenses à deux), déculpabilisation, méthode simple et concrète, fin positive.",
+  "levers": [
+   "identification",
+   "déculpabilisation",
+   "contre-pied",
+   "gain rapide",
+   "boucle ouverte"
+  ],
+  "hook_variants": [
+   "Personne ne te dit que *l'argent fâche les couples en silence.*",
+   "Vous ne manquez pas d'amour. *Vous manquez de règles.*",
+   "Un achat, une remarque. *Et la soirée bascule.*",
+   "Tu évites de parler d'argent *pour éviter la dispute ?*",
+   "15 minutes par mois *pour arrêter les reproches.*"
+  ],
+  "hook_variant_styles": [
+   "verite-cachee",
+   "contre-pied",
+   "scene",
+   "miroir",
+   "chiffre-choc"
+  ],
+  "mecanismes": [
+   "Dépenser sans culpabilité",
+   "Un plan en étapes à enregistrer (3 gestes)"
+  ]
+ },
+ "spoilers": [
+  "protéger votre couple"
+ ],
+ "fb": {}
+}
