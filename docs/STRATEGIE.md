@@ -20,7 +20,7 @@
 - *Gain rapide* : un geste faisable en 2 minutes, qui prouve que ça marche.
 - *Appartenance* : « tu n'es pas seul », « dans la communauté, on… » (sans inventer de chiffres ni de témoignages).
 - *Autorité douce* : source officielle quand c'est utile, ton d'ami qui s'y connaît.
-- *Appel à l'action progressif* : guide gratuit pour aller plus loin (lien en bio), question en commentaire, enregistrer le post.
+- *Appel à l'action progressif* : kit gratuit Mon Plan Valoris pour aller plus loin (lien en bio), question en commentaire, enregistrer le post.
 Interdits : peur gratuite, fausse urgence, faux témoignages ou chiffres de communauté inventés, promesse de gain, recommandation de produit.
 
 **5. Arc en 7 slides (format `ARC`)** : 1 la douleur en une phrase (hook) · 2 la scène vécue · 3 ce que ça te coûte vraiment · 4 le contre-pied (ce n'est pas ta faute / la vraie cause) · 5 le premier pas (la solution, 3 gestes maximum) · 6 le déclic et la suite (ce n'est que le début, il existe un plan) · 7 la conclusion : l'étape du kit Mon Plan Valoris + « Kit gratuit : lien dans ma bio ». Hooks : `docs/HOOKS.md`.
@@ -45,7 +45,7 @@ Toute modification de la stratégie passe par Laurent.
 - Cible : débutants et intermédiaires en Belgique (FR), 20–45 ans, qui veulent comprendre avant d'agir.
 - Promesse : « comprendre avant d'agir ». Ton direct, pédagogique, chiffré, sans hype ni promesse de gain.
 - Tutoiement. Phrases courtes. Pas de jargon non expliqué. Zéro émoji dans les visuels ; 0 à 2 émojis maximum dans une légende (de préférence aucun).
-- Offre : guide gratuit « Les 20 erreurs du débutant en Bourse et en Crypto » (valorislab.be, lien en bio), puis formations Bourse et Crypto à 149 €. Le pack IA n'est plus mis en avant.
+- Offre : kit gratuit « Mon Plan Valoris » (guide en 5 étapes, tableau de bord Google Sheets, plan 30 jours ; lien en bio, depuis le 14/12/2026), puis parcours Bourse et Crypto à 149 €. L'ancien guide « Les 20 erreurs du débutant » n'est plus mis en avant. Le pack IA n'est plus mis en avant.
 - Objectif des carrousels (brief, section 1) : faire swiper jusqu'à la dernière slide (rétention) et rendre chaque post reconnaissable comme du VALORISLAB (marque).
 
 ## Les 8 formats de rétention (brief, section 2)
@@ -65,7 +65,7 @@ Chaque semaine, la routine choisit **3 formats différents** parmi ces 8. Jamais
 ## Règles de choix des sujets (brief, section 3)
 1. Le sujet part d'une **situation vécue**, jamais d'une notion. « Tu viens de recevoir ta prime » plutôt que « Qu'est-ce que le précompte mobilier ».
 2. Le **calendrier** compte : primes de décembre, soldes, déclaration fiscale (mai-juin), rentrée, Black Friday, 13e mois, pécule de vacances.
-3. Chaque sujet est rattaché à **l'une des 20 erreurs du guide**. La dernière slide la nomme : « C'est l'erreur n° X du guide gratuit. » Numéros et intitulés : `state/guide-erreurs.json` (relevés dans le guide de Laurent le 20/11/2026 : Bourse 1 à 10, Crypto 1 à 10, bonus finances personnelles). Formulation : « C'est l'erreur Bourse n° X du guide. », « C'est l'erreur Crypto n° X du guide. », et pour un sujet budget « l'étape X du guide gratuit » (bonus finances). Champ `guide_error: {chapter, n, title}`. Ne jamais inventer un numéro.
+3. Chaque sujet est rattaché à **une étape du kit Mon Plan Valoris** (`state/kit-valoris.json` : 1 Où va ton argent, 2 Ton budget, 3 Ton épargne de sécurité, 4 Dettes et pièges, 5 Prêt à investir ?). La dernière slide la nomme : « C'est l'étape X du kit Mon Plan Valoris : <titre>. » Champ `guide_error: {chapter: "kit_valoris", n, title}`. Ne jamais inventer une étape.
 4. **Interdit** : les sujets déjà publiés (contrôle `state/history.json`), et les sujets purement techniques sans enjeu personnel (TOB seule, domiciliation d'ETF seule, taxe Reynders seule). Ces notions peuvent apparaître à l'intérieur d'un format, jamais comme sujet principal.
 5. **Répartition par semaine** : 1 sujet Bourse, 1 sujet Crypto ou arnaque, 1 sujet budget du quotidien (champ `theme` : `bourse`, `crypto` ou `arnaque`, `budget`).
 
@@ -104,7 +104,7 @@ Chaque semaine, la routine choisit **3 formats différents** parmi ces 8. Jamais
 | `pov` | Point de vue (on se met dans la scène) | « POV : ton 13e mois vient de tomber. » |
 | `objet` | Un montant rendu visible avec des objets du quotidien | « 52 cafés. Voilà ce que coûte ton lundi. » |
 
-**7. Légende humaine** : ligne 1 = la scène ou l'émotion (pas la leçon) avec le mot-clé ; ligne 2 = la tension ou ce qu'on va découvrir ; ligne 3 = une seule question, personnelle (« Et toi, tu fais comment ? »). Puis la source, la mention et « Guide gratuit : lien dans ma bio. ».
+**7. Légende humaine** : ligne 1 = la scène ou l'émotion (pas la leçon) avec le mot-clé ; ligne 2 = la tension ou ce qu'on va découvrir ; ligne 3 = une seule question, personnelle (« Et toi, tu fais comment ? »). Puis la source, la mention et « Kit gratuit : lien dans ma bio. ».
 
 **8. Stratégie réseaux sociaux (rappel)** : 1 sujet = 1 situation = 1 émotion = 1 réflexe. Couverture lisible en 1 seconde, mécanisme de rétention jusqu'à l'avant-dernière slide, réponse surprenante mais vraie, sortie positive, mot-clé recherché (référencement), une seule question pour les commentaires. Le critère « Situation » du score (20 points) ne donne le maximum que si le test « je me sens concerné » est passé et que l'émotion est claire.
 
@@ -129,8 +129,8 @@ Inspiration de mécanismes seulement (jamais leurs visuels, leurs textes ni leur
 **Charte v7 « moderne » (validée le 20/11/2026) : `docs/STYLE-CARROUSEL.md`**, rendue par le kit (`kit/render.py`, gabarit `kit/templates/slide-v7.html.j2`), 5 à 7 slides. Les chartes v5 et antérieures ne servent plus qu'à re-rendre d'anciens contenus.
 
 ## Dernière slide et légende (brief, section 6)
-- **Dernière slide** : « C'est l'erreur n° X des 20 erreurs du guide. Guide gratuit, lien dans ma bio. » Puis valorislab.be et la mention « Contenu éducatif, pas un conseil financier ».
-- **Légende** : 3 lignes maximum avant le « … plus », puis la source et la mention. **Dernière ligne : « Guide gratuit : lien dans ma bio. »**
+- **Dernière slide** : « C'est l'étape X du kit Mon Plan Valoris : <titre>. » + bouton « Kit gratuit : lien dans ma bio ». Puis valorislab.be et la mention « Contenu éducatif, pas un conseil financier ».
+- **Légende** : 3 lignes maximum avant le « … plus », puis la source et la mention. **Dernière ligne : « Kit gratuit : lien dans ma bio. »**
 - **Supprimé** : « Commente GUIDE » et toute demande de commentaire liée à l'envoi d'un lien, tant qu'aucun envoi automatique en message privé n'est en place (la règle du 13/11/2026 est abrogée).
 - **Jamais de révélation dans la légende** (règle de Laurent, 23/11/2026) : ni la réponse, ni le verdict, ni la première place, sur aucun réseau ; la légende donne envie de swiper et renvoie à la slide de la réponse. Mots interdits listés dans `spoilers` du contenu (contrôlé par `text_check.py`). Facebook publie désormais le même carrousel multi-images qu'Instagram.
 - **Une seule question d'engagement** par légende, liée au format (« Tu avais trouvé l'erreur ? », « Ton verdict ? »).
@@ -183,7 +183,7 @@ Chaque contenu reçoit une note sur 100, calculée et justifiée dans le champ `
 | Couverture (`couverture`) | 20 | Lisible en 1 seconde sur un téléphone : titre ≤ 12 mots, chiffre visible |
 | Situation (`situation`) | 20 | Situation vécue par un débutant, et non une notion ; test « je me sens concerné » passé, émotion claire, zéro jargon en couverture |
 | Différence (`difference`) | 15 | Différent des 3 derniers posts publiés (format, fond, visuel) |
-| Erreur du guide (`guide`) | 10 | Lien explicite avec une erreur du guide |
+| Étape du kit (`guide`) | 10 | Lien explicite avec une étape du kit Mon Plan Valoris |
 | Conformité (`conformite`) | 10 | Sources, mention, pas de promesse. **Éliminatoire si absent** (0 = contenu refusé) |
 
 ## Mesure (brief, section 8)
