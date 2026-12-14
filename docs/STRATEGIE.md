@@ -2,7 +2,7 @@
 
 ## Ligne éditoriale v8.1 : éducation financière, douleur et solution, au service de l'acquisition (Laurent, 05/12/2026, prioritaire sur tout le reste du document)
 
-**Le but de chaque post : l'acquisition.** Faire sentir à la personne qu'elle a un vrai problème d'argent, qu'elle n'est pas seule, qu'il existe une solution… et qu'elle a besoin de VALORISLAB pour savoir quoi faire. Le chemin : post → abonnement → guide gratuit (lien en bio) → communauté → formations plus tard. Chaque post fait avancer d'une étape, sans jamais vendre frontalement.
+**Lead magnet (14/12/2026) : kit gratuit « Mon Plan Valoris »** (guide en 5 étapes, tableau de bord, plan 30 jours ; `state/kit-valoris.json`), il remplace le guide des 20 erreurs partout dans ce document. **Le but de chaque post : l'acquisition.** Faire sentir à la personne qu'elle a un vrai problème d'argent, qu'elle n'est pas seule, qu'il existe une solution… et qu'elle a besoin de VALORISLAB pour savoir quoi faire. Le chemin : post → abonnement → kit gratuit Mon Plan Valoris (lien en bio) → communauté → formations plus tard. Chaque post fait avancer d'une étape, sans jamais vendre frontalement.
 
 **1. Plus aucun post technique.** Pas de TOB, ETF, taux, plafonds ou produits comme sujet. On parle de **la vie avec l'argent, avant d'investir** : fins de mois, peur, honte, comparaison, couple, famille, dettes, impulsivité, culpabilité, sentiment d'être en retard, ne rien comprendre, se faire avoir. Une notion n'apparaît que si elle sert la solution, en mots simples.
 
@@ -23,13 +23,13 @@
 - *Appel à l'action progressif* : guide gratuit pour aller plus loin (lien en bio), question en commentaire, enregistrer le post.
 Interdits : peur gratuite, fausse urgence, faux témoignages ou chiffres de communauté inventés, promesse de gain, recommandation de produit.
 
-**5. Arc en 7 slides (format `ARC`)** : 1 la douleur en une phrase (hook) · 2 la scène vécue · 3 ce que ça te coûte vraiment · 4 le contre-pied (ce n'est pas ta faute / la vraie cause) · 5 le premier pas (la solution, 3 gestes maximum) · 6 le déclic et la suite (ce n'est que le début, il existe un plan) · 7 la conclusion : l'erreur du guide + « Guide gratuit : lien dans ma bio ». Hooks : `docs/HOOKS.md`.
+**5. Arc en 7 slides (format `ARC`)** : 1 la douleur en une phrase (hook) · 2 la scène vécue · 3 ce que ça te coûte vraiment · 4 le contre-pied (ce n'est pas ta faute / la vraie cause) · 5 le premier pas (la solution, 3 gestes maximum) · 6 le déclic et la suite (ce n'est que le début, il existe un plan) · 7 la conclusion : l'étape du kit Mon Plan Valoris + « Kit gratuit : lien dans ma bio ». Hooks : `docs/HOOKS.md`.
 
 **6. Répartition par semaine** (3 posts) : 1 **argent du quotidien** (budget, fins de mois, dettes, dépenses impulsives) · 1 **relation à l'argent** (peur, honte, comparaison, couple, famille, se sentir en retard) · 1 **avant d'investir** (par où commencer, ce qu'il faut régler d'abord, les pièges et arnaques qui guettent les débutants). Champ `theme` : `quotidien`, `relation`, `avant-investir`.
 
 **7. Banque de douleurs** (la veille en ajoute) : la fin de mois qui commence le 20 · ne plus oser ouvrir son appli bancaire · le salaire qui disparaît en 10 jours · dire oui à tout pour ne pas paraître radin · les disputes d'argent dans le couple · aider sa famille et s'oublier · se sentir en retard à 30 ans · ne rien mettre de côté malgré un bon salaire · le découvert « normal » · acheter pour se consoler · avoir peur d'investir et culpabiliser d'attendre · ne pas savoir par où commencer · s'être fait avoir une fois et ne plus faire confiance à personne · croire qu'il faut beaucoup d'argent pour commencer · vivre au jour le jour sans plan.
 
-**8. Toujours** : chiffres vérifiés sur source officielle du jour ou exemple fictif signalé, calculs en Python, mention « Contenu éducatif, pas un conseil financier », légende sans révélation, une seule question, dernière ligne « Guide gratuit : lien dans ma bio. ».
+**8. Toujours** : chiffres vérifiés sur source officielle du jour ou exemple fictif signalé, calculs en Python, mention « Contenu éducatif, pas un conseil financier », légende sans révélation, une seule question, dernière ligne « Kit gratuit : lien dans ma bio. ».
 
 **9. Visuels** : charte v8 (`docs/STYLE-CARROUSEL.md`) ; protagoniste **un post sur deux** ; la couverture est **toujours une image IA neuve**.
 

@@ -44,7 +44,7 @@ Les anciens styles v7 (`defi`, `avant-apres`, `moment`, `message`, `contre-intui
 4. **Le contre-pied** : ce n'est pas ta faute, la vraie cause est ailleurs.
 5. **Le premier pas** : 3 gestes maximum, faisables aujourd'hui.
 6. **Le déclic et la suite** : la phrase qui change le regard + « ce n'est que le début : il existe un plan » (révélation, jamais dans la légende).
-7. **La conclusion** : une phrase forte + « C'est l'erreur n° X du guide » + bouton « Guide gratuit : lien dans ma bio ».
+7. **La conclusion** : une phrase forte + « C'est l'étape X du kit Mon Plan Valoris » + bouton « Kit gratuit : lien dans ma bio ».
 
 ## Légende
-Ligne 1 : le mot-clé + la tension (jamais la réponse). Ligne 2 : la promesse (« Le déclic est en slide 6. »). Ligne 3 : une seule question personnelle. Puis la source, la mention, 3 à 5 hashtags dont #belgique, et « Guide gratuit : lien dans ma bio. ».
+Ligne 1 : le mot-clé + la tension (jamais la réponse). Ligne 2 : la promesse (« Le déclic est en slide 6. »). Ligne 3 : une seule question personnelle. Puis la source, la mention, 3 à 5 hashtags dont #belgique, et « Kit gratuit : lien dans ma bio. ».

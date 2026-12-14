@@ -1,0 +1,14 @@
+{
+ "note": "Lead magnet en vigueur depuis le 14/12/2026 (Laurent) : kit gratuit « Mon Plan Valoris » (guide en 5 étapes, tableau de bord Google Sheets, plan 30 jours), maquette : canvas « Guides PDF VALORISLAB », pages « Mon Plan Valoris ». Remplace le guide « Les 20 erreurs du débutant » (state/guide-erreurs.json, archive). Dernière slide : « C'est l'étape X du kit Mon Plan Valoris : <titre>. » ; bouton « Kit gratuit : lien dans ma bio » ; dernière ligne des légendes « Kit gratuit : lien dans ma bio. ». Ne jamais inventer une étape.",
+ "source": "https://claude.ai/artifact/QAceSKoSzDYxfRVcC6dZsi",
+ "name": "Mon Plan Valoris",
+ "contents": ["Guide en 5 étapes", "Tableau de bord (Google Sheets)", "Plan 30 jours"],
+ "steps": {
+  "1": {"title": "Où va ton argent", "detail": "revenu net, dépenses fixes ou variables, les 3 enveloppes, dépenses invisibles"},
+  "2": {"title": "Ton budget", "detail": "choisir sa méthode, te payer en premier, automatiser, 5 erreurs de budget"},
+  "3": {"title": "Ton épargne de sécurité", "detail": "combien, où en Belgique, par paliers, quand y toucher"},
+  "4": {"title": "Dettes et pièges", "detail": "bonne ou mauvaise dette, pièges du quotidien, rembourser plus vite"},
+  "5": {"title": "Prêt à investir ?", "detail": "épargner ou investir, rapport au risque, la force du temps, montant investissable, checklist feu vert"}
+ },
+ "extras": {"score": "Score santé financière (p. 5)", "plan30": "Plan 30 jours (p. 33-34)", "suite": "Parcours Bourse et Crypto à 149 € (p. 36)"}
+}
