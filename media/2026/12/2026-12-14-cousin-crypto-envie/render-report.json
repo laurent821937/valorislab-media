@@ -625,7 +625,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 299954,
+   "bytes": 308907,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -657,17 +657,17 @@
      "h": 93.59375,
      "font": 36,
      "color": "rgb(74, 64, 56)",
-     "text": "C'est l'erreur Crypto n° 2 du guide : acheter parce que le prix monte "
+     "text": "C'est l'étape 5 du kit Mon Plan Valoris : savoir si tu es prêt à inves"
     },
     {
      "role": "button",
      "x": 56,
      "y": 654.96875,
-     "w": 662.140625,
+     "w": 610.53125,
      "h": 92,
      "font": 38,
      "color": "rgb(250, 246, 239)",
-     "text": "Guide gratuit : lien dans ma bio"
+     "text": "Kit gratuit : lien dans ma bio"
     },
     {
      "role": "brand",

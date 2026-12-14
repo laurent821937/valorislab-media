@@ -625,7 +625,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 3,
-   "bytes": 296205,
+   "bytes": 293235,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -657,17 +657,17 @@
      "h": 93.59375,
      "font": 36,
      "color": "rgb(74, 64, 56)",
-     "text": "C'est l'étape 1 du bonus du guide : budget et flux d'argent."
+     "text": "Étape 2 du kit Mon Plan Valoris : ton budget, avec ton tableau de bord"
     },
     {
      "role": "button",
      "x": 56,
      "y": 733.40625,
-     "w": 568,
-     "h": 140,
+     "w": 420.609375,
+     "h": 92,
      "font": 38,
      "color": "rgb(250, 246, 239)",
-     "text": "Guide gratuit : lien dans ma bio"
+     "text": "Kit gratuit en bio"
     },
     {
      "role": "brand",

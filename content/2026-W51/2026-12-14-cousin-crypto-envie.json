@@ -24,9 +24,9 @@
   "cluster": "investir-debutant"
  },
  "guide_error": {
-  "chapter": "crypto",
-  "n": 2,
-  "title": "Acheter parce que le prix monte vite"
+  "chapter": "kit_valoris",
+  "n": 5,
+  "title": "Prêt à investir ?"
  },
  "hook_style": "pov",
  "cta_photo": "ia-v8-cousin-crypto-b",
@@ -91,15 +91,16 @@
   {
    "type": "cta",
    "title": "Ne copie pas ses gains. *Construis ton plan.*",
-   "body": "C'est l'erreur Crypto n° 2 du guide : **acheter parce que le prix monte vite**."
+   "body": "C'est l'étape 5 du kit **Mon Plan Valoris** : savoir si tu es prêt à investir. Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit : lien dans ma bio"
   }
  ],
  "alt": "Carrousel VALORISLAB : investir en crypto sous le coup de l'envie après un repas de Noël. Table de fête avec un téléphone posé sur la nappe ; la peur de rater le train ; 3 règles avant un premier achat (attendre 7 jours, comprendre l'actif, n'utiliser que de l'argent qui peut attendre) ; un banc dans un parc de Bruxelles au matin.",
  "captions": {
-  "instagram": "Investir en crypto parce que ton cousin a « tout gagné » au repas de Noël : l'envie est forte.\nCe qu'il ne montre pas compte plus. Le déclic est en slide 6.\nTu as déjà acheté sous le coup de l'envie ?\n\nAvant d'acheter, la vraie question n'est pas « est-ce que ça monte ? » mais « est-ce que je comprends ce que j'achète, et avec quel argent ? ». Aucune crypto citée, aucune recommandation d'achat. Contenu éducatif, pas un conseil financier.\n\n#crypto #investir #debutant #belgique\n\nGuide gratuit : lien dans ma bio.",
-  "facebook": "Investir en crypto parce que ton cousin a « tout gagné » au repas de Noël : l'envie est forte.\nCe qu'il ne montre pas compte plus. Le déclic est en slide 6.\nTu as déjà acheté sous le coup de l'envie ?\n\nAucune crypto citée, aucune recommandation d'achat. Contenu éducatif, pas un conseil financier.\n\n#crypto #investir #debutant #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "instagram": "Investir en crypto parce que ton cousin a « tout gagné » au repas de Noël : l'envie est forte.\nCe qu'il ne montre pas compte plus. Le déclic est en slide 6.\nTu as déjà acheté sous le coup de l'envie ?\n\nAvant d'acheter, la vraie question n'est pas « est-ce que ça monte ? » mais « est-ce que je comprends ce que j'achète, et avec quel argent ? ». Aucune crypto citée, aucune recommandation d'achat. Contenu éducatif, pas un conseil financier.\n\n#crypto #investir #debutant #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Investir en crypto parce que ton cousin a « tout gagné » au repas de Noël : l'envie est forte.\nCe qu'il ne montre pas compte plus. Le déclic est en slide 6.\nTu as déjà acheté sous le coup de l'envie ?\n\nAucune crypto citée, aucune recommandation d'achat. Contenu éducatif, pas un conseil financier.\n\n#crypto #investir #debutant #belgique\n\nKit gratuit : lien dans ma bio.",
   "tiktok_title": "Investir en crypto parce que ton cousin a tout gagné ?",
-  "tiktok": "Investir en crypto parce que ton cousin a « tout gagné » au repas de Noël : l'envie est forte. Le déclic est en slide 6. Tu as déjà acheté sous le coup de l'envie ? Contenu éducatif, pas un conseil financier. #crypto #investir #debutant #belgique Guide gratuit : lien dans ma bio."
+  "tiktok": "Investir en crypto parce que ton cousin a « tout gagné » au repas de Noël : l'envie est forte. Le déclic est en slide 6. Tu as déjà acheté sous le coup de l'envie ? Contenu éducatif, pas un conseil financier. #crypto #investir #debutant #belgique Kit gratuit : lien dans ma bio."
  },
  "sources": [
   "Pédagogique, aucun chiffre externe ; situation fictive",

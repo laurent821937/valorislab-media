@@ -19,7 +19,7 @@ Prints one JSON line per file; exits 1 on any error.
 """
 import json, pathlib, re, sys, unicodedata
 
-END = "Guide gratuit : lien dans ma bio."
+END = "Kit gratuit : lien dans ma bio."  # kit Mon Plan Valoris (Laurent, 14/12/2026)
 HOOK_STYLES = {"scene", "miroir", "chiffre-choc", "mythe", "defi", "avant-apres", "moment", "message",
                "contre-intuitif", "liste", "personnage", "episode", "pov", "objet",
                # charte v8 (05/12/2026) : bibliothèque docs/HOOKS.md

@@ -106,7 +106,7 @@ body.t-cover #main,body.t-hook #main{right:{{ 104 if veil in ["top","soft","none
   <div class="title">{{ s.title|md }}</div>
   <div class="rule"></div>
   <div class="cta-line">{{ s.body|md }}</div>
-  <div class="cta"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H8l-4 4z"/></svg>{{ s.button or "Guide gratuit : lien dans ma bio" }}</div>
+  <div class="cta"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H8l-4 4z"/></svg>{{ s.button or "Kit gratuit : lien dans ma bio" }}</div>
 {% else %}
   {% if s.kicker %}<div class="pill">{{ s.kicker }}</div>{% endif %}
   {% if s.type == "verdict" and s.stamp %}<div class="big">{{ s.stamp }}</div>{% endif %}

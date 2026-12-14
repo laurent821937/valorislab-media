@@ -24,9 +24,9 @@
   "cluster": "epargne-belgique"
  },
  "guide_error": {
-  "chapter": "bonus_finances",
-  "n": 1,
-  "title": "Budget et flux d'argent"
+  "chapter": "kit_valoris",
+  "n": 2,
+  "title": "ton budget"
  },
  "hook_style": "verite-cachee",
  "cta_photo": "ia-v8-couple-argent-b",
@@ -91,15 +91,16 @@
   {
    "type": "cta",
    "title": "Moins de non-dits. *Plus de projets.*",
-   "body": "C'est l'étape 1 du bonus du guide : **budget et flux d'argent**."
+   "body": "Étape 2 du kit **Mon Plan Valoris** : ton budget, avec ton tableau de bord.",
+   "button": "Kit gratuit en bio"
   }
  ],
  "alt": "Carrousel VALORISLAB sur l'argent dans le couple : le protagoniste contrarié, bras croisés dans une cuisine claire à Bruxelles, puis souriant dans un café ; le coût des non-dits ; 3 gestes pour en parler sans dispute, dont un partage des charges au prorata (exemple fictif 2 400 € et 1 600 €, soit 60 % / 40 %).",
  "captions": {
-  "instagram": "Argent dans le couple : un achat, une remarque, et la soirée bascule.\nCe silence coûte plus que l'argent. Le déclic est en slide 6.\nVous en parlez à quel moment, vous deux ?\n\nParler d'argent dans le couple, ce n'est pas compter chaque euro : c'est se donner des règles simples pour que chaque dépense ne devienne pas un reproche ou une dispute. Le budget de couple commence par une conversation. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#couple #argent #budget #belgique\n\nGuide gratuit : lien dans ma bio.",
-  "facebook": "Argent dans le couple : un achat, une remarque, et la soirée bascule.\nCe silence coûte plus que l'argent. Le déclic est en slide 6.\nVous en parlez à quel moment, vous deux ?\n\nExemple fictif. Contenu éducatif, pas un conseil financier.\n\n#couple #argent #budget #belgique\n\nGuide gratuit : lien dans ma bio.",
+  "instagram": "Argent dans le couple : un achat, une remarque, et la soirée bascule.\nCe silence coûte plus que l'argent. Le déclic est en slide 6.\nVous en parlez à quel moment, vous deux ?\n\nParler d'argent dans le couple, ce n'est pas compter chaque euro : c'est se donner des règles simples pour que chaque dépense ne devienne pas un reproche ou une dispute. Le budget de couple commence par une conversation. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#couple #argent #budget #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Argent dans le couple : un achat, une remarque, et la soirée bascule.\nCe silence coûte plus que l'argent. Le déclic est en slide 6.\nVous en parlez à quel moment, vous deux ?\n\nExemple fictif. Contenu éducatif, pas un conseil financier.\n\n#couple #argent #budget #belgique\n\nKit gratuit : lien dans ma bio.",
   "tiktok_title": "Argent dans le couple : le silence qui coûte cher",
-  "tiktok": "Argent dans le couple : un achat, une remarque, et la soirée bascule. Le déclic est en slide 6. Vous en parlez à quel moment, vous deux ? Exemple fictif. Contenu éducatif, pas un conseil financier. #couple #argent #budget #belgique Guide gratuit : lien dans ma bio."
+  "tiktok": "Argent dans le couple : un achat, une remarque, et la soirée bascule. Le déclic est en slide 6. Vous en parlez à quel moment, vous deux ? Exemple fictif. Contenu éducatif, pas un conseil financier. #couple #argent #budget #belgique Kit gratuit : lien dans ma bio."
  },
  "sources": [
   "Exemple et montants fictifs (aucun chiffre officiel)",

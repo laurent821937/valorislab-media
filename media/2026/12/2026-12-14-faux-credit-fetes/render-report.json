@@ -685,7 +685,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 288970,
+   "bytes": 297868,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -714,20 +714,20 @@
      "x": 56,
      "y": 521.375,
      "w": 920,
-     "h": 46.796875,
+     "h": 93.59375,
      "font": 36,
      "color": "rgb(74, 64, 56)",
-     "text": "C'est l'étape 2 du bonus du guide : épargne de précaution."
+     "text": "C'est l'étape 3 du kit Mon Plan Valoris : ton épargne de sécurité. Gui"
     },
     {
      "role": "button",
      "x": 56,
-     "y": 608.171875,
-     "w": 662.140625,
+     "y": 654.96875,
+     "w": 610.53125,
      "h": 92,
      "font": 38,
      "color": "rgb(250, 246, 239)",
-     "text": "Guide gratuit : lien dans ma bio"
+     "text": "Kit gratuit : lien dans ma bio"
     },
     {
      "role": "brand",
