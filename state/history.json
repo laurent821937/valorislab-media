@@ -833,6 +833,102 @@
     }
    },
    "note": "CTA passé au kit gratuit Mon Plan Valoris le 14/12/2026 (slide 7 et légendes, posts Buffer modifiés)"
+  },
+  {
+   "id": "2026-12-21-preter-argent-proche",
+   "date": "2026-12-21",
+   "source": "auto",
+   "pillar": "budget",
+   "theme": "relation",
+   "hook_style": "permission",
+   "topic": "Un proche demande de l'argent pendant les fêtes : dire oui pour ne pas paraître radin, puis s'oublier ; le problème n'est pas la générosité mais l'absence de limite ; 3 gestes : prendre 24 h, ne prêter que ce qu'on peut perdre sans toucher au coussin (exemple fictif 600 € sur 1 500 € = 40 %), tout écrire (montant, date)",
+   "keywords": [
+    "prêter de l'argent",
+    "prêter de l'argent à un proche",
+    "dire non",
+    "famille",
+    "épargne de sécurité"
+   ],
+   "charte": "v8",
+   "virality": 82,
+   "buffer": {
+    "tiktok": {
+     "id": "6b24f4d7b91efb2317269708",
+     "dueAt": "2026-12-21T09:34:00+01:00"
+    },
+    "instagram": {
+     "id": "6b24f4ed4242b7afb63cc32c",
+     "dueAt": "2026-12-22T19:26:00+01:00"
+    },
+    "facebook": {
+     "id": "6b24f4ff081fd37b14b48816",
+     "dueAt": "2026-12-23T09:54:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-21-appli-bancaire-peur",
+   "date": "2026-12-21",
+   "source": "auto",
+   "pillar": "budget",
+   "theme": "quotidien",
+   "hook_style": "scene",
+   "topic": "Ne plus oser ouvrir son appli bancaire après les dépenses des fêtes : l'évitement fait grossir le stress et laisse passer les frais et les prélèvements ; ce n'est pas de la nullité mais de la peur ; 3 gestes : 10 minutes sans juger, noter 3 chiffres (solde, ce qui doit encore sortir, prochain revenu), un rendez-vous fixe de 5 minutes par semaine",
+   "keywords": [
+    "gérer son argent",
+    "appli bancaire",
+    "budget",
+    "fin de mois",
+    "stress argent"
+   ],
+   "charte": "v8",
+   "virality": 83,
+   "buffer": {
+    "instagram": {
+     "id": "6b24f512b91efb231726a4d2",
+     "dueAt": "2026-12-23T18:06:00+01:00"
+    },
+    "facebook": {
+     "id": "6b24f52387fe2d6a447c19de",
+     "dueAt": "2026-12-24T09:26:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b24f53493eccca857c47173",
+     "dueAt": "2026-12-26T08:36:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-21-assez-argent-investir",
+   "date": "2026-12-21",
+   "source": "auto",
+   "pillar": "bourse",
+   "theme": "avant-investir",
+   "hook_style": "mythe",
+   "topic": "Mythe « il faut beaucoup d'argent pour investir » : on attend d'avoir « assez » et les années passent ; le frein n'est pas le montant mais l'ordre des étapes (budget, coussin, puis petit montant régulier) ; exemple fictif 2 300 € − 2 150 € = 150 € par mois, dont 50 € à investir et 100 € pour le coussin",
+   "keywords": [
+    "commencer à investir",
+    "investir avec peu d'argent",
+    "investir",
+    "débutant",
+    "épargne de sécurité"
+   ],
+   "charte": "v8",
+   "virality": 81,
+   "buffer": {
+    "instagram": {
+     "id": "6b24f54893eccca857c47617",
+     "dueAt": "2026-12-24T10:51:00+01:00"
+    },
+    "facebook": {
+     "id": "6b24f559081fd37b14b4a244",
+     "dueAt": "2026-12-25T08:45:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b24f56b4242b7afb63cde94",
+     "dueAt": "2026-12-27T09:41:00+01:00"
+    }
+   }
   }
  ],
  "ai_decors": [
@@ -1323,6 +1419,60 @@
    "content_id": "v8-cousin-crypto-b",
    "reference": false,
    "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "ia-v8-preter-proche-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-preter-proche-a",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "ia-v8-preter-proche-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-preter-proche-b",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "ia-v8-appli-bancaire-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-appli-bancaire-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "ia-v8-appli-bancaire-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-appli-bancaire-b",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "ia-v8-assez-argent-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-assez-argent-a",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "ia-v8-assez-argent-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-assez-argent-b",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir"
   }
  ]
 }
