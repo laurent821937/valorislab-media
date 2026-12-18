@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-21-preter-argent-proche",
+ "date": "2026-12-21",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Prêter de l'argent · Dire non",
+ "bg": "champagne",
+ "theme": "relation",
+ "pillar": "budget",
+ "topic": "Un proche demande de l'argent pendant les fêtes : dire oui pour ne pas paraître radin, puis s'oublier ; le problème n'est pas la générosité mais l'absence de limite ; 3 gestes : prendre 24 h, ne prêter que ce qu'on peut perdre sans toucher au coussin (exemple fictif 600 € sur 1 500 € = 40 %), tout écrire (montant, date)",
+ "keywords": [
+  "prêter de l'argent",
+  "prêter de l'argent à un proche",
+  "dire non",
+  "famille",
+  "épargne de sécurité"
+ ],
+ "seo": {
+  "keyword": "prêter de l'argent",
+  "secondary": [
+   "famille",
+   "dire non"
+  ],
+  "cluster": "epargne-belgique"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 3,
+  "title": "ton épargne de sécurité"
+ },
+ "hook_style": "permission",
+ "cta_photo": "ia-v8-preter-proche-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Prêter à un proche ? *Tu as le droit de dire non.*",
+   "subtitle": "Et si dire oui te coûtait plus que l'argent ?",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-preter-proche-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-preter-proche-b",
+   "title": "Un appel avant Noël. *« Tu peux me dépanner ? »*",
+   "body": "Prêter de l'argent à un proche, c'est dur à refuser. Tu dis oui **pour ne pas passer pour radin.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-preter-proche-a",
+   "title": "Ton coussin fond. *Et la gêne s'installe.*",
+   "body": "Exemple fictif : 600 € prêtés sur 1 500 € de côté, **40 % de ton filet de sécurité.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-preter-proche-b",
+   "title": "Tu n'es pas radin. *Tu n'as pas de limite.*",
+   "body": "Sans limite fixée à l'avance, chaque demande devient un dilemme. **Ce n'est pas ta faute.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-preter-proche-a",
+   "title": "3 gestes *avant de prêter.*",
+   "steps": [
+    {
+     "title": "Prends 24 heures",
+     "sub": "« Je te redis demain »"
+    },
+    {
+     "title": "Ne touche pas au coussin",
+     "sub": "prête seulement ce que tu peux perdre"
+    },
+    {
+     "title": "Écris tout",
+     "sub": "montant et date de remboursement"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-preter-proche-b",
+   "title": "Protéger ton coussin, *c'est aussi protéger le lien.*",
+   "body": "Une limite claire évite la rancœur. **Ce n'est que le début : il existe un plan.**"
+  },
+  {
+   "type": "cta",
+   "title": "Aider, oui. *Pas en t'oubliant.*",
+   "body": "C'est l'étape 3 du kit **Mon Plan Valoris** : ton épargne de sécurité. Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit en bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur prêter de l'argent à un proche pendant les fêtes : le protagoniste gêné au téléphone dans un salon lumineux à Bruxelles, puis serein en écrivant dans un carnet ; le coût caché (exemple fictif : 600 € prêtés sur 1 500 € d'épargne de sécurité, soit 40 %) ; 3 gestes avant de prêter.",
+ "captions": {
+  "instagram": "Prêter de l'argent à un proche avant les fêtes : un appel, « tu peux me dépanner ? », et tu dis oui sans réfléchir.\nCe oui peut coûter plus que l'argent. Le déclic est en slide 6.\nTu as déjà prêté de l'argent que tu n'as jamais revu ?\n\nAider sa famille, c'est beau. Mais prêter de l'argent sans limite, c'est souvent puiser dans son épargne de sécurité et abîmer la relation. Savoir dire non, avec une règle simple fixée à l'avance, protège les deux. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#argent #famille #budget #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Prêter de l'argent à un proche avant les fêtes : un appel, « tu peux me dépanner ? », et tu dis oui sans réfléchir.\nCe oui peut coûter plus que l'argent. Le déclic est en slide 6.\nTu as déjà prêté de l'argent que tu n'as jamais revu ?\n\nExemple fictif. Contenu éducatif, pas un conseil financier.\n\n#argent #famille #budget #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Prêter de l'argent à un proche : le droit de dire non",
+  "tiktok": "Prêter de l'argent à un proche avant les fêtes : un appel, « tu peux me dépanner ? », et tu dis oui sans réfléchir. Le déclic est en slide 6. Tu as déjà prêté de l'argent que tu n'as jamais revu ? Exemple fictif. Contenu éducatif, pas un conseil financier. #argent #famille #budget #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Exemple et montants fictifs (aucun chiffre officiel)",
+  "Calcul VALORISLAB en Python : 600 ÷ 1 500 = 40 %"
+ ],
+ "virality": {
+  "score": 82,
+  "detail": {
+   "retention": 20,
+   "couverture": 17,
+   "situation": 20,
+   "difference": 13,
+   "guide": 9,
+   "conformite": 10
+  },
+  "note": "Douleur fréquente au moment des fêtes (demandes d'argent en famille), permission qui déculpabilise, gestes concrets, lien direct avec l'épargne de sécurité.",
+  "levers": [
+   "identification",
+   "déculpabilisation",
+   "douleur et coût caché",
+   "gain rapide",
+   "boucle ouverte"
+  ],
+  "hook_variants": [
+   "Prêter à un proche ? *Tu as le droit de dire non.*",
+   "« Tu peux me dépanner ? » *Et tu n'oses pas refuser.*",
+   "Tu n'es pas radin. *Tu n'as pas de limite.*",
+   "Toi aussi, tu dis oui *pour ne pas décevoir ?*",
+   "Ce que ton « oui » *te coûte vraiment.*"
+  ],
+  "hook_variant_styles": [
+   "permission",
+   "histoire",
+   "contre-pied",
+   "miroir",
+   "consequence"
+  ],
+  "mecanismes": [
+   "Permission et déculpabilisation",
+   "Un plan en étapes à enregistrer (3 gestes)"
+  ]
+ },
+ "spoilers": [
+  "protéger le lien"
+ ],
+ "fb": {}
+}

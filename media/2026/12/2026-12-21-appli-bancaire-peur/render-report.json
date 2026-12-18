@@ -1,0 +1,789 @@
+{
+ "id": "2026-12-21-appli-bancaire-peur",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2026/12/2026-12-21-appli-bancaire-peur/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-appli-bancaire-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 261568,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 629.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "GÉRER SON ARGENT · LE PREMIER REGARD"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 292.546875,
+     "font": 92,
+     "color": "rgb(43, 36, 32)",
+     "text": "Fin décembre. Tu n'oses plus ouvrir ton appli bancaire."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 657.046875,
+     "w": 920,
+     "h": 48.234375,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Et si ne pas regarder coûtait plus cher ?"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-appli-bancaire-peur/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-appli-bancaire-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 340137,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 189.5625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA SCÈNE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Le téléphone vibre. Tu le retournes."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Gérer son argent après les fêtes fait peur. Alors tu repousses : « je "
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-appli-bancaire-peur/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-appli-bancaire-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 243354,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 274.109375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE COÛT CACHÉ"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ne pas regarder ne protège de rien."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Le stress grossit en silence, et un prélèvement ou des frais passent s"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-appli-bancaire-peur/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-appli-bancaire-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 351319,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 286.734375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE CONTRE-PIED"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Tu n'es pas nul avec l'argent. Tu as peur, c'est humain."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Personne ne t'a appris à regarder tes comptes sans te juger. Ça s'appr"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-appli-bancaire-peur/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-appli-bancaire-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 253616,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 275.953125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE PREMIER PAS"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 gestes pour rouvrir l'appli."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "1 10 minutes, sans juger un café, une seule fois cette semaine"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 656.0625,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "2 Note 3 chiffres solde, ce qui doit sortir, prochain revenu"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 817.25,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 5 minutes chaque dimanche un rendez-vous fixe avec ton compte"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 519.875,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "10 minutes, sans juger"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 569.0625,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "un café, une seule fois cette semaine"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 681.0625,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Note 3 chiffres"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 730.25,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "solde, ce qui doit sortir, prochain revenu"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 842.25,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "5 minutes chaque dimanche"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 891.4375,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "un rendez-vous fixe avec ton compte"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-appli-bancaire-peur/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-appli-bancaire-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 346854,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ce que tu regardes, tu peux enfin le changer."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Regarder, c'est reprendre la main. Ce n'est que le début : il existe u"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-appli-bancaire-peur/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-appli-bancaire-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 346487,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ouvre l'appli. Puis fais un plan."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 93.59375,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "C'est l'étape 1 du kit Mon Plan Valoris : où va ton argent. Guide, tab"
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 654.96875,
+     "w": 610.53125,
+     "h": 92,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Kit gratuit : lien dans ma bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "fb": {
+  "file": "media/2026/12/2026-12-21-appli-bancaire-peur/fb-01.jpg",
+  "scale": 1,
+  "overflow": false,
+  "scene": "ia-v8-appli-bancaire-a",
+  "bytes": 258216,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 629.21875,
+    "h": 52,
+    "font": 22,
+    "color": "rgb(62, 58, 47)",
+    "text": "GÉRER SON ARGENT · LE PREMIER REGARD"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 298,
+    "w": 920,
+    "h": 292.546875,
+    "font": 92,
+    "color": "rgb(43, 36, 32)",
+    "text": "Fin décembre. Tu n'oses plus ouvrir ton appli bancaire."
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 657.046875,
+    "w": 920,
+    "h": 48.234375,
+    "font": 36,
+    "color": "rgb(74, 64, 56)",
+    "text": "Et si ne pas regarder coûtait plus cher ?"
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 62,
+    "w": 312.8125,
+    "h": 40,
+    "font": 40,
+    "color": "rgb(43, 36, 32)",
+    "text": "VALORISLAB"
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 110,
+    "w": 312.8125,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(142, 106, 44)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(74, 64, 56)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

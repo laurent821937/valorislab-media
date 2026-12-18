@@ -1,0 +1,789 @@
+{
+ "id": "2026-12-21-assez-argent-investir",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2026/12/2026-12-21-assez-argent-investir/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-assez-argent-a",
+   "note": null,
+   "scale": 0.94,
+   "overflow": false,
+   "title_lines": 5,
+   "bytes": 285164,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 573.15625,
+     "h": 50,
+     "font": 20.68,
+     "color": "rgb(62, 58, 47)",
+     "text": "COMMENCER À INVESTIR · LE VRAI FREIN"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 296,
+     "w": 574,
+     "h": 458.359375,
+     "font": 86.48,
+     "color": "rgb(43, 36, 32)",
+     "text": "« Il faut beaucoup d'argent pour investir. » Vrai ?"
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 820.859375,
+     "w": 574,
+     "h": 90.6875,
+     "font": 33.84,
+     "color": "rgb(74, 64, 56)",
+     "text": "Ce qui compte vraiment avant de commencer à investir."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-assez-argent-investir/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-assez-argent-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 302689,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 189.5625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA SCÈNE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 313.75,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "« Je commencerai quand j'aurai assez. » Et l'année passe."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 678.25,
+     "w": 568,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Commencer à investir semble réservé aux autres. Toi, tu attends le bon"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-assez-argent-investir/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-assez-argent-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 283065,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 274.109375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE COÛT CACHÉ"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 313.75,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Attendre « assez », c'est attendre toujours."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 678.25,
+     "w": 568,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Il y a toujours une dépense imprévue. Et le temps, lui, ne revient pas"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-assez-argent-investir/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-assez-argent-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 306687,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 286.734375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE CONTRE-PIED"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 313.75,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Le frein n'est pas le montant. C'est l'ordre des étapes."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 678.25,
+     "w": 568,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Sans base, même une grosse somme fait peur. Avec une base, un petit mo"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-assez-argent-investir/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-assez-argent-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 295883,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 275.953125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE PREMIER PAS"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 étapes avant d'investir."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 568,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "1 Un coussin d'abord de côté pour les imprévus"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 656.0625,
+     "w": 568,
+     "h": 179.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "2 Calcule ce qui reste exemple fictif : 2 300 € − 2 150 € = 150 €"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 857.25,
+     "w": 568,
+     "h": 222.375,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 Commence avec une partie 50 € investis, 100 € au coussin"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 519.875,
+     "w": 380.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Un coussin d'abord"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 569.0625,
+     "w": 380.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "de côté pour les imprévus"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 681.0625,
+     "w": 380.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Calcule ce qui reste"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 730.25,
+     "w": 380.5,
+     "h": 80,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "exemple fictif : 2 300 € − 2 150 € = 150 €"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 882.25,
+     "w": 380.5,
+     "h": 86.375,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Commence avec une partie"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 974.625,
+     "w": 380.5,
+     "h": 80,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "50 € investis, 100 € au coussin"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-assez-argent-investir/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-assez-argent-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 297550,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 313.75,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Il ne te manque pas d'argent. Il te manque un ordre."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 678.25,
+     "w": 568,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Budget, coussin, puis investir. Ce n'est que le début : il existe un p"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-21-assez-argent-investir/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-assez-argent-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 312106,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 235.3125,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Commence petit. Mais commence prêt."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 599.8125,
+     "w": 568,
+     "h": 187.1875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "C'est l'étape 5 du kit Mon Plan Valoris : prêt à investir ? Guide, tab"
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 827,
+     "w": 420.609375,
+     "h": 92,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Kit gratuit en bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "fb": {
+  "file": "media/2026/12/2026-12-21-assez-argent-investir/fb-01.jpg",
+  "scale": 0.94,
+  "overflow": false,
+  "scene": "ia-v8-assez-argent-a",
+  "bytes": 283048,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 573.15625,
+    "h": 50,
+    "font": 20.68,
+    "color": "rgb(62, 58, 47)",
+    "text": "COMMENCER À INVESTIR · LE VRAI FREIN"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 296,
+    "w": 574,
+    "h": 458.359375,
+    "font": 86.48,
+    "color": "rgb(43, 36, 32)",
+    "text": "« Il faut beaucoup d'argent pour investir. » Vrai ?"
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 820.859375,
+    "w": 574,
+    "h": 90.6875,
+    "font": 33.84,
+    "color": "rgb(74, 64, 56)",
+    "text": "Ce qui compte vraiment avant de commencer à investir."
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 62,
+    "w": 312.8125,
+    "h": 40,
+    "font": 40,
+    "color": "rgb(43, 36, 32)",
+    "text": "VALORISLAB"
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 110,
+    "w": 312.8125,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(142, 106, 44)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(74, 64, 56)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

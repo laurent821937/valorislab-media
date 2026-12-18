@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-21-assez-argent-investir",
+ "date": "2026-12-21",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Commencer à investir · Le vrai frein",
+ "bg": "champagne",
+ "theme": "avant-investir",
+ "pillar": "bourse",
+ "topic": "Mythe « il faut beaucoup d'argent pour investir » : on attend d'avoir « assez » et les années passent ; le frein n'est pas le montant mais l'ordre des étapes (budget, coussin, puis petit montant régulier) ; exemple fictif 2 300 € − 2 150 € = 150 € par mois, dont 50 € à investir et 100 € pour le coussin",
+ "keywords": [
+  "commencer à investir",
+  "investir avec peu d'argent",
+  "investir",
+  "débutant",
+  "épargne de sécurité"
+ ],
+ "seo": {
+  "keyword": "commencer à investir",
+  "secondary": [
+   "investir",
+   "débutant"
+  ],
+  "cluster": "investir-debutant"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 5,
+  "title": "prêt à investir ?"
+ },
+ "hook_style": "mythe",
+ "cta_photo": "ia-v8-assez-argent-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "« Il faut beaucoup d'argent pour investir. » *Vrai ?*",
+   "subtitle": "Ce qui compte vraiment avant de commencer à investir.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-assez-argent-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-assez-argent-b",
+   "title": "« Je commencerai quand j'aurai assez. » *Et l'année passe.*",
+   "body": "Commencer à investir semble réservé aux autres. **Toi, tu attends le bon montant.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-assez-argent-a",
+   "title": "Attendre « assez », *c'est attendre toujours.*",
+   "body": "Il y a toujours une dépense imprévue. **Et le temps, lui, ne revient pas.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-assez-argent-b",
+   "title": "Le frein n'est pas le montant. *C'est l'ordre des étapes.*",
+   "body": "Sans base, même une grosse somme fait peur. **Avec une base, un petit montant suffit.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-assez-argent-a",
+   "title": "3 étapes *avant d'investir.*",
+   "steps": [
+    {
+     "title": "Un coussin d'abord",
+     "sub": "de côté pour les imprévus"
+    },
+    {
+     "title": "Calcule ce qui reste",
+     "sub": "exemple fictif : 2 300 € − 2 150 € = 150 €"
+    },
+    {
+     "title": "Commence avec une partie",
+     "sub": "50 € investis, 100 € au coussin"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-assez-argent-b",
+   "title": "Il ne te manque pas d'argent. *Il te manque un ordre.*",
+   "body": "Budget, coussin, puis investir. **Ce n'est que le début : il existe un plan.**"
+  },
+  {
+   "type": "cta",
+   "title": "Commence petit. *Mais commence prêt.*",
+   "body": "C'est l'étape 5 du kit **Mon Plan Valoris** : prêt à investir ? Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit en bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur commencer à investir avec peu d'argent : le protagoniste pensif dans une rue pavée de Bruxelles, puis souriant, assis sur des marches en pierre avec vue sur la ville ; le mythe « il faut beaucoup d'argent pour investir » ; 3 étapes avant le premier euro investi (exemple fictif : 2 300 € − 2 150 € = 150 € par mois, dont 50 € investis et 100 € au coussin).",
+ "captions": {
+  "instagram": "Commencer à investir : « il faut beaucoup d'argent », alors tu attends d'avoir assez.\nLe vrai frein est ailleurs. Le déclic est en slide 6.\nTu attends quel montant pour te lancer ?\n\nBeaucoup de débutants repoussent le moment de commencer à investir parce qu'ils pensent ne pas avoir assez. Avant d'investir, il y a des étapes simples à régler d'abord, et elles ne demandent pas une grosse somme. Exemple fictif, hypothèses simplifiées, aucun produit recommandé. Contenu éducatif, pas un conseil financier.\n\n#investir #debutant #epargne #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Commencer à investir : « il faut beaucoup d'argent », alors tu attends d'avoir assez.\nLe vrai frein est ailleurs. Le déclic est en slide 6.\nTu attends quel montant pour te lancer ?\n\nExemple fictif, hypothèses simplifiées, aucun produit recommandé. Contenu éducatif, pas un conseil financier.\n\n#investir #debutant #epargne #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Commencer à investir : faut-il beaucoup d'argent ?",
+  "tiktok": "Commencer à investir : « il faut beaucoup d'argent », alors tu attends d'avoir assez. Le déclic est en slide 6. Tu attends quel montant pour te lancer ? Exemple fictif, hypothèses simplifiées, aucun produit recommandé. Contenu éducatif, pas un conseil financier. #investir #debutant #epargne #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Exemple et montants fictifs (aucun chiffre officiel)",
+  "Calcul VALORISLAB en Python : 2 300 − 2 150 = 150 € ; 150 − 50 = 100 €"
+ ],
+ "virality": {
+  "score": 81,
+  "detail": {
+   "retention": 20,
+   "couverture": 17,
+   "situation": 19,
+   "difference": 13,
+   "guide": 10,
+   "conformite": 10
+  },
+  "note": "Croyance bloquante très répandue, moment des bonnes résolutions, contre-pied clair, étapes simples, lien direct avec l'étape 5 du kit (montant investissable).",
+  "levers": [
+   "identification",
+   "contre-pied",
+   "déculpabilisation",
+   "écart",
+   "boucle ouverte"
+  ],
+  "hook_variants": [
+   "« Il faut beaucoup d'argent pour investir. » *Vrai ?*",
+   "« Je commencerai quand j'aurai assez. » *Et l'année passe.*",
+   "Il ne te manque pas d'argent. *Il te manque un ordre.*",
+   "Si tu attends le bon montant *pour commencer à investir…*",
+   "Ce que ton « plus tard » *te coûte vraiment.*"
+  ],
+  "hook_variant_styles": [
+   "mythe",
+   "histoire",
+   "contre-pied",
+   "identite",
+   "consequence"
+  ],
+  "mecanismes": [
+   "Mythe démonté",
+   "Un plan en étapes à enregistrer (3 étapes)"
+  ]
+ },
+ "spoilers": [
+  "il te manque un ordre"
+ ],
+ "fb": {}
+}

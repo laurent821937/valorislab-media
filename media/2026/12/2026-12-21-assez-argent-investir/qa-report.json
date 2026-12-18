@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-21-assez-argent-investir",
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "couverture très proche de 2026-12-07-cadeaux-noel-pression (distance 7) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-21-preter-argent-proche (distance 7) : varier pose, composition ou couleur"
+ ],
+ "sheets": [
+  "/tmp/claude-0/-home-user-valorislab-media/0785492d-bb08-5e26-a363-36a5673a55d4/scratchpad/qa/2026-12-21-assez-argent-investir/feed.jpg",
+  "/tmp/claude-0/-home-user-valorislab-media/0785492d-bb08-5e26-a363-36a5673a55d4/scratchpad/qa/2026-12-21-assez-argent-investir/instagram-grid.jpg",
+  "/tmp/claude-0/-home-user-valorislab-media/0785492d-bb08-5e26-a363-36a5673a55d4/scratchpad/qa/2026-12-21-assez-argent-investir/tiktok-zones.jpg"
+ ]
+}

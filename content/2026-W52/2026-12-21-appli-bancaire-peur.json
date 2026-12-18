@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-21-appli-bancaire-peur",
+ "date": "2026-12-21",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Gérer son argent · Le premier regard",
+ "bg": "light",
+ "theme": "quotidien",
+ "pillar": "budget",
+ "topic": "Ne plus oser ouvrir son appli bancaire après les dépenses des fêtes : l'évitement fait grossir le stress et laisse passer les frais et les prélèvements ; ce n'est pas de la nullité mais de la peur ; 3 gestes : 10 minutes sans juger, noter 3 chiffres (solde, ce qui doit encore sortir, prochain revenu), un rendez-vous fixe de 5 minutes par semaine",
+ "keywords": [
+  "gérer son argent",
+  "appli bancaire",
+  "budget",
+  "fin de mois",
+  "stress argent"
+ ],
+ "seo": {
+  "keyword": "gérer son argent",
+  "secondary": [
+   "budget",
+   "appli bancaire"
+  ],
+  "cluster": "epargne-belgique"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 1,
+  "title": "où va ton argent"
+ },
+ "hook_style": "scene",
+ "cta_photo": "ia-v8-appli-bancaire-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Fin décembre. *Tu n'oses plus ouvrir ton appli bancaire.*",
+   "subtitle": "Et si ne pas regarder coûtait plus cher ?",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-appli-bancaire-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-appli-bancaire-b",
+   "title": "Le téléphone vibre. *Tu le retournes.*",
+   "body": "Gérer son argent après les fêtes fait peur. Alors tu repousses : **« je regarderai lundi ».**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-appli-bancaire-a",
+   "title": "Ne pas regarder *ne protège de rien.*",
+   "body": "Le stress grossit en silence, et un prélèvement ou des frais **passent sans que tu les voies.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-appli-bancaire-b",
+   "title": "Tu n'es pas nul avec l'argent. *Tu as peur, c'est humain.*",
+   "body": "Personne ne t'a appris à regarder tes comptes sans te juger. **Ça s'apprend.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-appli-bancaire-a",
+   "title": "3 gestes *pour rouvrir l'appli.*",
+   "steps": [
+    {
+     "title": "10 minutes, sans juger",
+     "sub": "un café, une seule fois cette semaine"
+    },
+    {
+     "title": "Note 3 chiffres",
+     "sub": "solde, ce qui doit sortir, prochain revenu"
+    },
+    {
+     "title": "5 minutes chaque dimanche",
+     "sub": "un rendez-vous fixe avec ton compte"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-appli-bancaire-b",
+   "title": "Ce que tu regardes, *tu peux enfin le changer.*",
+   "body": "Regarder, c'est reprendre la main. **Ce n'est que le début : il existe un plan.**"
+  },
+  {
+   "type": "cta",
+   "title": "Ouvre l'appli. *Puis fais un plan.*",
+   "body": "C'est l'étape 1 du kit **Mon Plan Valoris** : où va ton argent. Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit : lien dans ma bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur gérer son argent quand on n'ose plus ouvrir son appli bancaire après les fêtes : un téléphone retourné sur un lit dans une chambre claire, puis un carnet ouvert et un café sur un balcon ensoleillé à Bruxelles ; le coût de l'évitement ; 3 gestes pour rouvrir l'appli sans se juger.",
+ "captions": {
+  "instagram": "Gérer son argent après les fêtes : tu n'oses plus ouvrir ton appli bancaire, alors tu repousses.\nNe pas regarder ne protège de rien. Le déclic est en slide 6.\nÇa t'arrive aussi d'éviter ton compte ?\n\nÉviter son compte, c'est très courant : on a peur de ce qu'on va voir. Mais le stress grossit en silence. Le premier pas pour gérer son argent et reprendre son budget en main, c'est un regard de 10 minutes, sans se juger. Contenu éducatif, pas un conseil financier.\n\n#argent #budget #finances #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Gérer son argent après les fêtes : tu n'oses plus ouvrir ton appli bancaire, alors tu repousses.\nNe pas regarder ne protège de rien. Le déclic est en slide 6.\nÇa t'arrive aussi d'éviter ton compte ?\n\nContenu éducatif, pas un conseil financier.\n\n#argent #budget #finances #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Gérer son argent : rouvrir son appli bancaire",
+  "tiktok": "Gérer son argent après les fêtes : tu n'oses plus ouvrir ton appli bancaire, alors tu repousses. Le déclic est en slide 6. Ça t'arrive aussi d'éviter ton compte ? Contenu éducatif, pas un conseil financier. #argent #budget #finances #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Aucun chiffre officiel : situation décrite, aucun montant"
+ ],
+ "virality": {
+  "score": 83,
+  "detail": {
+   "retention": 20,
+   "couverture": 18,
+   "situation": 20,
+   "difference": 13,
+   "guide": 9,
+   "conformite": 10
+  },
+  "note": "Douleur très répandue (évitement), pic après les fêtes, scène immédiatement reconnaissable, gain rapide de 10 minutes, lien direct avec l'étape 1 du kit.",
+  "levers": [
+   "identification",
+   "déculpabilisation",
+   "douleur et coût caché",
+   "gain rapide",
+   "boucle ouverte"
+  ],
+  "hook_variants": [
+   "Fin décembre. *Tu n'oses plus ouvrir ton appli bancaire.*",
+   "Le téléphone vibre. *Tu le retournes.*",
+   "Ce que ton « je regarderai lundi » *te coûte vraiment.*",
+   "Toi aussi, tu évites *ton compte en banque ?*",
+   "Tu n'es pas nul avec l'argent. *Tu as peur.*"
+  ],
+  "hook_variant_styles": [
+   "scene",
+   "histoire",
+   "consequence",
+   "miroir",
+   "contre-pied"
+  ],
+  "mecanismes": [
+   "Gain rapide (10 minutes)",
+   "Un plan en étapes à enregistrer (3 gestes)"
+  ]
+ },
+ "spoilers": [
+  "tu peux enfin le changer"
+ ],
+ "fb": {}
+}
