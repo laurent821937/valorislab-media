@@ -929,6 +929,63 @@
      "dueAt": "2026-12-27T09:41:00+01:00"
     }
    }
+  },
+  {
+   "id": "2026-12-28-groupe-whatsapp-trading",
+   "date": "2026-12-28",
+   "source": "auto",
+   "pillar": "arnaque",
+   "theme": "avant-investir",
+   "hook_style": "histoire",
+   "topic": "Groupes WhatsApp de trading où « tout le monde gagne » (mise en garde FSMA du 17/12/2026) : pubs Facebook/Instagram qui usurpent banques et médias, administrateurs qui se font passer pour des économistes, fausses applis crypto, loteries ; 3 gestes : quitter et bloquer, ne rien installer ni verser, vérifier sur fsma.be",
+   "keywords": [
+    "arnaque WhatsApp",
+    "groupe trading",
+    "investir",
+    "FSMA",
+    "débutant"
+   ],
+   "charte": "v8",
+   "virality": 88,
+   "note": "prêt, NON programmé le 25/12/2026 : autorisation d'import d'images Buffer manquante ; à programmer en priorité"
+  },
+  {
+   "id": "2026-12-28-phrase-enfance-argent",
+   "date": "2026-12-28",
+   "source": "auto",
+   "pillar": "budget",
+   "theme": "relation",
+   "hook_style": "miroir",
+   "topic": "Relation à l'argent héritée de l'enfance : « c'est trop cher », « l'argent, on n'en parle pas » ; ces phrases guident encore les choix d'adulte (se priver, tout dépenser, éviter le sujet) ; ce n'est pas un défaut mais un apprentissage ; 3 gestes : écrire la phrase, se demander si elle est encore vraie, écrire sa propre règle",
+   "keywords": [
+    "relation à l'argent",
+    "famille",
+    "budget",
+    "enfance",
+    "croyances sur l'argent"
+   ],
+   "charte": "v8",
+   "virality": 90,
+   "note": "prêt, NON programmé le 25/12/2026 : autorisation d'import d'images Buffer manquante ; à programmer en priorité"
+  },
+  {
+   "id": "2026-12-28-resolution-economiser",
+   "date": "2026-12-28",
+   "source": "auto",
+   "pillar": "budget",
+   "theme": "quotidien",
+   "hook_style": "moment",
+   "topic": "Résolution de janvier « cette année, j'économise » abandonnée en février : le problème n'est pas la volonté mais un vœu sans montant ni date ; 3 gestes : un but précis, un montant divisé (exemple fictif 600 € ÷ 12 = 50 € par mois), un point de 10 minutes chaque mois ; si un mois rate, on reprend",
+   "keywords": [
+    "comment économiser",
+    "résolution",
+    "épargne",
+    "budget",
+    "janvier"
+   ],
+   "charte": "v8",
+   "virality": 90,
+   "note": "prêt, NON programmé le 25/12/2026 : autorisation d'import d'images Buffer manquante ; à programmer en priorité"
   }
  ],
  "ai_decors": [
