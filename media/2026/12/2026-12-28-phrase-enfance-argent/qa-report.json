@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-28-phrase-enfance-argent",
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "couverture très proche de 2026-12-07-cadeaux-noel-pression (distance 8) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-14-argent-couple-non-dits (distance 6) : varier pose, composition ou couleur"
+ ],
+ "sheets": [
+  "/tmp/qa/2026-12-28-phrase-enfance-argent/feed.jpg",
+  "/tmp/qa/2026-12-28-phrase-enfance-argent/instagram-grid.jpg",
+  "/tmp/qa/2026-12-28-phrase-enfance-argent/tiktok-zones.jpg"
+ ]
+}

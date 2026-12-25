@@ -1473,6 +1473,60 @@
    "content_id": "v8-assez-argent-b",
    "reference": true,
    "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "ia-v8-groupe-whatsapp-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-groupe-whatsapp-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "ia-v8-groupe-whatsapp-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-groupe-whatsapp-b",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "ia-v8-phrase-enfance-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-phrase-enfance-a",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir (sujet décalé de 120 px vers la droite par recadrage)"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "ia-v8-phrase-enfance-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-phrase-enfance-b",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir (sujet décalé de 120 px vers la droite par recadrage)"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "ia-v8-resolution-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-resolution-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "ia-v8-resolution-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-resolution-b",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
   }
  ]
 }

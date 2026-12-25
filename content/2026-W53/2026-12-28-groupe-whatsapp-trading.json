@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-28-groupe-whatsapp-trading",
+ "date": "2026-12-28",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Arnaque WhatsApp · Le faux groupe",
+ "bg": "light",
+ "theme": "avant-investir",
+ "pillar": "arnaque",
+ "topic": "Groupes WhatsApp de trading où « tout le monde gagne » (mise en garde FSMA du 17/12/2026) : pubs Facebook/Instagram qui usurpent banques et médias, administrateurs qui se font passer pour des économistes, fausses applis crypto, loteries ; 3 gestes : quitter et bloquer, ne rien installer ni verser, vérifier sur fsma.be",
+ "keywords": [
+  "arnaque WhatsApp",
+  "groupe trading",
+  "investir",
+  "FSMA",
+  "débutant"
+ ],
+ "seo": {
+  "keyword": "arnaque WhatsApp",
+  "secondary": [
+   "trading",
+   "investir"
+  ],
+  "cluster": "arnaques-finance"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 4,
+  "title": "dettes et pièges"
+ },
+ "hook_style": "histoire",
+ "cta_photo": "ia-v8-groupe-whatsapp-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Tu rejoins un groupe de trading. *Tout le monde gagne. Sauf toi.*",
+   "subtitle": "Et si ce groupe avait été monté pour toi ?",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-groupe-whatsapp-a"
+   }
+  },
+  {
+   "type": "chat",
+   "kicker": "La scène",
+   "photo": "ia-v8-groupe-whatsapp-b",
+   "title": "Une pub, un clic, *et te voilà ajouté.*",
+   "phone": {
+    "time": "20:15",
+    "contact": "Groupe « Investisseurs »",
+    "status": "Conversation fictive"
+   },
+   "messages": [
+    {
+     "from": "them",
+     "text": "Encore un gain, merci prof !"
+    },
+    {
+     "from": "them",
+     "text": "Installe l'appli, places limitées.",
+     "flag": true
+    },
+    {
+     "from": "me",
+     "text": "Je commence avec combien ?"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-groupe-whatsapp-a",
+   "title": "Tu risques plus *que ta mise.*",
+   "body": "Fausse appli, fausse loterie : ton argent part, **et tes données personnelles aussi.**",
+   "source": "FSMA, mise en garde du 17/12/2026"
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-groupe-whatsapp-b",
+   "title": "Tu n'es pas naïf. *Le décor est bien monté.*",
+   "body": "Logos de banques volés, faux économistes, faux professeurs : **tout est fait pour te rassurer.**",
+   "source": "FSMA, mise en garde du 17/12/2026"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-groupe-whatsapp-a",
+   "title": "3 gestes *si tu es dans ce groupe.*",
+   "steps": [
+    {
+     "title": "Quitte et bloque",
+     "sub": "le groupe et son administrateur"
+    },
+    {
+     "title": "N'installe rien, ne verse rien",
+     "sub": "déjà payé ? Appelle ta banque"
+    },
+    {
+     "title": "Vérifie sur fsma.be",
+     "sub": "avant de confier un seul euro"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-groupe-whatsapp-b",
+   "title": "Un bon placement *n'a pas besoin d'un groupe secret.*",
+   "body": "Ce qui presse et ce qui flatte, tu le laisses passer. **Ce n'est que le début : il existe un plan.**"
+  },
+  {
+   "type": "cta",
+   "title": "Avant d'investir, *apprends à dire non.*",
+   "body": "C'est l'étape 4 du kit **Mon Plan Valoris** : dettes et pièges. Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit : lien dans ma bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur l'arnaque WhatsApp des faux groupes de trading : un téléphone à l'écran vide sur la tablette d'un train, puis un téléphone retourné près d'un livre dans une bibliothèque lumineuse à Bruxelles ; conversation fictive ; mise en garde de la FSMA du 17/12/2026 ; 3 gestes pour s'en sortir.",
+ "captions": {
+  "instagram": "Arnaque WhatsApp : un groupe de trading où tout le monde gagne, et une pub qui t'y fait entrer.\nCe groupe n'est pas là par hasard. Le déclic est en slide 6.\nOn t'a déjà ajouté à un groupe comme ça ?\n\nLa FSMA alerte à nouveau : des pubs sur Facebook et Instagram renvoient vers des groupes WhatsApp gérés par de faux économistes ou professeurs. Avant d'investir, mieux vaut reconnaître une arnaque WhatsApp que courir après un conseil de trading. Conversation fictive. Source : FSMA, mise en garde du 17/12/2026. Contenu éducatif, pas un conseil financier.\n\n#investir #arnaque #whatsapp #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Arnaque WhatsApp : un groupe de trading où tout le monde gagne, et une pub qui t'y fait entrer.\nCe groupe n'est pas là par hasard. Le déclic est en slide 6.\nOn t'a déjà ajouté à un groupe comme ça ?\n\nConversation fictive. Source : FSMA, mise en garde du 17/12/2026. Contenu éducatif, pas un conseil financier.\n\n#investir #arnaque #whatsapp #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Arnaque WhatsApp : le groupe où tout le monde gagne",
+  "tiktok": "Arnaque WhatsApp : un groupe de trading où tout le monde gagne, et une pub qui t'y fait entrer. Le déclic est en slide 6. On t'a déjà ajouté à un groupe comme ça ? Conversation fictive. Source : FSMA, 17/12/2026. Contenu éducatif, pas un conseil financier. #investir #arnaque #whatsapp #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "FSMA, « Des conseils d'investissement exclusifs via WhatsApp ? Méfiez-vous ! », 17/12/2026, https://www.fsma.be/fr/warnings/des-conseils-dinvestissement-exclusifs-whatsapp-mefiez-vous (lu le 25/12/2026)",
+  "Conversation fictive"
+ ],
+ "virality": {
+  "score": 88,
+  "detail": {
+   "retention": 21,
+   "couverture": 18,
+   "situation": 18,
+   "difference": 13,
+   "guide": 8,
+   "conformite": 10
+  },
+  "note": "Mise en garde FSMA de 8 jours, situation très courante sur les réseaux, retournement clair en couverture, gestes officiels.",
+  "levers": [
+   "identification",
+   "boucle ouverte",
+   "déculpabilisation",
+   "autorité douce",
+   "gain rapide"
+  ],
+  "hook_variants": [
+   "Tu rejoins un groupe de trading. *Tout le monde gagne. Sauf toi.*",
+   "La FSMA alerte : *ce groupe WhatsApp est un piège.*",
+   "POV : *on t'ajoute à un groupe d'investisseurs.*",
+   "Toi aussi, *on t'a ajouté à un groupe VIP ?*",
+   "Personne ne te dit *qui parle vraiment dans ce groupe.*"
+  ],
+  "hook_variant_styles": [
+   "histoire",
+   "autorite",
+   "pov",
+   "miroir",
+   "verite-cachee"
+  ],
+  "mecanismes": [
+   "Conversation fictive annotée",
+   "Un plan en étapes à enregistrer (3 gestes)"
+  ]
+ },
+ "spoilers": [
+  "groupe secret"
+ ],
+ "fb": {}
+}

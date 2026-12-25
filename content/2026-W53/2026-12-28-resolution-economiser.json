@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-28-resolution-economiser",
+ "date": "2026-12-28",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Comment économiser · La résolution",
+ "bg": "light",
+ "theme": "quotidien",
+ "pillar": "budget",
+ "topic": "Résolution de janvier « cette année, j'économise » abandonnée en février : le problème n'est pas la volonté mais un vœu sans montant ni date ; 3 gestes : un but précis, un montant divisé (exemple fictif 600 € ÷ 12 = 50 € par mois), un point de 10 minutes chaque mois ; si un mois rate, on reprend",
+ "keywords": [
+  "comment économiser",
+  "résolution",
+  "épargne",
+  "budget",
+  "janvier"
+ ],
+ "seo": {
+  "keyword": "comment économiser",
+  "secondary": [
+   "résolution",
+   "épargne"
+  ],
+  "cluster": "epargne-belgique"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 3,
+  "title": "ton épargne de sécurité"
+ },
+ "hook_style": "moment",
+ "cta_photo": "ia-v8-resolution-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "« Cette année, j'économise. » *Et en février, plus rien.*",
+   "subtitle": "Et si le problème n'était pas ta volonté ?",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-resolution-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-resolution-b",
+   "title": "1er janvier, *tu y crois vraiment.*",
+   "body": "Puis viennent les factures et une sortie imprévue. **Tu te dis : « je reprendrai le mois prochain ».**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-resolution-a",
+   "title": "Chaque abandon *te coûte un peu de confiance.*",
+   "body": "À force, tu finis par croire que tu n'es **« pas fait pour épargner ».**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-resolution-b",
+   "title": "Tu n'es pas paresseux. *Ta résolution est trop floue.*",
+   "body": "« Économiser », ça ne dit ni combien, ni pour quoi, ni quand. **Personne ne te l'a appris.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-resolution-a",
+   "title": "3 gestes *pour savoir comment économiser.*",
+   "steps": [
+    {
+     "title": "Un but précis",
+     "sub": "« 600 € pour les imprévus »"
+    },
+    {
+     "title": "Un montant par mois",
+     "sub": "exemple fictif : 600 € ÷ 12 = 50 €"
+    },
+    {
+     "title": "Un point par mois",
+     "sub": "10 minutes, et un raté se rattrape"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-resolution-b",
+   "title": "Une résolution s'oublie. *Un chiffre et une date, non.*",
+   "body": "Un petit montant tenu vaut mieux qu'un grand abandonné. **Ce n'est que le début : il existe un plan.**"
+  },
+  {
+   "type": "cta",
+   "title": "Cette année, *pas de vœu. Un plan.*",
+   "body": "C'est l'étape 3 du kit **Mon Plan Valoris** : ton épargne de sécurité. Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit : lien dans ma bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur comment économiser quand la résolution de janvier ne tient pas : un carnet fermé et une coupe vide au lendemain du réveillon, puis une jeune pousse en pot dans une véranda lumineuse à Bruxelles ; 3 gestes : un but, un montant (exemple fictif : 600 € ÷ 12 = 50 € par mois), un point mensuel de 10 minutes.",
+ "captions": {
+  "instagram": "Comment économiser quand la résolution de janvier ne tient jamais jusqu'en février : la vraie cause n'est pas celle qu'on croit.\nTu ne manques pas de volonté. Le déclic est en slide 6.\nEt toi, elle tient combien de temps d'habitude ?\n\nChaque année, la même résolution, et la même déception. Pour savoir comment économiser, inutile de viser grand : il faut surtout rendre l'épargne concrète. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#argent #epargne #budget #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Comment économiser quand la résolution de janvier ne tient jamais jusqu'en février : la vraie cause n'est pas celle qu'on croit.\nTu ne manques pas de volonté. Le déclic est en slide 6.\nEt toi, elle tient combien de temps d'habitude ?\n\nExemple fictif. Contenu éducatif, pas un conseil financier.\n\n#argent #epargne #budget #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Comment économiser : la résolution qui tient",
+  "tiktok": "Comment économiser quand la résolution de janvier ne tient jamais jusqu'en février : la vraie cause n'est pas celle qu'on croit. Le déclic est en slide 6. Et toi, elle tient combien de temps d'habitude ? Exemple fictif. Contenu éducatif, pas un conseil financier. #argent #epargne #budget #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Exemple et montants fictifs (aucun chiffre officiel)",
+  "Calcul VALORISLAB en Python : 600 ÷ 12 = 50 €"
+ ],
+ "virality": {
+  "score": 90,
+  "detail": {
+   "retention": 20,
+   "couverture": 18,
+   "situation": 20,
+   "difference": 13,
+   "guide": 9,
+   "conformite": 10
+  },
+  "note": "Moment du calendrier idéal (31/12 au 03/01), échec vécu par beaucoup, déculpabilisation, geste chiffré simple.",
+  "levers": [
+   "identification",
+   "déculpabilisation",
+   "contre-pied",
+   "gain rapide",
+   "boucle ouverte"
+  ],
+  "hook_variants": [
+   "« Cette année, j'économise. » *Et en février, plus rien.*",
+   "Tu n'es pas paresseux. *Ta résolution est trop floue.*",
+   "Toi aussi, *ta résolution s'arrête en février ?*",
+   "Ce que ton « je reprendrai » *te coûte vraiment.*",
+   "3 signes que *ta résolution ne tiendra pas.*"
+  ],
+  "hook_variant_styles": [
+   "moment",
+   "contre-pied",
+   "miroir",
+   "consequence",
+   "liste"
+  ],
+  "mecanismes": [
+   "Un plan en étapes à enregistrer (3 gestes)",
+   "Objectif rendu concret (600 € ÷ 12)"
+  ]
+ },
+ "spoilers": [
+  "un chiffre et une date"
+ ],
+ "fb": {}
+}

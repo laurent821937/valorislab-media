@@ -1040,5 +1040,81 @@
   "mood": "marches en pierre d'un jardin en terrasses avec vue sur Bruxelles, protagoniste assis, avant-bras sur les genoux, sourit au loin (confiance) — lieu : jardin en terrasses, pose : assis sur les marches, sourit",
   "face": true,
   "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-groupe-whatsapp-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-25",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-groupe-whatsapp-a.jpg",
+  "veil": "top",
+  "mood": "tablette d'un train près de la fenêtre : téléphone à l'écran blanc vide, écouteurs emmêlés, gobelet (tentation, attente) — lieu : train, sans personne"
+ },
+ "ia-v8-groupe-whatsapp-b": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-25",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-groupe-whatsapp-b.jpg",
+  "veil": "top",
+  "mood": "bibliothèque lumineuse : téléphone retourné, livre fermé, lunettes, café, fleurs blanches (recul, calme) — lieu : bibliothèque, sans personne"
+ },
+ "ia-v8-phrase-enfance-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-25",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-phrase-enfance-a.jpg",
+  "veil": "side",
+  "mood": "cage d'escalier d'une maison bruxelloise, protagoniste debout, main sur la rampe, regard vers le bas, songeur (souvenir d'enfance) — lieu : escalier, pose : debout, main sur la rampe",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-phrase-enfance-b": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-25",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-phrase-enfance-b.jpg",
+  "veil": "side",
+  "mood": "parc au bord d'un étang, protagoniste debout accoudé à une balustrade en pierre, regard face caméra, calme (reprise de contrôle) — lieu : parc, pose : debout accoudé",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-resolution-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-25",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-resolution-a.jpg",
+  "veil": "top",
+  "mood": "comptoir en marbre au lendemain du réveillon : coupe vide, serpentins, carnet fermé, stylo (résolution pas commencée) — lieu : cuisine de réveillon, sans personne"
+ },
+ "ia-v8-resolution-b": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-25",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-resolution-b.jpg",
+  "veil": "top",
+  "mood": "véranda lumineuse : jeune pousse en pot, arrosoir, café, bocal vide (petit début qui grandit) — lieu : véranda, sans personne"
  }
 }

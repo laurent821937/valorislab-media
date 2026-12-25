@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-28-phrase-enfance-argent",
+ "date": "2026-12-28",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Relation à l'argent",
+ "bg": "champagne",
+ "theme": "relation",
+ "pillar": "budget",
+ "topic": "Relation à l'argent héritée de l'enfance : « c'est trop cher », « l'argent, on n'en parle pas » ; ces phrases guident encore les choix d'adulte (se priver, tout dépenser, éviter le sujet) ; ce n'est pas un défaut mais un apprentissage ; 3 gestes : écrire la phrase, se demander si elle est encore vraie, écrire sa propre règle",
+ "keywords": [
+  "relation à l'argent",
+  "famille",
+  "budget",
+  "enfance",
+  "croyances sur l'argent"
+ ],
+ "seo": {
+  "keyword": "relation à l'argent",
+  "secondary": [
+   "parents",
+   "budget"
+  ],
+  "cluster": "epargne-belgique"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 2,
+  "title": "ton budget"
+ },
+ "hook_style": "miroir",
+ "cta_photo": "ia-v8-phrase-enfance-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "« C'est trop cher. » *Tu l'entends encore ?*",
+   "subtitle": "Ta relation à l'argent n'a pas commencé avec toi.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-phrase-enfance-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-phrase-enfance-b",
+   "title": "Tu avais 8 ans. *Tu as tout retenu.*",
+   "body": "Un jouet refusé, une dispute, un silence à table. **Personne ne t'a expliqué, tu as deviné.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-phrase-enfance-a",
+   "title": "Adulte, *tu rejoues la scène.*",
+   "body": "Tu te prives de tout, ou tu dépenses vite. **Et la culpabilité arrive dans les deux cas.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-phrase-enfance-b",
+   "title": "Ce n'est pas ton caractère. *C'est un héritage.*",
+   "body": "Tes parents ont fait avec ce qu'ils savaient. **Ce qui a été appris peut se réapprendre.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-phrase-enfance-a",
+   "title": "3 gestes *pour changer la phrase.*",
+   "steps": [
+    {
+     "title": "Écris la phrase",
+     "sub": "celle que tu entendais"
+    },
+    {
+     "title": "Demande-toi",
+     "sub": "« est-elle vraie pour moi ? »"
+    },
+    {
+     "title": "Écris ta règle",
+     "sub": "« je décide, sans honte »"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-phrase-enfance-b",
+   "title": "C'était leur histoire. *Pas ton budget.*",
+   "body": "Tu peux aimer ta famille et compter autrement. **Ce n'est que le début : il existe un plan.**"
+  },
+  {
+   "type": "cta",
+   "title": "Garde les souvenirs. *Change la règle.*",
+   "body": "C'est l'étape 2 du kit **Mon Plan Valoris** : ton budget. Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit en bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur la relation à l'argent héritée de l'enfance : le protagoniste songeur dans l'escalier d'une maison bruxelloise, puis apaisé, accoudé à une balustrade au bord d'un étang ; la phrase « c'est trop cher » ; 3 gestes pour écrire sa propre règle.",
+ "captions": {
+  "instagram": "Ta relation à l'argent a commencé bien avant ton premier salaire : à la table de tes parents.\nUne phrase entendue enfant peut encore décider à ta place. Le déclic est en slide 6.\nQuelle phrase sur l'argent entendais-tu à la maison ?\n\nOn apprend l'argent en regardant ses parents, rarement avec des mots. Comprendre sa relation à l'argent, c'est déjà avancer : ensuite, on peut construire un budget qui nous ressemble. Situation décrite à titre d'exemple. Contenu éducatif, pas un conseil financier.\n\n#argent #famille #budget #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Ta relation à l'argent a commencé bien avant ton premier salaire : à la table de tes parents.\nUne phrase entendue enfant peut encore décider à ta place. Le déclic est en slide 6.\nQuelle phrase sur l'argent entendais-tu à la maison ?\n\nSituation décrite à titre d'exemple. Contenu éducatif, pas un conseil financier.\n\n#argent #famille #budget #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Relation à l'argent : la phrase de ton enfance",
+  "tiktok": "Ta relation à l'argent a commencé bien avant ton premier salaire : à la table de tes parents. Le déclic est en slide 6. Quelle phrase sur l'argent entendais-tu à la maison ? Situation décrite à titre d'exemple. Contenu éducatif, pas un conseil financier. #argent #famille #budget #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Aucun chiffre officiel : situation décrite, exemple fictif"
+ ],
+ "virality": {
+  "score": 90,
+  "detail": {
+   "retention": 20,
+   "couverture": 18,
+   "situation": 20,
+   "difference": 14,
+   "guide": 8,
+   "conformite": 10
+  },
+  "note": "Phrase que presque tout le monde a entendue, forte charge émotionnelle, question qui appelle les commentaires, sujet jamais traité sur le compte, période de repas de famille.",
+  "levers": [
+   "identification",
+   "déculpabilisation",
+   "douleur et coût caché",
+   "boucle ouverte",
+   "gain rapide"
+  ],
+  "hook_variants": [
+   "« C'est trop cher. » *Tu l'entends encore ?*",
+   "Tu avais 8 ans. *Tu as tout retenu.*",
+   "Ce n'est pas ton caractère. *C'est un héritage.*",
+   "Personne ne te dit que *ton budget vient de tes parents.*",
+   "L'argent, on n'en parle pas. *Voilà ce que ça te coûte.*"
+  ],
+  "hook_variant_styles": [
+   "miroir",
+   "histoire",
+   "contre-pied",
+   "verite-cachee",
+   "consequence"
+  ],
+  "mecanismes": [
+   "Script mot à mot (la règle à écrire)",
+   "Un plan en étapes à enregistrer (3 gestes)"
+  ]
+ },
+ "spoilers": [
+  "leur histoire",
+  "pas ton budget"
+ ],
+ "fb": {}
+}
