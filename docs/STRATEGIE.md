@@ -1,5 +1,14 @@
 # Stratégie éditoriale VALORISLAB (validée par Laurent le 27/10/2026, ligne éditoriale refondue le 20/11/2026, **humanisée le 05/12/2026**)
 
+## Priorité de Laurent du 26/12/2026 : ACQUISITION + CONFIANCE (prime sur le reste de ce document et sur le RUNBOOK)
+
+- **Mix de chaque semaine : 1 contenu CONFIANCE et 2 contenus ACQUISITION** (remplace la répartition du point 6 ci-dessous).
+- **CONFIANCE**, en alternance d'une semaine à l'autre (`state/series.json` → `last_confiance`) : (a) **« fondateur »** : le parcours réel de Laurent, à la première personne, uniquement avec les faits ci-dessous ; (b) **« méthode et transparence »** : comment VALORISLAB travaille et ce qu'il refuse (aucune promesse de gain, pas de signaux, pas de trading, sources officielles belges, pédagogie avant d'investir), ou comment reconnaître un vendeur de rêve de la finance.
+- **Faits réels, à ne jamais compléter ni embellir** (aucun montant gagné ou perdu, aucun diplôme, aucun niveau d'expertise) : il a commencé la crypto sans bases (achats sans comprendre, décisions émotionnelles, mauvais timing, pertes, failles de sécurité) ; il a ensuite appris seul avec des livres, des formations en ligne et 2 ans de mentorat en investissement, avant de passer à la Bourse et de créer VALORISLAB ; il investit en bourse et en crypto depuis près de 5 ans ; il a commis lui-même 15 des 20 erreurs de débutant qu'il a recensées. Philosophie : comprendre, maîtriser les bases, devenir autonome, passer à l'action.
+- **Visuels du contenu fondateur** : scènes d'objets ou de lieux ; ne jamais présenter une image générée par IA comme une photo de Laurent.
+- **ACQUISITION** : un problème d'argent que le public vit, puis l'étape exacte du kit Mon Plan Valoris qui le règle, en montrant concrètement ce que contient le kit gratuit (guide en 5 étapes, tableau de bord Google Sheets, plan 30 jours). Jamais l'application, réservée à VALORIS ACADEMY.
+- **Images dans Buffer** : `upload_asset` (url raw GitHub) pour chaque `feed-NN.jpg`, puis `create_post` avec `assets[].image.id`.
+
 ## Ligne éditoriale v8.1 : éducation financière, douleur et solution, au service de l'acquisition (Laurent, 05/12/2026, prioritaire sur tout le reste du document)
 
 **Lead magnet (14/12/2026) : kit gratuit « Mon Plan Valoris »** (guide en 5 étapes, tableau de bord, plan 30 jours ; `state/kit-valoris.json`), il remplace le guide des 20 erreurs partout dans ce document. **Le but de chaque post : l'acquisition.** Faire sentir à la personne qu'elle a un vrai problème d'argent, qu'elle n'est pas seule, qu'il existe une solution… et qu'elle a besoin de VALORISLAB pour savoir quoi faire. Le chemin : post → abonnement → kit gratuit Mon Plan Valoris (lien en bio) → communauté → formations plus tard. Chaque post fait avancer d'une étape, sans jamais vendre frontalement.
@@ -207,6 +216,7 @@ Chaque contenu reçoit une note sur 100, calculée et justifiée dans le champ `
 
 ### Angles et exemples chiffrés déjà publiés (ne pas réutiliser avant 120 jours)
 Un même exemple chiffré, une même comparaison ou une même statistique qu'un post récent est un doublon, même si le titre change.
+- Semaine du 28/12/2026 (v8) : parcours du fondateur (débuts en crypto sans bases, 15 erreurs sur 20, 2 ans de mentorat) ; imprévu et épargne de sécurité (panne fictive 1 450 €, Statbel SILC 2025 : 22,1 %, 3 paliers, cible fictive 1 600 € × 4 = 6 400 €) ; salaire connu mais pas les dépenses (exercice des 7 jours, 3 enveloppes, fictif 3 abonnements × 10 € × 12 = 360 €).
 - Semaine du 21/12/2026 (v8) : prêter de l'argent à un proche (fictif 600 € sur 1 500 € = 40 % du coussin ; 24 h, coussin intouchable, tout écrire) ; appli bancaire qu'on n'ose plus ouvrir (10 minutes, 3 chiffres, 5 minutes le dimanche) ; « il faut beaucoup d'argent pour investir » (fictif 2 300 € − 2 150 € = 150 €, dont 50 € investis et 100 € au coussin).
 - Semaine du 14/12/2026 (v8) : faux crédit avant les fêtes (FSMA 28/10/2026, 34 faux prêteurs, conversation fictive 2 000 € / 150 € de frais) ; argent dans le couple (prorata fictif 2 400 € et 1 600 € = 60 % / 40 %) ; envie de crypto au repas de Noël (attendre 7 jours, erreur Crypto n° 2).
 - Semaine du 07/12/2026 (v8) : peur de commencer à investir (cadre en 3 réponses) ; cadeaux de Noël 8 × 50 € = 400 € contre 200 € (25 € par personne) ; fraude « recovery room » (FSMA 26/11/2026, faux cabinet, 4 000 € fictifs).
@@ -216,6 +226,10 @@ Un même exemple chiffré, une même comparaison ou une même statistique qu'un 
 
 ### Sujets rejetés (ne jamais reprogrammer)
 - `2026-11-02-frais-1-8-pourcent` (frais 1,8 % vs 0,2 % sur 30 ans) : doublon du carrousel banques belges du 26/10/2026.
+
+- `2026-12-28-groupe-whatsapp-trading` : rejeté par Laurent le 26/12/2026 (supprimé de Buffer avant publication, il ne l'aime pas).
+- `2026-12-28-phrase-enfance-argent` : rejeté par Laurent le 26/12/2026 (supprimé de Buffer avant publication, il ne l'aime pas).
+- `2026-12-28-resolution-economiser` : rejeté par Laurent le 26/12/2026 (supprimé de Buffer avant publication, il ne l'aime pas).
 
 ### Contenus supprimés avant publication (disponibles, à reprogrammer en priorité)
 - `2026-11-02-perdre-50-pour-cent` et `2026-11-02-faux-support-crypto` : programmés le 27/10/2026 puis supprimés de Buffer par Laurent avant publication (27/10, 19 h). Jamais publiés : ils ne comptent pas comme doublons.

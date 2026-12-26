@@ -947,7 +947,8 @@
    ],
    "charte": "v8",
    "virality": 88,
-   "note": "prêt, NON programmé le 25/12/2026 : autorisation d'import d'images Buffer manquante ; à programmer en priorité"
+   "note": "rejeté par Laurent le 26/12/2026 (supprimé de Buffer, il ne l'aime pas) : ne jamais réutiliser ni reprogrammer",
+   "rejected": true
   },
   {
    "id": "2026-12-28-phrase-enfance-argent",
@@ -966,7 +967,8 @@
    ],
    "charte": "v8",
    "virality": 90,
-   "note": "prêt, NON programmé le 25/12/2026 : autorisation d'import d'images Buffer manquante ; à programmer en priorité"
+   "note": "rejeté par Laurent le 26/12/2026 (supprimé de Buffer, il ne l'aime pas) : ne jamais réutiliser ni reprogrammer",
+   "rejected": true
   },
   {
    "id": "2026-12-28-resolution-economiser",
@@ -985,7 +987,107 @@
    ],
    "charte": "v8",
    "virality": 90,
-   "note": "prêt, NON programmé le 25/12/2026 : autorisation d'import d'images Buffer manquante ; à programmer en priorité"
+   "note": "rejeté par Laurent le 26/12/2026 (supprimé de Buffer, il ne l'aime pas) : ne jamais réutiliser ni reprogrammer",
+   "rejected": true
+  },
+  {
+   "id": "2026-12-28-fondateur-crypto-sans-bases",
+   "date": "2026-12-28",
+   "source": "auto",
+   "pillar": "confiance",
+   "theme": "avant-investir",
+   "serie": "fondateur",
+   "hook_style": "confession",
+   "topic": "Parcours réel de Laurent (contenu CONFIANCE, « fondateur ») : débuts en crypto sans bases, achats sans comprendre, décisions émotionnelles, pertes et failles de sécurité, 15 des 20 erreurs recensées commises lui-même ; puis livres, formations en ligne, 2 ans de mentorat, la Bourse et VALORISLAB",
+   "keywords": [
+    "investir en crypto",
+    "débuter en crypto",
+    "erreurs de débutant",
+    "parcours",
+    "bourse"
+   ],
+   "charte": "v8",
+   "virality": 90,
+   "buffer": {
+    "tiktok": {
+     "id": "6b30306a3b7750b7ea2b1f07",
+     "dueAt": "2026-12-29T12:30:00+01:00"
+    },
+    "instagram": {
+     "id": "6b303071eecc05c0d3adbc06",
+     "dueAt": "2026-12-29T19:26:00+01:00"
+    },
+    "facebook": {
+     "id": "6b30307708ffecf39ea3a79b",
+     "dueAt": "2026-12-30T09:54:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-28-imprevu-panne-voiture",
+   "date": "2026-12-28",
+   "source": "auto",
+   "pillar": "budget",
+   "theme": "quotidien",
+   "serie": "acquisition",
+   "hook_style": "question-choc",
+   "topic": "Un imprévu (panne de voiture, exemple fictif 1 450 €) et aucune réserve : 22,1 % des Belges ne peuvent pas faire face à une dépense imprévue d'environ 1 450 € (Statbel, SILC 2025) ; solution du kit, étape 3 : trois paliers (1 000 €, un mois de charges, 3 à 6 mois) et la cible calculée par le tableau de bord (exemple fictif 1 600 € × 4 = 6 400 €)",
+   "keywords": [
+    "épargne de sécurité",
+    "imprévu",
+    "fonds d'urgence",
+    "budget",
+    "panne de voiture"
+   ],
+   "charte": "v8",
+   "virality": 91,
+   "buffer": {
+    "instagram": {
+     "id": "6b30307e08ffecf39ea3aaa1",
+     "dueAt": "2026-12-30T18:06:00+01:00"
+    },
+    "facebook": {
+     "id": "6b303084eecc05c0d3adc07c",
+     "dueAt": "2026-12-31T09:26:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b30308a6a8dfd2bf765c5cf",
+     "dueAt": "2027-01-02T08:36:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-28-salaire-connu-depenses-non",
+   "date": "2026-12-28",
+   "source": "auto",
+   "pillar": "budget",
+   "theme": "quotidien",
+   "serie": "acquisition",
+   "hook_style": "contre-pied",
+   "topic": "On connaît son salaire mais pas ses dépenses : les petites sorties automatiques passent inaperçues (exemple fictif 3 abonnements oubliés × 10 € × 12 = 360 € par an) ; solution du kit, étape 1 : l'exercice des 7 jours et les 3 enveloppes (besoins, envies, épargne), puis le contenu concret du kit",
+   "keywords": [
+    "gérer son budget",
+    "où va mon argent",
+    "dépenses invisibles",
+    "abonnements",
+    "budget"
+   ],
+   "charte": "v8",
+   "virality": 90,
+   "buffer": {
+    "instagram": {
+     "id": "6b303090b240e18b871eb067",
+     "dueAt": "2026-12-31T10:51:00+01:00"
+    },
+    "facebook": {
+     "id": "6b3030976a8dfd2bf765cc01",
+     "dueAt": "2027-01-01T08:45:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b30309d3b7750b7ea2b3763",
+     "dueAt": "2027-01-03T09:41:00+01:00"
+    }
+   }
   }
  ],
  "ai_decors": [
@@ -1584,6 +1686,66 @@
    "content_id": "v8-resolution-b",
    "reference": false,
    "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "ia-v8-fondateur-crypto-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-fondateur-crypto-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "ia-v8-fondateur-crypto-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-fondateur-crypto-b",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "ia-v8-imprevu-panne-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-imprevu-panne-a",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles, protagoniste ref-polo-noir (agrandi 1,15 pour dégager le texte)"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "ia-v8-ou-va-argent-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-ou-va-argent-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles, scène d'objets sans personne"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "v8-debut-crypto-a",
+   "generations": 1,
+   "status": "non utilisé",
+   "content_id": "v8-debut-crypto-a",
+   "note": "générée par une autre exécution lancée au même moment (vue dans le Data Store 236861) ; comptée dans le budget"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "v8-payer-3-fois-a",
+   "generations": 1,
+   "status": "non utilisé",
+   "content_id": "v8-payer-3-fois-a",
+   "note": "générée par une autre exécution lancée au même moment (vue dans le Data Store 236861) ; comptée dans le budget"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "v8-payer-3-fois-b",
+   "generations": 1,
+   "status": "non utilisé",
+   "content_id": "v8-payer-3-fois-b",
+   "note": "générée par une autre exécution lancée au même moment (vue dans le Data Store 236861) ; comptée dans le budget"
   }
  ]
 }

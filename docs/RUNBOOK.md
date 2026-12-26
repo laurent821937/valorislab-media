@@ -120,6 +120,7 @@ SHA=$(git rev-parse HEAD)
 URL publique : `https://raw.githubusercontent.com/laurent821937/valorislab-media/<SHA>/media/<AAAA>/<MM>/<id>/<fichier>.jpg` (`feed-NN.jpg` et `fb-01.jpg`). Échec : 3 essais à 20 s d'intervalle, puis « INTERVENTION REQUISE : accès GitHub » sans aucun post.
 
 ### 8. Programmation Buffer
+**Images par identifiant (26/12/2026)** : importer d'abord chaque `feed-NN.jpg` avec `upload_asset` (`url` = son URL raw GitHub), puis passer les `id` renvoyés dans `assets[].image.id` (les mêmes identifiants servent aux 3 réseaux).
 `create_post` par réseau et créneau : `schedulingType` = `buffer.schedulingType[réseau]` (Facebook `automatic`, Instagram et TikTok `notification`), `tagIds: [tagId]`. Instagram et TikTok : `assets` = `feed-*.jpg` dans l'ordre avec `metadata.altText` (alt de la slide, sinon alt global + « (slide k/n) »). Facebook (depuis le 23/11/2026) : les mêmes `feed-*.jpg` dans l'ordre, avec le même `altText` qu'Instagram.
 - Facebook : `text = captions.facebook`, `metadata.facebook.type = "post"`, toutes les slides `feed-*.jpg` (multi-images). La légende ne révèle jamais la réponse, le verdict ni la première place (contrôlé par `text_check.py` via `spoilers`).
 - Instagram : `text = captions.instagram`, `metadata.instagram = {type: "post", shouldShareToFeed: true}`.
