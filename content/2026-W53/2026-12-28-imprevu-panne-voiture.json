@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-28-imprevu-panne-voiture",
+ "date": "2026-12-28",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Épargne de sécurité",
+ "bg": "champagne",
+ "theme": "quotidien",
+ "pillar": "budget",
+ "serie": "acquisition",
+ "topic": "Un imprévu (panne de voiture, exemple fictif 1 450 €) et aucune réserve : 22,1 % des Belges ne peuvent pas faire face à une dépense imprévue d'environ 1 450 € (Statbel, SILC 2025) ; solution du kit, étape 3 : trois paliers (1 000 €, un mois de charges, 3 à 6 mois) et la cible calculée par le tableau de bord (exemple fictif 1 600 € × 4 = 6 400 €)",
+ "keywords": [
+  "épargne de sécurité",
+  "imprévu",
+  "fonds d'urgence",
+  "budget",
+  "panne de voiture"
+ ],
+ "seo": {
+  "keyword": "épargne de sécurité",
+  "secondary": [
+   "imprévu",
+   "budget"
+  ],
+  "cluster": "epargne-belgique"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 3,
+  "title": "ton épargne de sécurité"
+ },
+ "hook_style": "question-choc",
+ "cta_photo": "ia-v8-phrase-enfance-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Ta voiture tombe en panne. *Tu paies avec quoi ?*",
+   "subtitle": "Et si un imprévu ne te faisait plus paniquer ?",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-imprevu-panne-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-imprevu-panne-a",
+   "title": "Le garage appelle : *1 450 €.*",
+   "body": "Tu regardes ton compte. **Carte de crédit, découvert, ou appeler un proche ?**",
+   "note": "Exemple fictif"
+  },
+  {
+   "type": "text",
+   "kicker": "La réalité",
+   "photo": "ia-v8-imprevu-panne-a",
+   "title": "Tu es loin *d'être seul.*",
+   "big": {
+    "value": "22,1 %",
+    "label": "des Belges ne peuvent pas payer une dépense imprévue d'environ **1 450 €.**"
+   },
+   "source": "Statbel, enquête SILC 2025"
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-phrase-enfance-b",
+   "title": "Pas un manque de chance. *Un compte qui manque.*",
+   "body": "L'imprévu finit par arriver. **Sans réserve à part, il devient vite une dette.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-phrase-enfance-b",
+   "title": "3 paliers, *pas une montagne.*",
+   "steps": [
+    {
+     "title": "1 000 €",
+     "sub": "ton premier coussin"
+    },
+    {
+     "title": "1 mois de charges",
+     "sub": "tu respires"
+    },
+    {
+     "title": "3 à 6 mois",
+     "sub": "ta sécurité est là"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-phrase-enfance-b",
+   "title": "Connais ta cible, *le stress baisse.*",
+   "body": "Le tableau de bord du kit la calcule pour toi.",
+   "big": {
+    "value": "6 400 €",
+    "label": "Exemple fictif : 4 mois de charges à 1 600 €"
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Commence par *le premier palier.*",
+   "body": "C'est l'étape 3 du kit **Mon Plan Valoris** : ton épargne de sécurité. Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit en bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur l'épargne de sécurité : le protagoniste devant le capot ouvert d'une voiture en panne dans une rue de Bruxelles, puis calme au bord d'un étang ; 22,1 % des Belges ne peuvent pas payer une dépense imprévue d'environ 1 450 € (Statbel, SILC 2025) ; 3 paliers pour construire sa réserve.",
+ "captions": {
+  "instagram": "Épargne de sécurité : la voiture tombe en panne, et tu n'as rien de côté.\n22,1 % des Belges ne peuvent pas payer un imprévu d'environ 1 450 €. La suite est en slide 6.\nTon dernier imprévu, c'était quoi ?\n\nUn imprévu n'a rien d'exceptionnel : une panne, une facture, un appareil qui lâche. Une épargne de sécurité se construit par paliers, avec un budget simple, sans viser tout de suite un gros montant. Source : Statbel, SILC 2025. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#epargne #budget #argent #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Épargne de sécurité : la voiture tombe en panne, et tu n'as rien de côté.\n22,1 % des Belges ne peuvent pas payer un imprévu d'environ 1 450 €. La suite est en slide 6.\nTon dernier imprévu, c'était quoi ?\n\nSource : Statbel, SILC 2025. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#epargne #budget #argent #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Épargne de sécurité : ta voiture tombe en panne",
+  "tiktok": "Épargne de sécurité : la voiture tombe en panne, et tu n'as rien de côté. Tout est en slide 6. Ton dernier imprévu, c'était quoi ? Source : Statbel, SILC 2025. Exemple fictif. Contenu éducatif, pas un conseil financier. #epargne #budget #argent #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Statbel, Privation matérielle et sociale, enquête SILC 2025 : 22,1 % de la population ne peut pas faire face à une dépense imprévue d'environ 1 450 € (vérifié le 26/12/2026 par recherche sur statbel.fgov.be, recoupé avec BX1 et GrenzEcho du 05/02/2026 ; site Statbel inaccessible depuis la session)",
+  "Wikifin, Qu'est-ce qu'une réserve d'épargne ? : 3 à 6 mois (lu le 26/12/2026)",
+  "Kit Mon Plan Valoris, étape 3 (p. 18 et 20)",
+  "Calcul VALORISLAB en Python : 1 600 × 4 = 6400 €"
+ ],
+ "virality": {
+  "score": 91,
+  "detail": {
+   "retention": 21,
+   "couverture": 18,
+   "situation": 19,
+   "difference": 13,
+   "guide": 10,
+   "conformite": 10
+  },
+  "note": "Scène universelle, statistique belge officielle, paliers concrets, lien direct avec le tableau de bord du kit.",
+  "levers": [
+   "identification",
+   "douleur et coût caché",
+   "déculpabilisation",
+   "contre-pied",
+   "gain rapide"
+  ],
+  "hook_variants": [
+   "Ta voiture tombe en panne. *Tu paies avec quoi ?*",
+   "1 450 € d'imprévu. *1 Belge sur 5 est coincé.*",
+   "Le garage appelle. *Et ton ventre se serre.*",
+   "Si une panne *te met dans le rouge…*",
+   "Ce que « ça ira » *te coûte vraiment.*"
+  ],
+  "hook_variant_styles": [
+   "question-choc",
+   "chiffre-choc",
+   "scene",
+   "identite",
+   "consequence"
+  ],
+  "mecanismes": [
+   "Une donnée par slide",
+   "Un plan en étapes à enregistrer (3 paliers)"
+  ]
+ },
+ "spoilers": [
+  "6 400"
+ ],
+ "fb": {}
+}

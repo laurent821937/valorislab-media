@@ -1116,5 +1116,55 @@
   "file": "ia-v8-resolution-b.jpg",
   "veil": "top",
   "mood": "véranda lumineuse : jeune pousse en pot, arrosoir, café, bocal vide (petit début qui grandit) — lieu : véranda, sans personne"
+ },
+ "ia-v8-fondateur-crypto-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-26",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-fondateur-crypto-a.jpg",
+  "veil": "top",
+  "mood": "bureau sous les combles au petit matin : ordinateur fermé, papiers froissés, câble emmêlé, tasse (lancé trop vite, sans méthode) — lieu : combles, sans personne"
+ },
+ "ia-v8-fondateur-crypto-b": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-26",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-fondateur-crypto-b.jpg",
+  "veil": "top",
+  "mood": "atelier sous verrière avec vue sur les toits de Bruxelles : pile de livres sans titre, casque, carnet ouvert blanc, café (apprendre étape par étape) — lieu : atelier, sans personne"
+ },
+ "ia-v8-imprevu-panne-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-26",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-imprevu-panne-a.jpg",
+  "veil": "side",
+  "mood": "rue résidentielle, protagoniste debout devant le capot ouvert d'une voiture en panne, main sur la hanche, sourcils froncés (imprévu) — lieu : rue, voiture, pose : debout, regarde le moteur",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-ou-va-argent-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-26",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-ou-va-argent-a.jpg",
+  "veil": "top",
+  "mood": "hall d'immeuble bruxellois, banc en bois : colis, sac à emporter, gobelet, portefeuille vide, clés (petites dépenses qui s'additionnent) — lieu : hall, sans personne"
  }
 }

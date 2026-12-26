@@ -1,0 +1,849 @@
+{
+ "id": "2026-12-28-fondateur-crypto-sans-bases",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2026/12/2026-12-28-fondateur-crypto-sans-bases/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-fondateur-crypto-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 290480,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 620.015625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "GÉRER SON BUDGET · OÙ VA TON ARGENT"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 195.03125,
+     "font": 92,
+     "color": "rgb(43, 36, 32)",
+     "text": "Tu connais ton salaire. Mais pas tes dépenses."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 559.53125,
+     "w": 920,
+     "h": 48.234375,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Où part vraiment ton argent chaque mois ?"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-fondateur-crypto-sans-bases/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-fondateur-crypto-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 288148,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 227.796875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "MES DÉBUTS"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 235.3125,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "J'achetais sans comprendre ce que j'achetais."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 599.8125,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Je décidais sous le coup de l'émotion, au mauvais moment. Ce n'était p"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-fondateur-crypto-sans-bases/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-fondateur-crypto-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 291905,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 359.765625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "CE QUE ÇA M'A COÛTÉ"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Des pertes. Et des failles de sécurité."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 48.234375,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Plus tard, j'ai recensé 20 erreurs de débutant."
+    },
+    {
+     "role": "stat",
+     "x": 56,
+     "y": 609.609375,
+     "w": 920,
+     "h": 150,
+     "font": 150,
+     "color": "rgb(142, 106, 44)",
+     "text": "15 sur 20"
+    },
+    {
+     "role": "statLabel",
+     "x": 56,
+     "y": 767.609375,
+     "w": 920,
+     "h": 43,
+     "font": 34,
+     "color": "rgb(74, 64, 56)",
+     "text": "Celles que j'ai commises moi-même."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-fondateur-crypto-sans-bases/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-fondateur-crypto-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 266656,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 286.734375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE CONTRE-PIED"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 235.3125,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Le problème, ce n'était pas la crypto. C'était l'ordre."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 599.8125,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "J'ai acheté d'abord, et cherché à comprendre ensuite. Il fallait faire"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-fondateur-crypto-sans-bases/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-fondateur-crypto-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 259485,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 249.140625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE TOURNANT"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Alors j'ai repris depuis le début."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "1 Apprendre seul des livres et des formations en ligne"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 656.0625,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "2 Me faire accompagner 2 ans de mentorat en investissement"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 817.25,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "3 Élargir, puis transmettre la Bourse, puis la création de VALORISLAB"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 519.875,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Apprendre seul"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 569.0625,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "des livres et des formations en ligne"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 681.0625,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Me faire accompagner"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 730.25,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "2 ans de mentorat en investissement"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 842.25,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "Élargir, puis transmettre"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 891.4375,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "la Bourse, puis la création de VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-fondateur-crypto-sans-bases/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-fondateur-crypto-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 257637,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Comprendre d'abord. Agir ensuite."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "J'investis en bourse et en crypto depuis près de 5 ans. Voici l'ordre "
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 657.84375,
+     "w": 920,
+     "h": 273,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "À ENREGISTRER ✓ Comprendre ce que j'achète ✓ Maîtriser les bases ✓ Déc"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 732.84375,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "✓ Comprendre ce que j'achète"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 793.84375,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "✓ Maîtriser les bases"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 854.84375,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "✓ Décider seul, puis passer à l'action"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-fondateur-crypto-sans-bases/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-fondateur-crypto-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 268728,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ne refais pas mes erreurs."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 93.59375,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "C'est l'étape 5 du kit Mon Plan Valoris : prêt à investir ? Avec une c"
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 654.96875,
+     "w": 610.53125,
+     "h": 92,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Kit gratuit : lien dans ma bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "fb": {
+  "file": "media/2026/12/2026-12-28-fondateur-crypto-sans-bases/fb-01.jpg",
+  "scale": 1,
+  "overflow": false,
+  "scene": "ia-v8-fondateur-crypto-a",
+  "bytes": 289174,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 580.25,
+    "h": 52,
+    "font": 22,
+    "color": "rgb(62, 58, 47)",
+    "text": "INVESTIR EN CRYPTO · MON PARCOURS"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 298,
+    "w": 920,
+    "h": 390.0625,
+    "font": 92,
+    "color": "rgb(43, 36, 32)",
+    "text": "J'ai commencé la crypto sans comprendre. Mauvaise idée."
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 754.5625,
+    "w": 920,
+    "h": 48.234375,
+    "font": 36,
+    "color": "rgb(74, 64, 56)",
+    "text": "Voici ce que j'aurais aimé savoir avant."
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 62,
+    "w": 312.8125,
+    "h": 40,
+    "font": 40,
+    "color": "rgb(43, 36, 32)",
+    "text": "VALORISLAB"
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 110,
+    "w": 312.8125,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(142, 106, 44)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(74, 64, 56)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

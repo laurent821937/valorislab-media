@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-28-salaire-connu-depenses-non",
+ "date": "2026-12-28",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Gérer son budget · Où va ton argent",
+ "bg": "light",
+ "theme": "quotidien",
+ "pillar": "budget",
+ "serie": "acquisition",
+ "topic": "On connaît son salaire mais pas ses dépenses : les petites sorties automatiques passent inaperçues (exemple fictif 3 abonnements oubliés × 10 € × 12 = 360 € par an) ; solution du kit, étape 1 : l'exercice des 7 jours et les 3 enveloppes (besoins, envies, épargne), puis le contenu concret du kit",
+ "keywords": [
+  "gérer son budget",
+  "où va mon argent",
+  "dépenses invisibles",
+  "abonnements",
+  "budget"
+ ],
+ "seo": {
+  "keyword": "gérer son budget",
+  "secondary": [
+   "dépenses",
+   "abonnement"
+  ],
+  "cluster": "epargne-belgique"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 1,
+  "title": "où va ton argent"
+ },
+ "hook_style": "contre-pied",
+ "cta_photo": "ia-v8-resolution-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Tu connais ton salaire. *Mais pas tes dépenses.*",
+   "subtitle": "Où part vraiment ton argent chaque mois ?",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-ou-va-argent-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La scène",
+   "photo": "ia-v8-ou-va-argent-a",
+   "title": "« Ce mois-ci, je n'ai rien acheté. » *Et pourtant.*",
+   "body": "Un colis, un repas livré, un abonnement oublié. **Rien de grave, pris un par un.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le coût caché",
+   "photo": "ia-v8-ou-va-argent-a",
+   "title": "Ce que tu ne vois pas *s'additionne.*",
+   "big": {
+    "value": "360 €",
+    "label": "par an, pour 3 abonnements oubliés à 10 € par mois **(exemple fictif)**"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-resolution-b",
+   "title": "Tu n'es pas dépensier. *Tu avances sans visibilité.*",
+   "body": "On t'a appris à gagner de l'argent. **Pas à le suivre.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le premier pas",
+   "photo": "ia-v8-resolution-b",
+   "title": "L'exercice *des 7 jours.*",
+   "steps": [
+    {
+     "title": "Note chaque dépense",
+     "sub": "même un café, pendant 7 jours"
+    },
+    {
+     "title": "Range-la dans une enveloppe",
+     "sub": "besoins, envies ou épargne"
+    },
+    {
+     "title": "Regarde le 8e jour",
+     "sub": "sans te juger"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-resolution-b",
+   "title": "Ce que tu vois, *tu peux le changer.*",
+   "body": "Le kit fait le tri avec toi. Il contient :",
+   "recap": {
+    "head": "Mon Plan Valoris",
+    "items": [
+     "Un guide en 5 étapes",
+     "Un tableau de bord Google Sheets",
+     "Un plan : 1 action par jour, 30 jours"
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Commence par regarder. *Pas par te priver.*",
+   "body": "C'est l'étape 1 du kit **Mon Plan Valoris** : où va ton argent. Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit : lien dans ma bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB pour gérer son budget : un banc avec des colis, un sac à emporter, un gobelet et un portefeuille vide dans un hall d'immeuble bruxellois, puis une jeune pousse dans une véranda ; l'exercice des 7 jours et les 3 enveloppes ; exemple fictif : 3 abonnements oubliés à 10 € par mois, soit 360 € par an.",
+ "captions": {
+  "instagram": "Gérer son budget quand on connaît son salaire, mais pas ses dépenses : c'est rouler les yeux fermés.\nUn exercice de 7 jours suffit pour y voir clair. Le déclic est en slide 6.\nTu saurais dire combien tu as dépensé la semaine passée ?\n\nUn abonnement par-ci, un colis par-là : pris séparément, ça ne pèse rien. Pour gérer son budget, le premier pas n'est pas de se priver, c'est de regarder. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#budget #argent #epargne #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Gérer son budget quand on connaît son salaire, mais pas ses dépenses : c'est rouler les yeux fermés.\nUn exercice de 7 jours suffit pour y voir clair. Le déclic est en slide 6.\nTu saurais dire combien tu as dépensé la semaine passée ?\n\nExemple fictif. Contenu éducatif, pas un conseil financier.\n\n#budget #argent #epargne #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Gérer son budget : où part ton argent ?",
+  "tiktok": "Gérer son budget quand on connaît son salaire, mais pas ses dépenses : c'est rouler les yeux fermés. Tout est en slide 6. Tu saurais dire combien tu as dépensé la semaine passée ? Exemple fictif. Contenu éducatif, pas un conseil financier. #budget #argent #epargne #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Exemple et montants fictifs (aucun chiffre officiel)",
+  "Calcul VALORISLAB en Python : 3 × 10 × 12 = 360 €",
+  "Kit Mon Plan Valoris, étape 1 (p. 9 et 10), page « Ton kit » (p. 3)"
+ ],
+ "virality": {
+  "score": 90,
+  "detail": {
+   "retention": 20,
+   "couverture": 18,
+   "situation": 19,
+   "difference": 13,
+   "guide": 10,
+   "conformite": 10
+  },
+  "note": "Vérité simple et un peu gênante, exercice faisable tout de suite, contenu du kit montré concrètement.",
+  "levers": [
+   "identification",
+   "déculpabilisation",
+   "contre-pied",
+   "gain rapide",
+   "boucle ouverte"
+  ],
+  "hook_variants": [
+   "Tu connais ton salaire. *Mais pas tes dépenses.*",
+   "« Je n'ai rien acheté ce mois-ci. » *Vrai ?*",
+   "360 € par an. *Pour 3 abonnements oubliés.*",
+   "Où est passé *ton dernier salaire ?*",
+   "Ce que tu ne regardes pas *te coûte vraiment.*"
+  ],
+  "hook_variant_styles": [
+   "contre-pied",
+   "mythe",
+   "chiffre-choc",
+   "question-choc",
+   "consequence"
+  ],
+  "mecanismes": [
+   "Un montant rendu visible",
+   "Recap du kit"
+  ]
+ },
+ "spoilers": [
+  "tu peux le changer"
+ ],
+ "fb": {}
+}

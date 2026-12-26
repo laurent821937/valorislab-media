@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-28-fondateur-crypto-sans-bases",
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "couverture très proche de 2026-12-14-cousin-crypto-envie (distance 6) : varier pose, composition ou couleur"
+ ],
+ "sheets": [
+  "/tmp/qa/2026-12-28-fondateur-crypto-sans-bases/feed.jpg",
+  "/tmp/qa/2026-12-28-fondateur-crypto-sans-bases/instagram-grid.jpg",
+  "/tmp/qa/2026-12-28-fondateur-crypto-sans-bases/tiktok-zones.jpg"
+ ]
+}

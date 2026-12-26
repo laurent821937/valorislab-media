@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-28-fondateur-crypto-sans-bases",
+ "date": "2026-12-28",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Investir en crypto · Mon parcours",
+ "bg": "light",
+ "theme": "avant-investir",
+ "pillar": "confiance",
+ "serie": "fondateur",
+ "topic": "Parcours réel de Laurent (contenu CONFIANCE, « fondateur ») : débuts en crypto sans bases, achats sans comprendre, décisions émotionnelles, pertes et failles de sécurité, 15 des 20 erreurs recensées commises lui-même ; puis livres, formations en ligne, 2 ans de mentorat, la Bourse et VALORISLAB",
+ "keywords": [
+  "investir en crypto",
+  "débuter en crypto",
+  "erreurs de débutant",
+  "parcours",
+  "bourse"
+ ],
+ "seo": {
+  "keyword": "investir en crypto",
+  "secondary": [
+   "débutant",
+   "bourse"
+  ],
+  "cluster": "investir-debutant"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 5,
+  "title": "prêt à investir ?"
+ },
+ "hook_style": "confession",
+ "cta_photo": "ia-v8-fondateur-crypto-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "J'ai commencé la crypto sans comprendre. *Mauvaise idée.*",
+   "subtitle": "Voici ce que j'aurais aimé savoir avant.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-fondateur-crypto-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "Mes débuts",
+   "photo": "ia-v8-fondateur-crypto-a",
+   "title": "J'achetais *sans comprendre ce que j'achetais.*",
+   "body": "Je décidais sous le coup de l'émotion, au mauvais moment. **Ce n'était pas une méthode.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Ce que ça m'a coûté",
+   "photo": "ia-v8-fondateur-crypto-a",
+   "title": "Des pertes. *Et des failles de sécurité.*",
+   "body": "Plus tard, j'ai recensé 20 erreurs de débutant.",
+   "big": {
+    "value": "15 sur 20",
+    "label": "Celles que j'ai **commises moi-même.**"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "Le contre-pied",
+   "photo": "ia-v8-fondateur-crypto-b",
+   "title": "Le problème, ce n'était pas la crypto. *C'était l'ordre.*",
+   "body": "J'ai acheté d'abord, et cherché à comprendre ensuite. **Il fallait faire l'inverse.**"
+  },
+  {
+   "type": "text",
+   "kicker": "Le tournant",
+   "photo": "ia-v8-fondateur-crypto-b",
+   "title": "Alors j'ai repris *depuis le début.*",
+   "steps": [
+    {
+     "title": "Apprendre seul",
+     "sub": "des livres et des formations en ligne"
+    },
+    {
+     "title": "Me faire accompagner",
+     "sub": "2 ans de mentorat en investissement"
+    },
+    {
+     "title": "Élargir, puis transmettre",
+     "sub": "la Bourse, puis la création de VALORISLAB"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": "ia-v8-fondateur-crypto-b",
+   "title": "Comprendre d'abord. *Agir ensuite.*",
+   "body": "J'investis en bourse et en crypto depuis près de 5 ans. Voici l'ordre que j'aurais voulu suivre :",
+   "recap": {
+    "head": "À enregistrer",
+    "items": [
+     "Comprendre ce que j'achète",
+     "Maîtriser les bases",
+     "Décider seul, puis passer à l'action"
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Ne refais pas *mes erreurs.*",
+   "body": "C'est l'étape 5 du kit **Mon Plan Valoris** : prêt à investir ? Avec une checklist à passer avant ton premier euro.",
+   "button": "Kit gratuit : lien dans ma bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB, investir en crypto : Laurent, fondateur, raconte ses débuts sans bases et ce qu'il a changé ensuite. Décors sans personne : un bureau sous les combles avec des papiers froissés, puis un atelier lumineux avec des livres et un carnet, vue sur Bruxelles.",
+ "captions": {
+  "instagram": "Investir en crypto sans comprendre : c'est comme ça que j'ai commencé.\nAchats sans comprendre, émotions, pertes. Ce que j'en ai tiré est en slide 6.\nC'est quoi, l'erreur qui t'a le plus appris ?\n\nJe m'appelle Laurent, j'ai créé VALORISLAB. J'ai fait des erreurs de débutant avant d'apprendre avec des livres, des formations en ligne et 2 ans de mentorat, puis de passer à la bourse. Je partage ce parcours pour que tu puisses investir en crypto ou ailleurs en comprenant ce que tu fais, sans promesse de gain. Contenu éducatif, pas un conseil financier.\n\n#crypto #investir #debutant #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Investir en crypto sans comprendre : c'est comme ça que j'ai commencé.\nAchats sans comprendre, émotions, pertes. Ce que j'en ai tiré est en slide 6.\nC'est quoi, l'erreur qui t'a le plus appris ?\n\nContenu éducatif, pas un conseil financier.\n\n#crypto #investir #debutant #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Investir en crypto sans comprendre : mon erreur",
+  "tiktok": "Investir en crypto sans comprendre : c'est comme ça que j'ai commencé. Tout est en slide 6. C'est quoi, l'erreur qui t'a le plus appris ? Contenu éducatif, pas un conseil financier. #crypto #investir #debutant #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Parcours réel de Laurent, fondateur de VALORISLAB (faits communiqués le 26/12/2026)",
+  "Kit Mon Plan Valoris, étape 5 et checklist feu vert (p. 32)"
+ ],
+ "virality": {
+  "score": 90,
+  "detail": {
+   "retention": 20,
+   "couverture": 18,
+   "situation": 18,
+   "difference": 15,
+   "guide": 9,
+   "conformite": 10
+  },
+  "note": "Aveu à la première personne, faits réels uniquement, format jamais utilisé en carrousel automatique, erreurs dans lesquelles un débutant se reconnaît.",
+  "levers": [
+   "identification",
+   "déculpabilisation",
+   "contre-pied",
+   "boucle ouverte",
+   "autorité douce"
+  ],
+  "hook_variants": [
+   "J'ai commencé la crypto sans comprendre. *Mauvaise idée.*",
+   "20 erreurs de débutant. *J'en ai fait 15.*",
+   "J'ai acheté d'abord. *J'ai compris après.*",
+   "Personne ne m'avait dit *par où commencer.*",
+   "Si tu débutes en crypto, *évite mon parcours.*"
+  ],
+  "hook_variant_styles": [
+   "confession",
+   "chiffre-choc",
+   "histoire",
+   "verite-cachee",
+   "identite"
+  ],
+  "mecanismes": [
+   "Récit personnel",
+   "Recap à enregistrer"
+  ]
+ },
+ "spoilers": [
+  "comprendre d'abord"
+ ],
+ "fb": {}
+}
