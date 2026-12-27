@@ -1008,20 +1008,8 @@
    ],
    "charte": "v8",
    "virality": 90,
-   "buffer": {
-    "tiktok": {
-     "id": "6b30306a3b7750b7ea2b1f07",
-     "dueAt": "2026-12-29T12:30:00+01:00"
-    },
-    "instagram": {
-     "id": "6b303071eecc05c0d3adbc06",
-     "dueAt": "2026-12-29T19:26:00+01:00"
-    },
-    "facebook": {
-     "id": "6b30307708ffecf39ea3a79b",
-     "dueAt": "2026-12-30T09:54:00+01:00"
-    }
-   }
+   "rejected": true,
+   "note": "refusé par Laurent le 27/12/2026 (sujet pas assez technique Bourse/Crypto, même photo répétée) : remplacé dans Buffer avant publication, ne pas reprogrammer"
   },
   {
    "id": "2026-12-28-imprevu-panne-voiture",
@@ -1041,20 +1029,8 @@
    ],
    "charte": "v8",
    "virality": 91,
-   "buffer": {
-    "instagram": {
-     "id": "6b30307e08ffecf39ea3aaa1",
-     "dueAt": "2026-12-30T18:06:00+01:00"
-    },
-    "facebook": {
-     "id": "6b303084eecc05c0d3adc07c",
-     "dueAt": "2026-12-31T09:26:00+01:00"
-    },
-    "tiktok": {
-     "id": "6b30308a6a8dfd2bf765c5cf",
-     "dueAt": "2027-01-02T08:36:00+01:00"
-    }
-   }
+   "rejected": true,
+   "note": "refusé par Laurent le 27/12/2026 (sujet pas assez technique Bourse/Crypto, même photo répétée) : remplacé dans Buffer avant publication, ne pas reprogrammer"
   },
   {
    "id": "2026-12-28-salaire-connu-depenses-non",
@@ -1071,6 +1047,93 @@
     "dépenses invisibles",
     "abonnements",
     "budget"
+   ],
+   "charte": "v8",
+   "virality": 90,
+   "rejected": true,
+   "note": "refusé par Laurent le 27/12/2026 (sujet pas assez technique Bourse/Crypto, même photo répétée) : remplacé dans Buffer avant publication, ne pas reprogrammer"
+  },
+  {
+   "id": "2026-12-28-plateforme-crypto-agreee",
+   "date": "2026-12-28",
+   "source": "auto",
+   "pillar": "crypto",
+   "theme": "avant-investir",
+   "serie": "confiance-methode",
+   "hook_style": "question-choc",
+   "topic": "Vérifier si une plateforme crypto est agréée : fin de la période transitoire MiCA le 1er juillet 2026, statut CASP obligatoire, 6 prestataires non agréés signalés par la FSMA le 06/07/2026, registre ESMA, liste belge vide au 25/12/2026, aucune indemnisation en cas de perte",
+   "keywords": [
+    "plateforme crypto",
+    "MiCA",
+    "CASP",
+    "FSMA",
+    "ESMA"
+   ],
+   "charte": "v8",
+   "virality": 88,
+   "buffer": {
+    "tiktok": {
+     "id": "6b30306a3b7750b7ea2b1f07",
+     "dueAt": "2026-12-29T12:30:00+01:00"
+    },
+    "instagram": {
+     "id": "6b303071eecc05c0d3adbc06",
+     "dueAt": "2026-12-29T19:26:00+01:00"
+    },
+    "facebook": {
+     "id": "6b30307708ffecf39ea3a79b",
+     "dueAt": "2026-12-30T09:54:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-28-bitcoin-baisse-77",
+   "date": "2026-12-28",
+   "source": "auto",
+   "pillar": "crypto",
+   "theme": "avant-investir",
+   "serie": "acquisition",
+   "hook_style": "chiffre-choc",
+   "topic": "Baisses historiques du Bitcoin, calculées sur les prix quotidiens Coin Metrics : 1 000 $ au sommet du 08/11/2021 valaient 233 $ le 09/11/2022 (−77 %) ; il fallait +329 % et environ 28 mois pour revenir ; taille de position : 5, 20 ou 50 % du portefeuille",
+   "keywords": [
+    "bitcoin",
+    "volatilité",
+    "risque crypto",
+    "taille de position",
+    "portefeuille"
+   ],
+   "charte": "v8",
+   "virality": 92,
+   "buffer": {
+    "instagram": {
+     "id": "6b30307e08ffecf39ea3aaa1",
+     "dueAt": "2026-12-30T18:06:00+01:00"
+    },
+    "facebook": {
+     "id": "6b303084eecc05c0d3adc07c",
+     "dueAt": "2026-12-31T09:26:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b30308a6a8dfd2bf765c5cf",
+     "dueAt": "2027-01-02T08:36:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2026-12-28-ordre-marche-limite",
+   "date": "2026-12-28",
+   "source": "auto",
+   "pillar": "bourse",
+   "theme": "avant-investir",
+   "serie": "acquisition",
+   "hook_style": "scene",
+   "topic": "Ordre au marché ou ordre à cours limité : une action a deux prix (exemple fictif 49,90 / 50,10 €, écart 0,20 €) ; 20 actions vues à 50,10 € et exécutées à 52,00 € = 38 € d'écart ; la limite fixe le prix maximum, sans garantie d'exécution (Wikifin)",
+   "keywords": [
+    "acheter une action",
+    "ordre au marché",
+    "ordre à cours limité",
+    "spread",
+    "bourse"
    ],
    "charte": "v8",
    "virality": 90,
@@ -1746,6 +1809,33 @@
    "status": "non utilisé",
    "content_id": "v8-payer-3-fois-b",
    "note": "générée par une autre exécution lancée au même moment (vue dans le Data Store 236861) ; comptée dans le budget"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "ia-v8-plateforme-agreee-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-plateforme-agreee-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "ia-v8-bitcoin-baisse-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-bitcoin-baisse-a",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "ia-v8-ordre-bourse-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-ordre-bourse-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles"
   }
  ]
 }

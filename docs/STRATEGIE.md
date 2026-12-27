@@ -1,5 +1,11 @@
 # Stratégie éditoriale VALORISLAB (validée par Laurent le 27/10/2026, ligne éditoriale refondue le 20/11/2026, **humanisée le 05/12/2026**)
 
+## Retour de Laurent du 27/12/2026 : sujets techniques Bourse et Crypto, visuels jamais répétés (prime sur tout le reste)
+
+- **Les sujets CONFIANCE et ACQUISITION sont des sujets techniques Bourse ou Crypto**, expliqués simplement : fonctionnement des ordres, frais, risque, taille de position, ETF, sécurité et agrément des plateformes, volatilité… Cette règle annule « Plus aucun post technique » de la ligne v8.1. Plus de sujet « budget du quotidien » comme sujet principal ; le kit reste l'appel à l'action de la dernière slide.
+- **Chaque post apprend quelque chose de précis** : un mécanisme, un vrai chiffre sourcé ou un calcul, puis un réflexe à enregistrer.
+- **Jamais deux fois la même photo dans un carrousel**, ni d'un carrousel à l'autre dans la semaine : couverture neuve, 2 autres photos différentes au plus, et les autres slides sur fond ivoire avec un schéma (`bars`, `line`, `book`, `receipt`, `steps`, `options`, `recap`, `big` du gabarit v8 ; slide sans `photo`).
+
 ## Priorité de Laurent du 26/12/2026 : ACQUISITION + CONFIANCE (prime sur le reste de ce document et sur le RUNBOOK)
 
 - **Mix de chaque semaine : 1 contenu CONFIANCE et 2 contenus ACQUISITION** (remplace la répartition du point 6 ci-dessous).
@@ -216,7 +222,7 @@ Chaque contenu reçoit une note sur 100, calculée et justifiée dans le champ `
 
 ### Angles et exemples chiffrés déjà publiés (ne pas réutiliser avant 120 jours)
 Un même exemple chiffré, une même comparaison ou une même statistique qu'un post récent est un doublon, même si le titre change.
-- Semaine du 28/12/2026 (v8) : parcours du fondateur (débuts en crypto sans bases, 15 erreurs sur 20, 2 ans de mentorat) ; imprévu et épargne de sécurité (panne fictive 1 450 €, Statbel SILC 2025 : 22,1 %, 3 paliers, cible fictive 1 600 € × 4 = 6 400 €) ; salaire connu mais pas les dépenses (exercice des 7 jours, 3 enveloppes, fictif 3 abonnements × 10 € × 12 = 360 €).
+- Semaine du 28/12/2026 (v8) : plateforme crypto agréée (MiCA, 1er juillet 2026, 6 prestataires signalés par la FSMA, registre ESMA) ; Bitcoin −77 % (1 000 $ → 233 $, +329 %, 28 mois, effet de 5, 20 ou 50 % en crypto) ; ordre au marché ou à cours limité (fictif 49,90 / 50,10 €, 20 actions, écart 38 €).
 - Semaine du 21/12/2026 (v8) : prêter de l'argent à un proche (fictif 600 € sur 1 500 € = 40 % du coussin ; 24 h, coussin intouchable, tout écrire) ; appli bancaire qu'on n'ose plus ouvrir (10 minutes, 3 chiffres, 5 minutes le dimanche) ; « il faut beaucoup d'argent pour investir » (fictif 2 300 € − 2 150 € = 150 €, dont 50 € investis et 100 € au coussin).
 - Semaine du 14/12/2026 (v8) : faux crédit avant les fêtes (FSMA 28/10/2026, 34 faux prêteurs, conversation fictive 2 000 € / 150 € de frais) ; argent dans le couple (prorata fictif 2 400 € et 1 600 € = 60 % / 40 %) ; envie de crypto au repas de Noël (attendre 7 jours, erreur Crypto n° 2).
 - Semaine du 07/12/2026 (v8) : peur de commencer à investir (cadre en 3 réponses) ; cadeaux de Noël 8 × 50 € = 400 € contre 200 € (25 € par personne) ; fraude « recovery room » (FSMA 26/11/2026, faux cabinet, 4 000 € fictifs).
@@ -230,6 +236,10 @@ Un même exemple chiffré, une même comparaison ou une même statistique qu'un 
 - `2026-12-28-groupe-whatsapp-trading` : rejeté par Laurent le 26/12/2026 (supprimé de Buffer avant publication, il ne l'aime pas).
 - `2026-12-28-phrase-enfance-argent` : rejeté par Laurent le 26/12/2026 (supprimé de Buffer avant publication, il ne l'aime pas).
 - `2026-12-28-resolution-economiser` : rejeté par Laurent le 26/12/2026 (supprimé de Buffer avant publication, il ne l'aime pas).
+
+- `2026-12-28-fondateur-crypto-sans-bases` : refusé par Laurent le 27/12/2026 (pas assez technique, visuels répétés).
+- `2026-12-28-imprevu-panne-voiture` : refusé par Laurent le 27/12/2026 (pas assez technique, visuels répétés).
+- `2026-12-28-salaire-connu-depenses-non` : refusé par Laurent le 27/12/2026 (pas assez technique, visuels répétés).
 
 ### Contenus supprimés avant publication (disponibles, à reprogrammer en priorité)
 - `2026-11-02-perdre-50-pour-cent` et `2026-11-02-faux-support-crypto` : programmés le 27/10/2026 puis supprimés de Buffer par Laurent avant publication (27/10, 19 h). Jamais publiés : ils ne comptent pas comme doublons.
