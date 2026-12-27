@@ -410,8 +410,8 @@ def render_v6(c, a, ver="v6"):
 # ---------------------------------------------------------------- charte v8 « premium Bruxelles » (Laurent, 05/12/2026)
 LAYOUT_JS_V8 = """() => {
   const roles = {kicker: '.pill', title: '.title', lead: '.sub,.cta-line', body: '.quote span,.qbox span',
-    stat: '.big,.card .v,.rt span:last-child', statLabel: '.big-l,.chead b,.chead span,.rh,.rt span:first-child',
-    card: '.card,.phone,.receipt,.recap,.qbox', note: '.note,.source,.fict', listItem: '.msg,.card .t b,.card .t span,.rr,.recap .r',
+    stat: '.big,.card .v,.rt span:last-child,.book b,.brow b', statLabel: '.big-l,.chead b,.chead span,.rh,.rt span:first-child',
+    card: '.card,.phone,.receipt,.recap,.qbox,.chart,.book div', note: '.note,.source,.fict', listItem: '.brow span,.book span,.msg,.card .t b,.card .t span,.rr,.recap .r',
     button: '.cta', brand: '.brand b,.brand span', count: '.count', disclaimer: '.foot'};
   const boxes = [];
   for (const [role, q] of Object.entries(roles)) {
@@ -427,7 +427,7 @@ LAYOUT_JS_V8 = """() => {
 CLIP_JS_V8 = """() => {
   const out = [], W = innerWidth, H = innerHeight;
   const lab = e => (e.innerText || e.className).replace(/\\s+/g, ' ').slice(0, 40);
-  document.querySelectorAll('.pill,.title,.sub,.quote,.card,.phone,.receipt,.recap,.qbox,.big,.note,.source,.cta,.cta-line,.fict,.count,.foot').forEach(e => {
+  document.querySelectorAll('.pill,.title,.sub,.quote,.card,.phone,.receipt,.recap,.chart,.chart text,.book div,.qbox,.big,.note,.source,.cta,.cta-line,.fict,.count,.foot').forEach(e => {
     const r = e.getBoundingClientRect();
     if (r.width < 2) return;
     if (r.left < 40 || r.right > W - 40 || r.top < 40 || r.bottom > H - 160)
@@ -439,7 +439,7 @@ CLIP_JS_V8 = """() => {
   document.querySelectorAll('.screen').forEach(sc => { const S = sc.getBoundingClientRect();
     sc.querySelectorAll('.msg').forEach(e => { const r = e.getBoundingClientRect();
       if (r.left < S.left + 14 || r.right > S.right - 14 || r.bottom > S.bottom - 10) out.push(`bulle « ${lab(e)} » coupée ou collée au bord de l'écran`); }); });
-  document.querySelectorAll('.msg,.card .t b,.card .v,.big,.rr span').forEach(e => {
+  document.querySelectorAll('.msg,.card .t b,.card .v,.big,.rr span,.book b').forEach(e => {
     if (e.scrollWidth > e.clientWidth + 1) out.push(`texte coupé dans « ${lab(e)} »`); });
   const hit = (a, b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
   const blockers = [...document.querySelectorAll('.head,.fict,.foot')];

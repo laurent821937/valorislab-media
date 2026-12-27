@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-28-plateforme-crypto-agreee",
+ "date": "2026-12-28",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Plateforme crypto · Vérifier",
+ "bg": "light",
+ "theme": "avant-investir",
+ "pillar": "crypto",
+ "serie": "confiance-methode",
+ "topic": "Vérifier si une plateforme crypto est agréée : fin de la période transitoire MiCA le 1er juillet 2026, statut CASP obligatoire, 6 prestataires non agréés signalés par la FSMA le 06/07/2026, registre ESMA, liste belge vide au 25/12/2026, aucune indemnisation en cas de perte",
+ "keywords": [
+  "plateforme crypto",
+  "MiCA",
+  "CASP",
+  "FSMA",
+  "ESMA"
+ ],
+ "seo": {
+  "keyword": "plateforme crypto",
+  "secondary": [
+   "FSMA",
+   "MiCA"
+  ],
+  "cluster": "crypto-securite"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 5,
+  "title": "prêt à investir ?"
+ },
+ "hook_style": "question-choc",
+ "cta_photo": "ia-v8-groupe-whatsapp-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Ta plateforme crypto est-elle agréée ? *Vérifie avant de verser.*",
+   "subtitle": "La règle a changé le 1er juillet 2026.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-plateforme-agreee-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La règle",
+   "photo": null,
+   "title": "Sans agrément, *plus le droit d'opérer.*",
+   "body": "Le règlement européen **MiCA** impose un agrément à toute entreprise qui propose des services crypto dans l'Union européenne.",
+   "recap": {
+    "head": "Le mot à connaître",
+    "items": [
+     "CASP : prestataire de services sur crypto-actifs agréé"
+    ]
+   },
+   "source": "FSMA, 06/07/2026"
+  },
+  {
+   "type": "text",
+   "kicker": "L'alerte",
+   "photo": null,
+   "title": "La FSMA a déjà *sorti les noms.*",
+   "big": {
+    "value": "6",
+    "label": "prestataires sans agrément signalés le 6 juillet 2026. **La liste n'est pas complète.**"
+   },
+   "source": "FSMA, 06/07/2026"
+  },
+  {
+   "type": "text",
+   "kicker": "Le risque",
+   "photo": "ia-v8-groupe-whatsapp-a",
+   "title": "Une perte en crypto ? *Aucune indemnisation prévue.*",
+   "body": "Il n'existe pas de filet de sécurité comme pour d'autres produits financiers.",
+   "source": "FSMA, 06/07/2026"
+  },
+  {
+   "type": "text",
+   "kicker": "La méthode",
+   "photo": null,
+   "title": "3 contrôles *avant de verser.*",
+   "steps": [
+    {
+     "title": "Trouve le nom légal exact",
+     "sub": "pas seulement la marque"
+    },
+    {
+     "title": "Cherche-le dans le registre ESMA",
+     "sub": "la liste européenne des CASP"
+    },
+    {
+     "title": "Lis les alertes sur fsma.be",
+     "sub": "mises en garde récentes"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": null,
+   "title": "Pas d'alerte *ne veut pas dire agréée.*",
+   "body": "Au 25/12/2026, la liste FSMA des prestataires belges agréés était **vide**. Une plateforme peut l'être dans un autre pays de l'Union.",
+   "qbox": "Le bon réflexe : le registre européen."
+  },
+  {
+   "type": "cta",
+   "title": "Vérifie d'abord. *Investis ensuite.*",
+   "body": "C'est l'étape 5 du kit **Mon Plan Valoris** : prêt à investir ? Chez VALORISLAB : zéro signal, zéro promesse de gain.",
+   "button": "Kit gratuit : lien dans ma bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB : comment vérifier si une plateforme crypto est agréée en Belgique. Loupe, téléphone éteint et cadenas sur un comptoir en marbre ; règle européenne MiCA, 6 prestataires signalés par la FSMA, 3 contrôles à faire avant de verser.",
+ "captions": {
+  "instagram": "Ta plateforme crypto est agréée, ou pas. Depuis le 1er juillet 2026, c'est obligatoire en Europe.\nLa FSMA a déjà signalé 6 prestataires sans agrément. Le réflexe à avoir est en slide 6.\nTu l'as déjà vérifiée, la tienne ?\n\nLe règlement MiCA a changé les règles : une plateforme crypto doit être agréée pour proposer ses services dans l'Union européenne. Trois contrôles suffisent avant de verser ton argent. Source : FSMA, mise en garde du 06/07/2026. Contenu éducatif, pas un conseil financier.\n\n#crypto #mica #fsma #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Ta plateforme crypto est agréée, ou pas. Depuis le 1er juillet 2026, c'est obligatoire en Europe.\nLa FSMA a déjà signalé 6 prestataires sans agrément. Le réflexe à avoir est en slide 6.\nTu l'as déjà vérifiée, la tienne ?\n\nSource : FSMA, mise en garde du 06/07/2026. Contenu éducatif, pas un conseil financier.\n\n#crypto #mica #fsma #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Plateforme crypto agréée : comment vérifier",
+  "tiktok": "Plateforme crypto agréée ou pas : depuis le 1er juillet 2026, c'est obligatoire en Europe. Tout est en slide 6. Tu l'as déjà vérifiée, la tienne ? Source : FSMA, mise en garde du 06/07/2026. Contenu éducatif, pas un conseil financier. #crypto #mica #fsma #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "FSMA, « Attention aux prestataires de services sur crypto-actifs non agréés », 06/07/2026 (lu le 27/12/2026)",
+  "FSMA, liste des prestataires belges agréés, vérifiée le 25/12/2026 : « Nihil » (lue le 27/12/2026)",
+  "FSMA, « Check your provider » (lu le 27/12/2026)"
+ ],
+ "virality": {
+  "score": 88,
+  "detail": {
+   "retention": 21,
+   "couverture": 18,
+   "situation": 17,
+   "difference": 14,
+   "guide": 8,
+   "conformite": 10
+  },
+  "note": "Question que tout détenteur de crypto se pose, règle récente peu connue, source officielle, méthode à enregistrer.",
+  "levers": [
+   "identification",
+   "autorité douce",
+   "boucle ouverte",
+   "gain rapide"
+  ],
+  "hook_variants": [
+   "Ta plateforme crypto est-elle agréée ? *Vérifie avant de verser.*",
+   "La FSMA a signalé 6 plateformes. *La tienne ?*",
+   "3 contrôles *avant de verser un euro.*",
+   "Pas d'alerte. *Pas agréée pour autant.*",
+   "Personne ne te dit que *la liste belge est vide.*"
+  ],
+  "hook_variant_styles": [
+   "question-choc",
+   "autorite",
+   "liste",
+   "contre-pied",
+   "verite-cachee"
+  ],
+  "mecanismes": [
+   "Source officielle",
+   "Méthode à enregistrer"
+  ]
+ },
+ "spoilers": [
+  "ne veut pas dire agréée"
+ ],
+ "fb": {}
+}

@@ -1166,5 +1166,43 @@
   "file": "ia-v8-ou-va-argent-a.jpg",
   "veil": "top",
   "mood": "hall d'immeuble bruxellois, banc en bois : colis, sac à emporter, gobelet, portefeuille vide, clés (petites dépenses qui s'additionnent) — lieu : hall, sans personne"
+ },
+ "ia-v8-plateforme-agreee-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-27",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-plateforme-agreee-a.jpg",
+  "veil": "top",
+  "mood": "hall de pierre d'une institution, comptoir en marbre : loupe, téléphone éteint, cadenas (vérifier) — lieu : hall, sans personne"
+ },
+ "ia-v8-bitcoin-baisse-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-27",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-bitcoin-baisse-a.jpg",
+  "veil": "side",
+  "mood": "loft lumineux, protagoniste assis penché en avant, mains jointes devant la bouche, regard tendu vers un ordinateur vu de dos (baisse) — lieu : loft, pose : assis, coudes sur les genoux",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-ordre-bourse-a": {
+  "role": "cover",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-27",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-ordre-bourse-a.jpg",
+  "veil": "top",
+  "mood": "rebord de terrasse face à un palais à colonnes : tablette éteinte, stylo, balance en laiton (juste prix) — lieu : terrasse devant la Bourse, sans personne"
  }
 }

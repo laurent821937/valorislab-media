@@ -1,0 +1,941 @@
+{
+ "id": "2026-12-28-bitcoin-baisse-77",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2026/12/2026-12-28-bitcoin-baisse-77/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-bitcoin-baisse-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 271726,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 407.328125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "BITCOIN · LE VRAI RISQUE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 574,
+     "h": 390.0625,
+     "font": 92,
+     "color": "rgb(43, 36, 32)",
+     "text": "1 000 $ en Bitcoin. Un an plus tard : 233 $."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 754.5625,
+     "w": 574,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Ce que cette chute t'apprend avant d'acheter."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-bitcoin-baisse-77/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 124940,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 335.53125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LES CHIFFRES RÉELS"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Du sommet au creux, en un an."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 503.0625,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "1 000 $ 233 $ 8 nov. 2021 9 nov. 2022"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 1011.9375,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(74, 64, 56)",
+     "text": "Source : Coin Metrics, prix quotidiens en dollars"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-bitcoin-baisse-77/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 143574,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 248.828125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "L'HISTORIQUE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Et ce n'était pas la première fois."
+    },
+    {
+     "role": "stat",
+     "x": 847.953125,
+     "y": 529.875,
+     "w": 91.046875,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "−85 %"
+    },
+    {
+     "role": "stat",
+     "x": 846.109375,
+     "y": 634.875,
+     "w": 92.890625,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "−84 %"
+    },
+    {
+     "role": "stat",
+     "x": 850.46875,
+     "y": 739.875,
+     "w": 88.53125,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "−77 %"
+    },
+    {
+     "role": "stat",
+     "x": 769.140625,
+     "y": 844.875,
+     "w": 169.859375,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "env. −60 %"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 464,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "2013 – 2015 −85 % 2017 – 2018 −84 % 2021 – 2022 −77 % Depuis octobre 2"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 972.875,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(74, 64, 56)",
+     "text": "Source : Coin Metrics ; Nasdaq.com, 26/12/2026"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 529.875,
+     "w": 164.234375,
+     "h": 45,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "2013 – 2015"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 634.875,
+     "w": 163.875,
+     "h": 45,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "2017 – 2018"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 739.875,
+     "w": 170.40625,
+     "h": 45,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "2021 – 2022"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 844.875,
+     "w": 524.234375,
+     "h": 45,
+     "font": 32,
+     "color": "rgb(74, 64, 56)",
+     "text": "Depuis octobre 2025 (au 26/12/2026)"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-bitcoin-baisse-77/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": "ia-v8-phrase-enfance-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 263893,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 180.8125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE PIÈGE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 235.3125,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "−77 %, puis +77 % ? Le compte n'y est pas."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 599.8125,
+     "w": 568,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Pour revenir au départ, il fallait +329 %, et le sommet n'a été retrou"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-bitcoin-baisse-77/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 168032,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 291.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE CALCUL UTILE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "La vraie question : combien, pas quand."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 48.234375,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "Si ta part en crypto chute de 77 %, ton portefeuille perd :"
+    },
+    {
+     "role": "stat",
+     "x": 797.984375,
+     "y": 642.109375,
+     "w": 147.015625,
+     "h": 61,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "−3,9 %"
+    },
+    {
+     "role": "stat",
+     "x": 782.46875,
+     "y": 790.109375,
+     "w": 162.53125,
+     "h": 61,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "−15,4 %"
+    },
+    {
+     "role": "stat",
+     "x": 776.0625,
+     "y": 938.109375,
+     "w": 168.9375,
+     "h": 61,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "−38,5 %"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 609.609375,
+     "w": 920,
+     "h": 126,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "A 5 % en crypto −3,9 %"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 757.609375,
+     "w": 920,
+     "h": 126,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "B 20 % en crypto −15,4 %"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 905.609375,
+     "w": 920,
+     "h": 126,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "C 50 % en crypto −38,5 %"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 1053.609375,
+     "w": 920,
+     "h": 39,
+     "font": 30,
+     "color": "rgb(74, 64, 56)",
+     "text": "Exemple théorique, le reste du portefeuille ne bouge pas. Pas une reco"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 651.015625,
+     "w": 561.484375,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "5 % en crypto"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 799.015625,
+     "w": 545.96875,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "20 % en crypto"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 947.015625,
+     "w": 539.5625,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "50 % en crypto"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-bitcoin-baisse-77/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 132182,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Fixe ta perte maximale avant d'acheter."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 273,
+     "font": 16,
+     "color": "rgb(43, 36, 32)",
+     "text": "À ENREGISTRER ✓ J'écris la perte que je peux supporter ✓ Je calcule mo"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 569.875,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "✓ J'écris la perte que je peux supporter"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 630.875,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "✓ Je calcule mon montant investissable"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 691.875,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(43, 36, 32)",
+     "text": "✓ Mon épargne de sécurité reste à part"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2026/12/2026-12-28-bitcoin-baisse-77/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-phrase-enfance-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 288309,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(62, 58, 47)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(43, 36, 32)",
+     "text": "Ton risque se calcule."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 568,
+     "h": 187.1875,
+     "font": 36,
+     "color": "rgb(74, 64, 56)",
+     "text": "C'est l'étape 5 du kit Mon Plan Valoris : prêt à investir ? Perte maxi"
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 748.5625,
+     "w": 420.609375,
+     "h": 92,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Kit gratuit en bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 62,
+     "w": 312.8125,
+     "h": 40,
+     "font": 40,
+     "color": "rgb(43, 36, 32)",
+     "text": "VALORISLAB"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 110,
+     "w": 312.8125,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(142, 106, 44)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(43, 36, 32)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(74, 64, 56)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  "slide 5 : 34 mots (une idée par slide, 32 mots maximum hors bulles)"
+ ],
+ "fb": {
+  "file": "media/2026/12/2026-12-28-bitcoin-baisse-77/fb-01.jpg",
+  "scale": 1,
+  "overflow": false,
+  "scene": "ia-v8-bitcoin-baisse-a",
+  "bytes": 269487,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 407.328125,
+    "h": 52,
+    "font": 22,
+    "color": "rgb(62, 58, 47)",
+    "text": "BITCOIN · LE VRAI RISQUE"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 298,
+    "w": 574,
+    "h": 390.0625,
+    "font": 92,
+    "color": "rgb(43, 36, 32)",
+    "text": "1 000 $ en Bitcoin. Un an plus tard : 233 $."
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 754.5625,
+    "w": 574,
+    "h": 96.46875,
+    "font": 36,
+    "color": "rgb(74, 64, 56)",
+    "text": "Ce que cette chute t'apprend avant d'acheter."
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 62,
+    "w": 312.8125,
+    "h": 40,
+    "font": 40,
+    "color": "rgb(43, 36, 32)",
+    "text": "VALORISLAB"
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 110,
+    "w": 312.8125,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(142, 106, 44)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(74, 64, 56)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

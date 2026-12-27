@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-28-ordre-marche-limite",
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "couverture très proche de 2026-12-28-fondateur-crypto-sans-bases (distance 8) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-14-cousin-crypto-envie (distance 8) : varier pose, composition ou couleur"
+ ],
+ "sheets": [
+  "/tmp/qa/2026-12-28-ordre-marche-limite/feed.jpg",
+  "/tmp/qa/2026-12-28-ordre-marche-limite/instagram-grid.jpg",
+  "/tmp/qa/2026-12-28-ordre-marche-limite/tiktok-zones.jpg"
+ ]
+}

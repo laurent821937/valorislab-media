@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-28-ordre-marche-limite",
+ "date": "2026-12-28",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Acheter une action · Le bon ordre",
+ "bg": "light",
+ "theme": "avant-investir",
+ "pillar": "bourse",
+ "serie": "acquisition",
+ "topic": "Ordre au marché ou ordre à cours limité : une action a deux prix (exemple fictif 49,90 / 50,10 €, écart 0,20 €) ; 20 actions vues à 50,10 € et exécutées à 52,00 € = 38 € d'écart ; la limite fixe le prix maximum, sans garantie d'exécution (Wikifin)",
+ "keywords": [
+  "acheter une action",
+  "ordre au marché",
+  "ordre à cours limité",
+  "spread",
+  "bourse"
+ ],
+ "seo": {
+  "keyword": "acheter une action",
+  "secondary": [
+   "ordre",
+   "bourse"
+  ],
+  "cluster": "investir-debutant"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 5,
+  "title": "prêt à investir ?"
+ },
+ "hook_style": "scene",
+ "cta_photo": "ia-v8-fondateur-crypto-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Tu cliques sur « Acheter ». *Mais à quel prix ?*",
+   "subtitle": "Deux types d'ordre, deux résultats très différents.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-ordre-bourse-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "La base",
+   "photo": null,
+   "title": "Une action *a toujours deux prix.*",
+   "body": "Tu achètes au prix des vendeurs. Tu revends au prix des acheteurs.",
+   "book": [
+    {
+     "head": "Les acheteurs offrent",
+     "value": "49,90 €",
+     "sub": "ton prix de vente"
+    },
+    {
+     "head": "Les vendeurs demandent",
+     "value": "50,10 €",
+     "sub": "ton prix d'achat"
+    }
+   ],
+   "note": "L'écart s'appelle le « spread » : ici 0,20 €. Exemple fictif."
+  },
+  {
+   "type": "text",
+   "kicker": "L'ordre au marché",
+   "photo": null,
+   "title": "Tu acceptes *le prix du moment.*",
+   "body": "Tu commandes 20 actions le soir. Le lendemain, à l'ouverture, le cours a bougé.",
+   "receipt": {
+    "title": "Exemple fictif",
+    "rows": [
+     [
+      "Prix vu : 50,10 €",
+      "1 002 €"
+     ],
+     [
+      "Prix payé : 52,00 €",
+      "1 040 €"
+     ]
+    ],
+    "total": [
+     "Écart",
+     "38 €"
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "L'ordre limité",
+   "photo": "ia-v8-fondateur-crypto-a",
+   "title": "Ici, c'est toi *qui fixes le plafond.*",
+   "body": "Tu écris « 50,20 € maximum ». **Au-dessus, ton ordre n'est pas exécuté.**",
+   "source": "Wikifin, page mise à jour le 24/04/2026"
+  },
+  {
+   "type": "text",
+   "kicker": "La comparaison",
+   "photo": null,
+   "title": "Rapidité *ou prix maîtrisé.*",
+   "options": [
+    {
+     "letter": "A",
+     "label": "Ordre au marché",
+     "detail": "exécuté vite, prix non garanti"
+    },
+    {
+     "letter": "B",
+     "label": "Ordre à cours limité",
+     "detail": "prix maîtrisé, exécution non garantie"
+    }
+   ],
+   "note": "Limite irréaliste ? L'ordre ne passera jamais."
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": null,
+   "title": "Décide ton prix *avant de cliquer.*",
+   "recap": {
+    "head": "À enregistrer",
+    "items": [
+     "Je regarde l'écart entre les deux prix",
+     "J'écris mon prix maximum",
+     "Je compte les frais et la taxe boursière"
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Avant le bouton, *il y a le plan.*",
+   "body": "C'est l'étape 5 du kit **Mon Plan Valoris** : prêt à investir ? Calcule d'abord combien tu peux investir chaque mois.",
+   "button": "Kit gratuit : lien dans ma bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB : acheter une action, ordre au marché ou ordre à cours limité. Tablette éteinte et balance en laiton face à un palais à colonnes ; les deux prix d'une action, un exemple fictif chiffré et trois réflexes avant de cliquer.",
+ "captions": {
+  "instagram": "Acheter une action, c'est un clic. Mais tu sais rarement à quel prix exact.\nOrdre au marché ou à cours limité : le réflexe à prendre est en slide 6.\nTu utilises lequel, toi ?\n\nEn bourse, le type d'ordre change le prix que tu paies. L'ordre au marché s'exécute au cours du moment, l'ordre à cours limité te laisse fixer un maximum. À connaître avant d'acheter une action pour la première fois. Source : Wikifin. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#bourse #investir #actions #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Acheter une action, c'est un clic. Mais tu sais rarement à quel prix exact.\nOrdre au marché ou à cours limité : le réflexe à prendre est en slide 6.\nTu utilises lequel, toi ?\n\nSource : Wikifin. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#bourse #investir #actions #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Acheter une action : au marché ou limité ?",
+  "tiktok": "Acheter une action, c'est un clic. Mais tu sais rarement à quel prix exact. Tout est en slide 6. Tu utilises lequel, toi ? Source : Wikifin. Exemple fictif. Contenu éducatif, pas un conseil financier. #bourse #investir #actions #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Wikifin, « Comment vendre et acheter des actions ? », mise à jour 24/04/2026 (lu le 27/12/2026)",
+  "Exemple et cours fictifs ; calculs Python : 20 × 50,10 = 1 002 € ; 20 × 52 = 1 040 € ; écart 38 € ; 50,10 − 49,90 = 0,20 €"
+ ],
+ "virality": {
+  "score": 90,
+  "detail": {
+   "retention": 21,
+   "couverture": 18,
+   "situation": 18,
+   "difference": 14,
+   "guide": 9,
+   "conformite": 10
+  },
+  "note": "Geste que tout débutant va faire, mécanisme rarement expliqué, exemple chiffré simple, à enregistrer avant le premier achat.",
+  "levers": [
+   "identification",
+   "boucle ouverte",
+   "gain rapide",
+   "autorité douce"
+  ],
+  "hook_variants": [
+   "Tu cliques sur « Acheter ». *Mais à quel prix ?*",
+   "Une action a deux prix. *Tu regardes lequel ?*",
+   "38 € de plus. *Pour un mauvais bouton.*",
+   "L'erreur que beaucoup font *à leur premier achat.*",
+   "Au marché ou limité ? *Ça change tout.*"
+  ],
+  "hook_variant_styles": [
+   "scene",
+   "verite-cachee",
+   "chiffre-choc",
+   "erreur-commune",
+   "comparaison"
+  ],
+  "mecanismes": [
+   "Un document décortiqué",
+   "Recap à enregistrer"
+  ]
+ },
+ "spoilers": [
+  "avant de cliquer"
+ ],
+ "fb": {}
+}

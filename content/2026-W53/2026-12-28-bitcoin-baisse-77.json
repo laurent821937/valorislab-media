@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-28-bitcoin-baisse-77",
+ "date": "2026-12-28",
+ "charte": "v8",
+ "format": "ARC",
+ "tag": "Bitcoin · Le vrai risque",
+ "bg": "champagne",
+ "theme": "avant-investir",
+ "pillar": "crypto",
+ "serie": "acquisition",
+ "topic": "Baisses historiques du Bitcoin, calculées sur les prix quotidiens Coin Metrics : 1 000 $ au sommet du 08/11/2021 valaient 233 $ le 09/11/2022 (−77 %) ; il fallait +329 % et environ 28 mois pour revenir ; taille de position : 5, 20 ou 50 % du portefeuille",
+ "keywords": [
+  "bitcoin",
+  "volatilité",
+  "risque crypto",
+  "taille de position",
+  "portefeuille"
+ ],
+ "seo": {
+  "keyword": "bitcoin",
+  "secondary": [
+   "crypto",
+   "portefeuille"
+  ],
+  "cluster": "investir-debutant"
+ },
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 5,
+  "title": "prêt à investir ?"
+ },
+ "hook_style": "chiffre-choc",
+ "cta_photo": "ia-v8-phrase-enfance-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "1 000 $ en Bitcoin. *Un an plus tard : 233 $.*",
+   "subtitle": "Ce que cette chute t'apprend avant d'acheter.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-bitcoin-baisse-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "Les chiffres réels",
+   "photo": null,
+   "title": "Du sommet au creux, *en un an.*",
+   "line": {
+    "h": 430,
+    "base": 370,
+    "points": "20.0,70.0 22.2,72.0 24.4,82.4 26.6,81.5 28.7,85.4 30.9,84.0 33.1,81.1 35.3,86.8 37.5,102.1 39.7,102.8 41.9,117.7 44.0,112.3 46.2,104.6 48.4,107.8 50.6,119.6 52.8,114.0 55.0,116.2 57.2,107.9 59.3,131.0 61.5,127.3 63.7,115.7 65.9,112.7 68.1,116.4 70.3,116.0 72.5,118.7 74.6,131.6 76.8,151.6 79.0,150.9 81.2,145.5 83.4,145.4 85.6,145.7 87.8,157.1 89.9,159.3 92.1,150.9 94.3,147.3 96.5,162.2 98.7,155.5 100.9,153.1 103.1,158.3 105.2,164.2 107.4,161.7 109.6,161.8 111.8,161.4 114.0,152.0 116.2,153.7 118.4,144.7 120.5,144.4 122.7,145.3 124.9,144.4 127.1,144.4 129.3,158.3 131.5,163.6 133.7,160.8 135.8,164.1 138.0,158.8 140.2,159.7 142.4,163.7 144.6,166.1 146.8,176.6 149.0,178.4 151.1,185.6 153.3,184.3 155.5,184.0 157.7,184.3 159.9,180.0 162.1,174.7 164.3,180.7 166.4,178.6 168.6,178.1 170.8,178.3 173.0,182.5 175.2,181.5 177.4,184.4 179.6,189.0 181.7,207.9 183.9,214.6 186.1,208.9 188.3,207.2 190.5,205.9 192.7,206.4 194.9,205.6 197.0,202.2 199.2,200.8 201.4,201.3 203.6,199.2 205.8,197.7 208.0,205.9 210.2,205.4 212.3,187.5 214.5,185.6 216.7,181.9 218.9,175.1 221.1,173.8 223.3,172.8 225.5,176.3 227.7,181.9 229.8,182.7 232.0,182.6 234.2,180.6 236.4,172.3 238.6,174.3 240.8,189.6 243.0,192.1 245.1,191.9 247.3,198.8 249.5,205.2 251.7,200.3 253.9,204.3 256.1,200.0 258.3,195.3 260.4,196.5 262.6,202.7 264.8,178.2 267.0,173.1 269.2,174.6 271.4,181.3 273.6,196.3 275.7,195.1 277.9,199.4 280.1,200.6 282.3,198.0 284.5,183.5 286.7,194.6 288.9,197.5 291.0,197.0 293.2,202.1 295.4,193.9 297.6,195.2 299.8,187.4 302.0,188.0 304.2,184.2 306.3,182.6 308.5,186.6 310.7,187.6 312.9,181.7 315.1,180.2 317.3,174.7 319.5,173.0 321.6,172.3 323.8,162.2 326.0,160.2 328.2,159.2 330.4,160.7 332.6,167.6 334.8,164.6 336.9,165.9 339.1,163.7 341.3,162.7 343.5,167.0 345.7,177.7 347.9,176.5 350.1,182.5 352.2,180.4 354.4,182.3 356.6,194.4 358.8,191.9 361.0,187.2 363.2,192.7 365.4,190.0 367.5,190.4 369.7,193.6 371.9,188.7 374.1,185.7 376.3,186.1 378.5,190.3 380.7,193.5 382.8,194.2 385.0,194.5 387.2,190.2 389.4,200.9 391.6,195.8 393.8,193.5 396.0,198.5 398.1,202.5 400.3,199.2 402.5,198.7 404.7,202.5 406.9,193.9 409.1,207.9 411.3,209.9 413.4,212.3 415.6,218.7 417.8,234.7 420.0,232.3 422.2,242.1 424.4,241.1 426.6,239.9 428.7,236.5 430.9,231.5 433.1,237.2 435.3,234.8 437.5,242.2 439.7,235.6 441.9,240.2 444.0,239.3 446.2,235.3 448.4,240.8 450.6,238.3 452.8,238.6 455.0,239.7 457.2,242.9 459.3,241.0 461.5,239.3 463.7,229.0 465.9,228.6 468.1,237.5 470.3,234.5 472.5,238.2 474.6,237.7 476.8,237.1 479.0,230.8 481.2,231.5 483.4,235.7 485.6,236.5 487.8,240.9 489.9,244.0 492.1,250.8 494.3,270.9 496.5,272.0 498.7,270.0 500.9,279.8 503.1,279.1 505.2,285.5 507.4,279.0 509.6,278.6 511.8,278.1 514.0,281.2 516.2,276.3 518.4,275.4 520.5,274.6 522.7,276.4 524.9,277.8 527.1,280.0 529.3,280.8 531.5,284.1 533.7,284.1 535.8,284.6 538.0,284.4 540.2,280.2 542.4,280.3 544.6,278.7 546.8,273.8 549.0,273.1 551.1,274.1 553.3,277.5 555.5,281.3 557.7,284.1 559.9,280.5 562.1,278.7 564.3,277.5 566.4,275.9 568.6,277.5 570.8,270.9 573.0,266.2 575.2,266.6 577.4,267.2 579.6,269.1 581.7,270.1 583.9,269.4 586.1,274.5 588.3,275.9 590.5,268.3 592.7,264.1 594.9,263.6 597.0,265.1 599.2,266.3 601.4,266.4 603.6,267.7 605.8,268.7 608.0,269.5 610.2,266.7 612.3,267.9 614.5,267.2 616.7,264.3 618.9,267.0 621.1,263.7 623.3,263.7 625.5,261.6 627.7,261.5 629.8,262.0 632.0,263.0 634.2,264.0 636.4,266.3 638.6,266.9 640.8,277.1 643.0,276.1 645.1,274.3 647.3,275.4 649.5,274.4 651.7,274.8 653.9,274.1 656.1,280.1 658.3,281.0 660.4,282.6 662.6,280.0 664.8,281.9 667.0,281.1 669.2,280.7 671.4,281.4 673.6,282.0 675.7,281.3 677.9,282.1 680.1,286.3 682.3,284.3 684.5,284.2 686.7,275.1 688.9,273.5 691.0,273.5 693.2,270.7 695.4,280.4 697.6,280.1 699.8,282.5 702.0,282.3 704.2,280.6 706.3,283.7 708.5,283.1 710.7,286.2 712.9,287.8 715.1,283.8 717.3,284.2 719.5,285.9 721.6,286.5 723.8,284.7 726.0,285.1 728.2,283.6 730.4,283.2 732.6,283.7 734.8,284.2 736.9,285.5 739.1,282.8 741.3,279.7 743.5,280.5 745.7,281.4 747.9,283.2 750.1,283.8 752.2,283.7 754.4,284.9 756.6,285.4 758.8,284.9 761.0,283.9 763.2,284.8 765.4,285.3 767.5,284.4 769.7,283.1 771.9,284.1 774.1,285.0 776.3,285.5 778.5,284.8 780.7,284.7 782.8,283.1 785.0,284.1 787.2,280.7 789.4,277.6 791.6,279.9 793.8,278.5 796.0,277.6 798.1,278.4 800.3,279.0 802.5,279.0 804.7,280.5 806.9,280.3 809.1,276.0 811.3,275.5 813.4,277.0 815.6,278.6 817.8,287.7 820.0,300.0",
+    "dots": [
+     {
+      "x": 20,
+      "y": 70.0
+     },
+     {
+      "x": 820,
+      "y": 300.0
+     }
+    ],
+    "texts": [
+     {
+      "x": 44,
+      "y": 60,
+      "t": "1 000 $",
+      "k": 1
+     },
+     {
+      "x": 820,
+      "y": 248,
+      "t": "233 $",
+      "k": 1,
+      "a": "end"
+     },
+     {
+      "x": 0,
+      "y": 418,
+      "t": "8 nov. 2021"
+     },
+     {
+      "x": 840,
+      "y": 418,
+      "t": "9 nov. 2022",
+      "a": "end"
+     }
+    ]
+   },
+   "source": "Coin Metrics, prix quotidiens en dollars"
+  },
+  {
+   "type": "text",
+   "kicker": "L'historique",
+   "photo": null,
+   "title": "Et ce n'était pas *la première fois.*",
+   "bars": [
+    {
+     "label": "2013 – 2015",
+     "value": "−85 %",
+     "pct": 84.5
+    },
+    {
+     "label": "2017 – 2018",
+     "value": "−84 %",
+     "pct": 83.8
+    },
+    {
+     "label": "2021 – 2022",
+     "value": "−77 %",
+     "pct": 76.7
+    },
+    {
+     "label": "Depuis octobre 2025 (au 26/12/2026)",
+     "value": "env. −60 %",
+     "pct": 60,
+     "hl": true
+    }
+   ],
+   "source": "Coin Metrics ; Nasdaq.com, 26/12/2026"
+  },
+  {
+   "type": "text",
+   "kicker": "Le piège",
+   "photo": "ia-v8-phrase-enfance-a",
+   "title": "−77 %, puis +77 % ? *Le compte n'y est pas.*",
+   "body": "Pour revenir au départ, il fallait **+329 %**, et le sommet n'a été retrouvé que 28 mois plus tard."
+  },
+  {
+   "type": "text",
+   "kicker": "Le calcul utile",
+   "photo": null,
+   "title": "La vraie question : *combien, pas quand.*",
+   "body": "Si ta part en crypto chute de 77 %, ton portefeuille perd :",
+   "options": [
+    {
+     "letter": "A",
+     "label": "5 % en crypto",
+     "value": "−3,9 %"
+    },
+    {
+     "letter": "B",
+     "label": "20 % en crypto",
+     "value": "−15,4 %"
+    },
+    {
+     "letter": "C",
+     "label": "50 % en crypto",
+     "value": "−38,5 %"
+    }
+   ],
+   "note": "Exemple théorique, le reste du portefeuille ne bouge pas. Pas une recommandation."
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": null,
+   "title": "Fixe ta perte maximale *avant d'acheter.*",
+   "recap": {
+    "head": "À enregistrer",
+    "items": [
+     "J'écris la perte que je peux supporter",
+     "Je calcule mon montant investissable",
+     "Mon épargne de sécurité reste à part"
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Ton risque *se calcule.*",
+   "body": "C'est l'étape 5 du kit **Mon Plan Valoris** : prêt à investir ? Perte maximale, montant investissable, checklist.",
+   "button": "Kit gratuit en bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur le risque du Bitcoin : le protagoniste tendu devant un ordinateur, courbe réelle de 1 000 $ devenus 233 $ entre novembre 2021 et novembre 2022, baisses historiques et effet sur un portefeuille.",
+ "captions": {
+  "instagram": "Bitcoin : 1 000 $ investis au sommet de 2021 valaient 233 $ un an plus tard.\nLa bonne question n'est pas « quand acheter ». La réponse est en slide 6.\nTu aurais tenu, ou tu aurais vendu ?\n\nLe Bitcoin a connu plusieurs chutes de ce type. Avant de mettre de la crypto dans ton portefeuille, regarde ce qu'une baisse pareille ferait à l'ensemble de ton argent. Source : Coin Metrics, calculs VALORISLAB. Les performances passées ne préjugent pas des performances futures. Contenu éducatif, pas un conseil financier.\n\n#bitcoin #crypto #investir #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Bitcoin : 1 000 $ investis au sommet de 2021 valaient 233 $ un an plus tard.\nLa bonne question n'est pas « quand acheter ». La réponse est en slide 6.\nTu aurais tenu, ou tu aurais vendu ?\n\nSource : Coin Metrics, calculs VALORISLAB. Les performances passées ne préjugent pas des performances futures. Contenu éducatif, pas un conseil financier.\n\n#bitcoin #crypto #investir #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Bitcoin : 1 000 $ devenus 233 $",
+  "tiktok": "Bitcoin : 1 000 $ investis au sommet de 2021 valaient 233 $ un an plus tard. Tout est en slide 6. Tu aurais tenu, ou tu aurais vendu ? Source : Coin Metrics, calculs VALORISLAB. Les performances passées ne préjugent pas des performances futures. Contenu éducatif, pas un conseil financier. #bitcoin #crypto #investir #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Coin Metrics, PriceUSD quotidien (github.com/coinmetrics/data, données jusqu'au 2026-05-23) : sommet 2021-11-08 67 542 $, creux 2022-11-09 15 758 $",
+  "Calculs Python : 1 000 $ → 233 $ ; remontée nécessaire +329 % ; ancien sommet retrouvé le 2024-03-04, environ 28 mois ; 5, 20, 50 % × 77 % ; 2013-2015, 2017-2018, 2021-2022",
+  "Baisse en cours : environ 49 300 $ le 26/12/2026 (Nasdaq.com et CoinGlass, par recherche web) contre un sommet de 124 824 $ le 2025-10-06, soit environ −60 %"
+ ],
+ "virality": {
+  "score": 92,
+  "detail": {
+   "retention": 22,
+   "couverture": 20,
+   "situation": 17,
+   "difference": 14,
+   "guide": 9,
+   "conformite": 10
+  },
+  "note": "Chiffre réel et choquant en couverture, vraie courbe, sujet d'actualité (Bitcoin environ 60 % sous son record), calcul de position simple à garder.",
+  "levers": [
+   "identification",
+   "douleur et coût caché",
+   "contre-pied",
+   "boucle ouverte"
+  ],
+  "hook_variants": [
+   "1 000 $ en Bitcoin. *Un an plus tard : 233 $.*",
+   "Bitcoin : −77 %. *Tu aurais tenu ?*",
+   "−77 %, puis +77 %. *Tu perds encore.*",
+   "Et si ta crypto *perdait 77 % demain ?*",
+   "L'erreur que beaucoup font *avec le Bitcoin.*"
+  ],
+  "hook_variant_styles": [
+   "chiffre-choc",
+   "miroir",
+   "contre-pied",
+   "question-choc",
+   "erreur-commune"
+  ],
+  "mecanismes": [
+   "Un seul graphique, un seul message",
+   "Recap à enregistrer"
+  ]
+ },
+ "spoilers": [
+  "perte maximale"
+ ],
+ "fb": {}
+}
