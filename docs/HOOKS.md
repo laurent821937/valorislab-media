@@ -4,8 +4,8 @@ But : arrêter le pouce en moins d'une seconde, puis donner une raison de swiper
 Sources de méthode (recherche du 05/12/2026, mécanismes seulement, jamais leurs textes) : guide « The Anatomy of a Great Hook » de Buffer (buffer.com/resources/good-hooks), « 15 Best Carousel Hooks » (imagine.art), « 30 Hook Formulas » et formats de carrousels qui génèrent des enregistrements (dev.to), « 25 Finance Carousel Post Ideas » (upgrow.com). Ces guides sont des conseils de praticiens, pas des mesures : on garde ce qui marche **chez nous** (rapport `perf-*.md`).
 
 ## Les 7 règles d'un hook VALORISLAB
-1. **Une tension humaine, pas une notion** : la peur, la gêne, la comparaison, la fatigue, la culpabilité, le soulagement. Le mot technique n'arrive jamais en couverture.
-2. **12 mots au maximum**, en deux temps : la phrase en noir pose la scène, la partie en or (`*…*`) crée le choc ou le contre-pied.
+1. **Un sujet technique Bourse ou Crypto, accroché par une situation ou un chiffre réel** (« 1 000 $ en Bitcoin. *Un an plus tard : 233 $.* », « Tu cliques sur « Acheter ». *À quel prix ?* »). La tension humaine reste le moteur : la peur, la gêne, la comparaison, la fatigue, la culpabilité, le soulagement. Le mot technique n'arrive jamais en couverture.
+2. **12 mots au maximum**, en deux temps : la phrase en vert profond pose la scène, la partie en bronze (`*…*`) crée le choc ou le contre-pied.
 3. **Le test « c'est moi »** : un Belge de 20 à 45 ans se reconnaît en une seconde.
 4. **Une promesse tenue** : la réponse arrive en slide 6 (le déclic), jamais avant, jamais dans la légende.
 5. **Zéro clickbait mensonger**, zéro promesse de gain, zéro chiffre non sourcé (exemple fictif signalé).

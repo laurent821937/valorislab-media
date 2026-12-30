@@ -46,6 +46,8 @@ def check(path):
         errors.append(f"mot-clé « {kw} » absent du texte de la couverture et du titre de la slide 2")
     for net, n in (("instagram", 125), ("facebook", 150), ("tiktok", 150)):
         cap = caps.get(net, "")
+        if net == "instagram" and not cap and not c.get("reel"):
+            continue  # Instagram = Reels uniquement (30/12/2026)
         if not has(cap[:n], kw):
             errors.append(f"{net} : mot-clé absent des {n} premiers caractères de la légende")
         if count(re.sub(r"#\w+", " ", cap), kw) > 4:
@@ -59,9 +61,9 @@ def check(path):
         errors.append("titre TikTok sans le mot-clé")
     if not has(c.get("alt", ""), kw):
         errors.append("texte alternatif global sans le mot-clé")
-    sec = [s for s in seo.get("secondary", []) if not has(caps.get("instagram", ""), s)]
+    sec = [s for s in seo.get("secondary", []) if not has(caps.get("instagram") or caps.get("facebook", ""), s)]
     if sec:
-        warnings.append(f"mots-clés secondaires absents de la légende Instagram : {', '.join(sec)}")
+        warnings.append(f"mots-clés secondaires absents de la légende : {', '.join(sec)}")
     return {"file": path, "keyword": kw, "ok": not errors, "errors": errors, "warnings": warnings}
 
 

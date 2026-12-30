@@ -14,6 +14,7 @@ Blocking errors:
   cover       the cover's key number (if any) is in the Instagram caption
   hook (v7)   hook_style is one of the 12 styles of STRATEGIE.md and not reused in the same week folder
   spoilers    no caption reveals the answer/verdict/first place listed in `spoilers` (error on Facebook)
+  reel        with a `reel` block, the Instagram caption never mentions a slide; without one it is optional
   jargon (v7) no technical word on the cover (ETF, TOB, TAEG, précompte…); warning in the slide 2 title
 Prints one JSON line per file; exits 1 on any error.
 """
@@ -67,9 +68,16 @@ def check(path):
     n = len(slides)
     pool = numbers(" ".join(slide_text(s) for s in slides) + " " + c.get("alt", "") + " " + " ".join(c.get("sources", [])))
     caps = c.get("captions", {})
-    for net in ("instagram", "facebook", "tiktok", "tiktok_title"):
+    # Instagram = Reels uniquement (Laurent, 30/12/2026) : légende exigée seulement avec un bloc `reel`, sans renvoi à une slide
+    nets = ("instagram", "facebook", "tiktok", "tiktok_title")
+    if not c.get("reel") and not caps.get("instagram"):
+        nets = nets[1:]
+    if c.get("reel") and re.search(r"slide|carrousel|swipe", norm(caps.get("instagram", "")), flags=re.I):
+        errors.append("instagram : légende d'un Reel, ne jamais parler de slide ni de carrousel")
+    for net in nets:
         cap = caps.get(net, "")
-        missing = sorted(x for x in numbers(re.sub(r"(#\w+|slide \d+)", " ", cap, flags=re.I)) if x not in pool)
+        # la durée du Reel (« 30 secondes ») n'est pas un chiffre du sujet
+        missing = sorted(x for x in numbers(re.sub(r"(#\w+|slide \d+" + (r"|\d+ secondes" if net == "instagram" and c.get("reel") else "") + ")", " ", cap, flags=re.I)) if x not in pool)
         if missing:
             errors.append(f"{net} : chiffres absents du carrousel et des sources : {', '.join(missing)}")
         for ref in (re.findall(r"slide (\d+)", norm(cap), flags=re.I)):
@@ -119,8 +127,8 @@ def check(path):
             if re.search(r"(?<![\w-])" + re.escape(w) + r"(?![\w-])", s2):
                 warnings.append(f"jargon « {w} » dans le titre de la slide 2 : l'expliquer en mots simples sur la slide")
     if cover.get("number"):
-        if not numbers(cover["number"]) <= numbers(caps.get("instagram", "")):
-            errors.append("le chiffre clé de la couverture n'apparaît pas dans la légende Instagram")
+        if not numbers(cover["number"]) <= numbers(caps.get("instagram") or caps.get("facebook", "")):
+            errors.append("le chiffre clé de la couverture n'apparaît pas dans la légende")
     return {"file": path, "ok": not errors, "errors": errors, "warnings": warnings}
 
 

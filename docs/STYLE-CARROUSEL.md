@@ -2,19 +2,33 @@
 
 Modèles fournis par Laurent : `kit/assets/references/carrousel-v8/ref-01.jpg` à `ref-10.jpg` (référence de STYLE uniquement : jamais leurs sujets, leurs textes ni leurs chiffres). Direction artistique de départ : canvas « VALORISLAB — DA réseaux sociaux » (01/12/2026). Gabarit `kit/templates/slide-v8.html.j2`, contenu `"charte": "v8"`, rendu par `kit/render.py` (`render_v8`). La v7 et les chartes antérieures ne servent plus qu'à re-rendre d'anciens contenus.
 
+## Logo et couleurs (fichiers officiels de Laurent, 30/12/2026, carrousels et Reels)
+| Élément | Valeur |
+|---|---|
+| Logo sur fond clair | `kit/assets/logo-2027-embleme.png` + `logo-2027-nom.png` (original `logo-2027-clair.webp`) |
+| Logo sur fond nuit (signature des Reels) | `kit/assets/logo-2027-n-*.png` (original `logo-2027-sombre.png`) |
+| Titres, boutons | vert profond `#092F29` |
+| Accents, partie `*…*` du titre, courbes | bronze `#967036` |
+| Petits textes colorés | bronze foncé `#7D5B29` |
+| Filets | sable `#D3B98A` |
+| Fond | ivoire `#FAF6EF` |
+| Signature des Reels | nuit `#07111F`, sable `#EBCA91`, menthe `#56EFD1`, blanc |
+
+Interdits : anciens logos (`logo-emblem*`), nom du logo retapé en texte, dégradé métallique, reflet, anciens dorés `#A97A2E` et `#8E6A2C`, ardoise `#4F6478`. Tailles, polices et zones ci-dessous restent valables.
+
 ## Ce qu'on voit sur chaque slide
-- **Photo IA pleine page** (1080 × 1350) : le protagoniste (polo noir, pantalon noir, montre, carrure athlétique, référence `kit/assets/protagonist/ref-polo-noir.jpg`) dans une scène lumineuse de Bruxelles (Grand-Place, terrasse, appartement clair, rue décorée), lumière dorée naturelle, palette ivoire, beige, pierre, touches d'or, plantes vertes. Le protagoniste est dans la **moitié droite** ; la moitié gauche et le haut restent clairs pour le texte. Variante sans personnage : objets du quotidien sur marbre ou bois (café, carnet ivoire, téléphone retourné, fleurs blanches), texte en haut.
+- **Couverture, dernière slide et 1 autre slide au plus : photo IA pleine page** (1080 × 1350), toutes différentes ; **les autres slides : fond ivoire avec un schéma** (`bars`, `line`, `book`, `receipt`, `steps`, `options`, `recap`, `big`). Photo : le protagoniste (polo noir, pantalon noir, montre, carrure athlétique, référence `kit/assets/protagonist/ref-polo-noir.jpg`) dans une scène lumineuse de Bruxelles (Grand-Place, terrasse, appartement clair, rue décorée), lumière dorée naturelle, palette ivoire, beige, pierre, touches d'or, plantes vertes. Le protagoniste est dans la **moitié droite** ; la moitié gauche et le haut restent clairs pour le texte. Variante sans personnage : objets du quotidien sur marbre ou bois (café, carnet ivoire, téléphone retourné, fleurs blanches), texte en haut.
 - **Voile ivoire** côté texte (`veil` : `side` = gauche, par défaut avec le protagoniste ; `top` = haut, pour une scène d'objets ; `soft` = voile plein, rare).
-- **En-tête** : emblème V doré + filet + « VALORISLAB » (capitales espacées) / « Finance Belgique » (or), compteur « 01 / 07 » dans une pilule à bord or, filet or sous l'en-tête.
+- **En-tête** : nouvel emblème V bronze + filet + nom du logo en vert profond / « Finance Belgique » (bronze), compteur « 01 / 07 » dans une pilule à bord or, filet or sous l'en-tête.
 - **Pastille de rubrique** (beige, capitales espacées) : sur la couverture le `tag` (« INVESTIR EN BOURSE · LE PREMIER PAS »), ensuite le `kicker` de l'arc (« LE BLOCAGE », « LE CONTRE-PIED », « LA RÉALITÉ », « LA MÉTHODE », « LE DÉCLIC », « LA CONCLUSION »).
 - **Titre** Outfit Medium, casse de phrase, vert profond `#092F29` ; la partie entre `*…*` passe **en bronze `#967036` sur sa propre ligne** (le contre-pied, la chute). Couverture 92 px (80 minimum, 5 lignes maximum), intérieur 74 px.
 - **Filet or court**, puis le **sous-texte** Outfit Regular 36 px (gras = encre) ou une **citation** en Cormorant italique (`quote`, `qbox`, `note`).
 - **Cartes vitrées** (`steps`, `options`) : fond ivoire translucide, bord or, carré beige avec numéro ou lettre, filet or vertical, pastille de valeur à droite. Aussi : `recap`, `receipt`, `phone` + `messages` (conversation fictive, bulle `flag` cerclée d'or), `big`.
 - **Pied** discret : « valorislab.be · Contenu éducatif, pas un conseil financier » (au-dessus de la zone TikTok de 160 px).
-- **Pas de faux bouton de swipe** (DA du 01/12/2026). Seul bouton : sur la dernière slide, pilule or « Kit gratuit : lien dans ma bio » (kit Mon Plan Valoris, 14/12/2026).
+- **Pas de faux bouton de swipe** (DA du 01/12/2026). Seul bouton : sur la dernière slide, pilule vert profond « Kit gratuit : lien dans ma bio » (kit Mon Plan Valoris, 14/12/2026).
 
 ## Images IA (1 à 2 par post, demande de Laurent du 05/12/2026)
-- **Protagoniste un post sur deux** ; l'autre post : scène de vie sans personne identifiable, même univers. **La couverture est toujours une image neuve.** Une seconde image (neuve ou du catalogue selon le budget, RUNBOOK étape 5) sert aux slides intérieures. Ancienne règle : chaque contenu a **2 images neuves** (Make 8230680, `reference_url` = URL raw GitHub au SHA de `kit/assets/protagonist/ref-polo-noir.jpg`) : **A** (couverture : le problème, émotion visible) et **B** (la solution : calme, reprise de contrôle), ou B sans personnage (objets). Les slides alternent A et B (`photo` sur chaque slide, `photo_pos` si besoin) ; la dernière slide reprend A ou B (`cta_photo`).
+- **Protagoniste un post sur deux** ; l'autre post : scène de vie sans personne identifiable, même univers. **La couverture est toujours une image neuve.** Une seconde image (neuve ou du catalogue selon le budget, RUNBOOK étape 5) peut servir à la dernière slide ou à une slide intérieure. Jamais deux fois la même photo dans un carrousel ni dans la semaine.
 - Prompt (testé le 05/12/2026, 6 images acceptées du premier coup) : voir `docs/RUNBOOK.md`, étape 5.
 - Contrôle : relecture en grand (visage fidèle à la référence, aucun texte, chiffre, logo, enseigne ni écran lisible, pas de main déformée, moitié gauche dégagée). Image rejetée : un seul nouvel essai, sinon image v8 du catalogue (`style: "v8-premium-bruxelles"`).
 

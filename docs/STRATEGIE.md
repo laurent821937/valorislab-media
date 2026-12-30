@@ -4,7 +4,7 @@
 
 - **Facebook et TikTok : carrousels.** **Instagram : Reels en priorité, plus de carrousel.** 1 à 2 Reels par semaine, sur des sujets techniques Bourse et Crypto.
 - **Reel** : vidéo verticale 1080 × 1920, environ 27 s dont 3 s de signature animée (`signature(t, début)` dans premium.js), animée (courbe, chiffres, prix qui bougent), accroche dans la première seconde, compréhensible sans le son, texte hors des zones de l'interface (rien d'important sous y 1550). **Qualité premium et charte officielle obligatoires (Laurent, 30/12/2026)** : logo officiel fourni par Laurent le 30/12/2026, version claire (`kit/assets/logo-2027-embleme.png` + `logo-2027-nom.png`) dans l'en-tête, version sombre (`logo-2027-n-*.png`) dans la signature animée de fin ; jamais les anciens logos (`logo-emblem*.png/webp`) ni le nom retapé en texte. Couleurs tirées de ces fichiers : vert profond #092F29 (titres, boutons), bronze #967036 (accents), bronze foncé #7D5B29 (petits textes), sable clair #D3B98A (filets) sur fond ivoire ; fond nuit #07111F, sable #EBCA91 et menthe #56EFD1 réservés à la signature. Aucun dégradé métallique ni reflet, 3 mots colorés au maximum par titre. Motion design : photos avec mouvement de caméra, titres qui se dévoilent, cartes en perspective, graphiques animés, flou de mouvement. Moteur `kit/reels/premium.css` et `premium.js` ; modèles `2026-12-30-bitcoin-233-premium.html` et `2026-12-31-ordre-prix-premium.html` ; planche `python3 kit/reels/render_premium.py <html> --sheet <planche.jpg>`, puis vidéo `python3 kit/reels/render_premium.py <html> <sortie.mp4> <dossier de travail>` (2 à 3 minutes par Reel, en arrière-plan).
-- **Buffer** : `upload_asset` (url raw GitHub, `name` en .mp4), puis `assets: [{video: {id}}]`, `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `schedulingType: notification` (Laurent ajoute la musique). Légende sans renvoi à une slide.
+- **Buffer** : `upload_asset` (url raw GitHub, `name` en .mp4), puis `assets: [{video: {id}}]`, `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `schedulingType: notification` (Laurent ajoute la musique). Légende sans renvoi à une slide. Procédure complète : RUNBOOK, étape 5 bis ; contrôle bloquant `kit/reels/check_reel.py`.
 
 ## Retour de Laurent du 27/12/2026 : sujets techniques Bourse et Crypto, visuels jamais répétés (prime sur tout le reste)
 
@@ -12,20 +12,27 @@
 - **Chaque post apprend quelque chose de précis** : un mécanisme, un vrai chiffre sourcé ou un calcul, puis un réflexe à enregistrer.
 - **Jamais deux fois la même photo dans un carrousel**, ni d'un carrousel à l'autre dans la semaine : couverture neuve, 2 autres photos différentes au plus, et les autres slides sur fond ivoire avec un schéma (`bars`, `line`, `book`, `receipt`, `steps`, `options`, `recap`, `big` du gabarit v8 ; slide sans `photo`).
 
-## Priorité de Laurent du 26/12/2026 : ACQUISITION + CONFIANCE (prime sur le reste de ce document et sur le RUNBOOK)
+## Priorité de Laurent du 26/12/2026 : ACQUISITION + CONFIANCE (complétée par les deux sections du dessus : sujets toujours techniques Bourse ou Crypto)
 
 - **Mix de chaque semaine : 1 contenu CONFIANCE et 2 contenus ACQUISITION** (remplace la répartition du point 6 ci-dessous).
 - **CONFIANCE**, en alternance d'une semaine à l'autre (`state/series.json` → `last_confiance`) : (a) **« fondateur »** : le parcours réel de Laurent, à la première personne, uniquement avec les faits ci-dessous ; (b) **« méthode et transparence »** : comment VALORISLAB travaille et ce qu'il refuse (aucune promesse de gain, pas de signaux, pas de trading, sources officielles belges, pédagogie avant d'investir), ou comment reconnaître un vendeur de rêve de la finance.
 - **Faits réels, à ne jamais compléter ni embellir** (aucun montant gagné ou perdu, aucun diplôme, aucun niveau d'expertise) : il a commencé la crypto sans bases (achats sans comprendre, décisions émotionnelles, mauvais timing, pertes, failles de sécurité) ; il a ensuite appris seul avec des livres, des formations en ligne et 2 ans de mentorat en investissement, avant de passer à la Bourse et de créer VALORISLAB ; il investit en bourse et en crypto depuis près de 5 ans ; il a commis lui-même 15 des 20 erreurs de débutant qu'il a recensées. Philosophie : comprendre, maîtriser les bases, devenir autonome, passer à l'action.
 - **Visuels du contenu fondateur** : scènes d'objets ou de lieux ; ne jamais présenter une image générée par IA comme une photo de Laurent.
-- **ACQUISITION** : un problème d'argent que le public vit, puis l'étape exacte du kit Mon Plan Valoris qui le règle, en montrant concrètement ce que contient le kit gratuit (guide en 5 étapes, tableau de bord Google Sheets, plan 30 jours). Jamais l'application, réservée à VALORIS ACADEMY.
+- **ACQUISITION** : une question technique Bourse ou Crypto que le débutant se pose, puis l'étape exacte du kit Mon Plan Valoris qui le règle, en montrant concrètement ce que contient le kit gratuit (guide en 5 étapes, tableau de bord Google Sheets, plan 30 jours). Jamais l'application, réservée à VALORIS ACADEMY.
 - **Images dans Buffer** : `upload_asset` (url raw GitHub) pour chaque `feed-NN.jpg`, puis `create_post` avec `assets[].image.id`.
 
-## Ligne éditoriale v8.1 : éducation financière, douleur et solution, au service de l'acquisition (Laurent, 05/12/2026, prioritaire sur tout le reste du document)
+## Banque de sujets techniques (30/12/2026, à enrichir par la veille)
+
+Points de départ, à vérifier sur source officielle du jour et à comparer à `state/history.json`. (R) = se prête bien à un Reel.
+- **Bourse** : ce qu'un ETF contient vraiment (R) · frais annuels sur 20 ans, exemple calculé (R) · le spread d'un titre peu échangé · investir en une fois ou par tranches, sur une série réelle (R) · dividende : pourquoi le cours baisse le jour du détachement (R) · une action peut-elle tomber à zéro ? diversification chiffrée (R) · baisse et remontée nécessaire (−50 % demande +100 %) (R) · la taxe boursière sur un exemple d'achat · capitalisant ou distribuant · lire une fiche d'information clé (KID) en 4 points · risque de change d'une action en dollars (R).
+- **Crypto** : seed phrase et clé privée, qui possède quoi (R) · plateforme ou portefeuille personnel · ce que garantit un stablecoin et ce qu'il ne garantit pas · frais réels d'un achat de crypto (R) · capitalisation ou prix d'une pièce : pourquoi « 0,01 € » ne veut pas dire « pas cher » (R) · levier et liquidation, le risque expliqué (R) · le halving, sans prévision de cours · corrélation entre cryptos · autorisations de contrat et vol de fonds · rendement du staking et ses risques.
+- **Confiance** : comment vérifier une plateforme, une publicité, un « expert » · ce que VALORISLAB refuse de faire et pourquoi · lire une performance affichée sans se faire avoir (R) · une vraie erreur de Laurent (faits de la liste ci-dessus uniquement), toujours reliée à un mécanisme technique : le contenu « fondateur » purement personnel a été refusé le 27/12/2026.
+
+## Ligne éditoriale v8.1 : éducation financière, douleur et solution, au service de l'acquisition (Laurent, 05/12/2026 ; **les choix de sujets y sont remplacés par les sections du dessus**, le ton, les leviers et l'arc restent valables)
 
 **Lead magnet (14/12/2026) : kit gratuit « Mon Plan Valoris »** (guide en 5 étapes, tableau de bord, plan 30 jours ; `state/kit-valoris.json`), il remplace le guide des 20 erreurs partout dans ce document. **Le but de chaque post : l'acquisition.** Faire sentir à la personne qu'elle a un vrai problème d'argent, qu'elle n'est pas seule, qu'il existe une solution… et qu'elle a besoin de VALORISLAB pour savoir quoi faire. Le chemin : post → abonnement → kit gratuit Mon Plan Valoris (lien en bio) → communauté → formations plus tard. Chaque post fait avancer d'une étape, sans jamais vendre frontalement.
 
-**1. Plus aucun post technique.** Pas de TOB, ETF, taux, plafonds ou produits comme sujet. On parle de **la vie avec l'argent, avant d'investir** : fins de mois, peur, honte, comparaison, couple, famille, dettes, impulsivité, culpabilité, sentiment d'être en retard, ne rien comprendre, se faire avoir. Une notion n'apparaît que si elle sert la solution, en mots simples.
+**1. Sujets : techniques Bourse et Crypto (Laurent, 27/12/2026 ; l'ancienne règle « plus aucun post technique » est annulée).** Partir d'une situation que le débutant va vivre (son premier achat, une chute, un frais inattendu), expliquer le mécanisme en mots simples, finir par un réflexe.
 
 **2. Faire sentir la douleur (sans humilier).** La personne doit se reconnaître et ressentir : la scène précise (le 20 du mois, l'appli bancaire qu'on n'ose pas ouvrir, le « non » qu'on n'ose pas dire), puis **ce que ça lui coûte vraiment** (stress, disputes, années perdues, argent qui fuit). On décrit, on ne juge jamais : la faute n'est pas la sienne, personne ne lui a appris. Fin toujours positive : une porte de sortie existe.
 
@@ -46,9 +53,9 @@ Interdits : peur gratuite, fausse urgence, faux témoignages ou chiffres de comm
 
 **5. Arc en 7 slides (format `ARC`)** : 1 la douleur en une phrase (hook) · 2 la scène vécue · 3 ce que ça te coûte vraiment · 4 le contre-pied (ce n'est pas ta faute / la vraie cause) · 5 le premier pas (la solution, 3 gestes maximum) · 6 le déclic et la suite (ce n'est que le début, il existe un plan) · 7 la conclusion : l'étape du kit Mon Plan Valoris + « Kit gratuit : lien dans ma bio ». Hooks : `docs/HOOKS.md`.
 
-**6. Répartition par semaine** (3 posts) : 1 **argent du quotidien** (budget, fins de mois, dettes, dépenses impulsives) · 1 **relation à l'argent** (peur, honte, comparaison, couple, famille, se sentir en retard) · 1 **avant d'investir** (par où commencer, ce qu'il faut régler d'abord, les pièges et arnaques qui guettent les débutants). Champ `theme` : `quotidien`, `relation`, `avant-investir`.
+**6. Répartition par semaine** : 3 sujets = 1 CONFIANCE et 2 ACQUISITION, au moins 1 Bourse et 1 Crypto ; carrousels sur Facebook et TikTok, 1 à 2 de ces sujets en Reel sur Instagram. Champ `theme` : `avant-investir`.
 
-**7. Banque de douleurs** (la veille en ajoute) : la fin de mois qui commence le 20 · ne plus oser ouvrir son appli bancaire · le salaire qui disparaît en 10 jours · dire oui à tout pour ne pas paraître radin · les disputes d'argent dans le couple · aider sa famille et s'oublier · se sentir en retard à 30 ans · ne rien mettre de côté malgré un bon salaire · le découvert « normal » · acheter pour se consoler · avoir peur d'investir et culpabiliser d'attendre · ne pas savoir par où commencer · s'être fait avoir une fois et ne plus faire confiance à personne · croire qu'il faut beaucoup d'argent pour commencer · vivre au jour le jour sans plan.
+**7. Points de départ** : « Banque de sujets techniques » ci-dessus. L'ancienne banque de douleurs du quotidien n'est plus utilisée comme sujet.
 
 **8. Toujours** : chiffres vérifiés sur source officielle du jour ou exemple fictif signalé, calculs en Python, mention « Contenu éducatif, pas un conseil financier », légende sans révélation, une seule question, dernière ligne « Kit gratuit : lien dans ma bio. ».
 
@@ -87,7 +94,7 @@ Chaque semaine, la routine choisit **3 formats différents** parmi ces 8. Jamais
 1. Le sujet part d'une **situation vécue**, jamais d'une notion. « Tu viens de recevoir ta prime » plutôt que « Qu'est-ce que le précompte mobilier ».
 2. Le **calendrier** compte : primes de décembre, soldes, déclaration fiscale (mai-juin), rentrée, Black Friday, 13e mois, pécule de vacances.
 3. Chaque sujet est rattaché à **une étape du kit Mon Plan Valoris** (`state/kit-valoris.json` : 1 Où va ton argent, 2 Ton budget, 3 Ton épargne de sécurité, 4 Dettes et pièges, 5 Prêt à investir ?). La dernière slide la nomme : « C'est l'étape X du kit Mon Plan Valoris : <titre>. » Champ `guide_error: {chapter: "kit_valoris", n, title}`. Ne jamais inventer une étape.
-4. **Interdit** : les sujets déjà publiés (contrôle `state/history.json`), et les sujets purement techniques sans enjeu personnel (TOB seule, domiciliation d'ETF seule, taxe Reynders seule). Ces notions peuvent apparaître à l'intérieur d'un format, jamais comme sujet principal.
+4. **Interdit** : les sujets déjà publiés (contrôle `state/history.json`), et les sujets techniques **sans enjeu concret pour le débutant** (TOB seule, domiciliation d'ETF seule, taxe Reynders seule). Ces notions peuvent apparaître à l'intérieur d'un format, jamais comme sujet principal.
 5. **Répartition par semaine** : 1 sujet Bourse, 1 sujet Crypto ou arnaque, 1 sujet budget du quotidien (champ `theme` : `bourse`, `crypto` ou `arnaque`, `budget`).
 
 ## Ton humain, sujets qui concernent, accroches variées (demande de Laurent, 20/11/2026)
@@ -147,7 +154,7 @@ Inspiration de mécanismes seulement (jamais leurs visuels, leurs textes ni leur
 **Règle d'adaptation** : chaque mécanisme passe par le test « je me sens concerné », le ton humain, la conformité (sources, mention, aucune promesse) et le style v7. Au moins **un mécanisme de ce tableau par carrousel**, noté dans `virality` (`mecanismes: [...]`).
 
 ## Format visuel
-**Charte v7 « moderne » (validée le 20/11/2026) : `docs/STYLE-CARROUSEL.md`**, rendue par le kit (`kit/render.py`, gabarit `kit/templates/slide-v7.html.j2`), 5 à 7 slides. Les chartes v5 et antérieures ne servent plus qu'à re-rendre d'anciens contenus.
+**Charte v8 avec le logo et les couleurs du 30/12/2026 : `docs/STYLE-CARROUSEL.md`**, carrousels rendus par `kit/render.py` (7 slides), Reels par `kit/reels/`. Les chartes v5 et antérieures ne servent plus qu'à re-rendre d'anciens contenus.
 
 ## Dernière slide et légende (brief, section 6)
 - **Dernière slide** : « C'est l'étape X du kit Mon Plan Valoris : <titre>. » + bouton « Kit gratuit : lien dans ma bio ». Puis valorislab.be et la mention « Contenu éducatif, pas un conseil financier ».
@@ -168,7 +175,7 @@ Instagram, TikTok et Facebook sont des moteurs de recherche : un post bien réf�
 
 **Où le placer** (langage naturel, jamais de bourrage) :
 - **Texte à l'écran** (lu par TikTok et Instagram) : dans le titre, le sous-titre ou le surtitre de la couverture, ou dans le titre de la slide 2. L'accroche reste prioritaire : si le mot-clé casse l'accroche, le mettre dans le sous-titre.
-- **Légende Instagram** : dans les 125 premiers caractères (ligne visible avant « plus »), puis une seconde fois plus bas ; les secondaires une fois chacun ; phrase complète et naturelle, idéalement sous forme de question recherchée (« C'est quoi la TOB ? »).
+- **Légende Instagram (Reel)** : dans les 125 premiers caractères (ligne visible avant « plus »), puis une seconde fois plus bas ; les secondaires une fois chacun ; phrase complète et naturelle, idéalement sous forme de question recherchée (« C'est quoi la TOB ? »).
 - **Légendes TikTok et Facebook** : dans les 150 premiers caractères.
 - **Titre TikTok** : contient le mot-clé, de préférence au début.
 - **Texte alternatif** (global et par slide) : description concrète qui contient le mot-clé (indexé par Instagram et Google).
@@ -218,7 +225,7 @@ Chaque contenu reçoit une note sur 100, calculée et justifiée dans le champ `
 - Repère connu (oct. 2026) : la vidéo explicative animée sur l'inflation a dépassé 70 000 vues sur TikTok ; les vidéos natives tournent autour de 150 à 300 vues. Les explications chiffrées et visuelles pour débutants sont le meilleur filon.
 
 ## Sons et musique
-- Les publications automatiques via Buffer ne peuvent pas ajouter les sons proposés par Instagram ou TikTok (limite des API). Les carrousels partent donc sans musique.
+- Les publications automatiques via Buffer ne peuvent pas ajouter les sons proposés par Instagram ou TikTok (limite des API). Les carrousels Facebook partent donc sans musique ; sur Instagram et TikTok, Laurent l'ajoute en publiant depuis le rappel Buffer.
 - `state/config.json` → `buffer.schedulingType` : passer un réseau en `notification` fait publier ce réseau par rappel Buffer. Laurent reçoit une notification à l'heure prévue et publie depuis l'application en choisissant un son tendance (environ 1 minute par post).
 
 ## Originalité et doublons

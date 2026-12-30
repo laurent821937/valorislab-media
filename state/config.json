@@ -18,7 +18,14 @@
       }
     },
     "maxPendingPerChannel": 10,
-    "postsPerChannelPerWeek": 3,
+    "postsPerChannelPerWeek": {
+      "facebook": 3,
+      "tiktok": 3,
+      "instagram": {
+        "min": 1,
+        "max": 2
+      }
+    },
     "minLeadHours": 48,
     "tagName": "auto-valorislab",
     "schedulingType": {
@@ -28,7 +35,7 @@
     },
     "tagId": "6ae0da26431b6933a500d79e",
     "formats": {
-      "facebook": "carrousel feed-*.jpg (multi-images, depuis le 23/11/2026)",
+      "facebook": "carrousel feed-*.jpg (multi-images)",
       "instagram": "Reel mp4 1080x1920, 1 à 2 par semaine (depuis le 30/12/2026), plus de carrousel",
       "tiktok": "carrousel feed-*.jpg"
     }
@@ -42,16 +49,31 @@
     "version": "v8",
     "since": "2026-12-05",
     "slides": 7,
-    "ai_images_per_post": "1 neuve (couverture) + 1 neuve si < 30 générations dans le mois, sinon catalogue",
+    "ai_images_per_post": "1 neuve (couverture) + 1 neuve facultative si < 30 générations dans le mois ; autres slides : schémas sur fond ivoire",
     "protagonist_reference": "kit/assets/protagonist/ref-polo-noir.jpg",
     "cta": "Kit gratuit : lien dans ma bio",
     "protagonist": "un post sur deux",
-    "editorial": "v8.1 éducation financière, douleur puis solution, acquisition",
+    "editorial": "sujets techniques Bourse et Crypto expliqués simplement (27/12/2026), confiance et acquisition",
     "weekly_themes": [
-      "quotidien",
-      "relation",
-      "avant-investir"
+      "confiance",
+      "acquisition",
+      "acquisition"
     ],
-    "lead_magnet": "Kit gratuit Mon Plan Valoris (state/kit-valoris.json), depuis le 14/12/2026"
+    "lead_magnet": "Kit gratuit Mon Plan Valoris (state/kit-valoris.json), depuis le 14/12/2026",
+    "logo": {
+      "since": "2026-12-30",
+      "clair": [
+        "kit/assets/logo-2027-embleme.png",
+        "kit/assets/logo-2027-nom.png"
+      ],
+      "sombre": "kit/assets/logo-2027-n-*.png",
+      "couleurs": {
+        "titres": "#092F29",
+        "accent": "#967036",
+        "petits_textes": "#7D5B29",
+        "filets": "#D3B98A",
+        "fond": "#FAF6EF"
+      }
+    }
   }
 }

@@ -135,7 +135,7 @@
  ],
  "alt": "Carrousel VALORISLAB : acheter une action, ordre au marché ou ordre à cours limité. Tablette éteinte et balance en laiton face à un palais à colonnes ; les deux prix d'une action, un exemple fictif chiffré et trois réflexes avant de cliquer.",
  "captions": {
-  "instagram": "Acheter une action, c'est un clic. Mais tu sais rarement à quel prix exact.\nOrdre au marché ou à cours limité : le réflexe à prendre est en slide 6.\nTu utilises lequel, toi ?\n\nEn bourse, le type d'ordre change le prix que tu paies. L'ordre au marché s'exécute au cours du moment, l'ordre à cours limité te laisse fixer un maximum. À connaître avant d'acheter une action pour la première fois. Source : Wikifin. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#bourse #investir #actions #belgique\n\nKit gratuit : lien dans ma bio.",
+  "instagram": "Acheter une action, c'est un clic. Mais tu sais rarement à quel prix exact.\nOrdre au marché ou à cours limité : moins de 30 secondes pour comprendre.\nTu utilises lequel, toi ?\n\nEn bourse, le type d'ordre change le prix que tu paies. L'ordre au marché s'exécute au cours du moment, l'ordre à cours limité te laisse fixer un maximum. À connaître avant d'acheter une action pour la première fois. Source : Wikifin. Exemples fictifs. Contenu éducatif, pas un conseil financier.\n\n#bourse #investir #actions #belgique\n\nKit gratuit : lien dans ma bio.",
   "facebook": "Acheter une action, c'est un clic. Mais tu sais rarement à quel prix exact.\nOrdre au marché ou à cours limité : le réflexe à prendre est en slide 6.\nTu utilises lequel, toi ?\n\nSource : Wikifin. Exemple fictif. Contenu éducatif, pas un conseil financier.\n\n#bourse #investir #actions #belgique\n\nKit gratuit : lien dans ma bio.",
   "tiktok_title": "Acheter une action : au marché ou limité ?",
   "tiktok": "Acheter une action, c'est un clic. Mais tu sais rarement à quel prix exact. Tout est en slide 6. Tu utilises lequel, toi : au marché ou limité ? Source : Wikifin. Exemple fictif. Contenu éducatif, pas un conseil financier. #bourse #investir #actions #belgique Kit gratuit : lien dans ma bio."
@@ -183,5 +183,11 @@
  "spoilers": [
   "avant de cliquer"
  ],
- "fb": {}
+ "fb": {},
+ "reel": {
+  "html": "kit/reels/2026-12-31-ordre-prix-premium.html",
+  "file": "media/2026/12/reels/2026-12-31-ordre-prix-premium.mp4",
+  "duration": 26.8,
+  "thumbnailOffset": 2100
+ }
 }

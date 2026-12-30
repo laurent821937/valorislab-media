@@ -1,6 +1,6 @@
 # Veille hebdomadaire de la niche (demande de Laurent du 05/12/2026)
 
-But : avant chaque production (au plus tard le vendredi), trouver **les douleurs d'argent les plus vives du moment** chez les Belges de 20 à 45 ans, avant même d'investir, et les traduire en posts douleur puis solution qui donnent envie de suivre VALORISLAB (`docs/STRATEGIE.md`, ligne éditoriale v8.1). L'actualité technique (taux, fiscalité, marchés) ne sert qu'à trouver la douleur humaine derrière, jamais comme sujet.
+But : avant chaque production, trouver **les questions techniques Bourse et Crypto que les débutants belges se posent en ce moment** (Laurent, 27/12/2026) : une actualité, un mécanisme mal compris, un frais, un risque. Les traduire en contenus simples et chiffrés qui créent la confiance et mènent au kit (`docs/STRATEGIE.md`, « Banque de sujets techniques »). Plus de sujet budget, couple ou relation à l'argent.
 
 Quand : au début de chaque exécution de la routine (étape 2 bis du RUNBOOK), ou par une routine dédiée le jeudi (`docs/ROUTINE-PROMPT.md`, « Routine veille »). Si `reports/veille-<AAAA>-W<ss>.md` de la semaine cible existe déjà et a moins de 3 jours, la routine de production le réutilise.
 
@@ -20,11 +20,11 @@ Outils : WebSearch (mode `standard`, `extended` pour une actualité très récen
 ## 2. Notation des sujets (sur 100)
 | Critère | Points |
 |---|---|
-| Douleur forte et fréquente (le test « c'est moi », on la ressent) | 30 |
+| Question technique fréquente chez les débutants Bourse ou Crypto (le test « ça va m'arriver ») | 30 |
 | Actualité ou calendrier (dans les 3 semaines) | 20 |
-| Premier pas simple qui crée l'envie d'en savoir plus (acquisition) | 20 |
+| Mécanisme montrable en schéma ou en Reel (chiffre, courbe, prix) et réflexe simple | 20 |
 | Donnée officielle vérifiable aujourd'hui (ou sujet sans chiffre) | 15 |
 | Nouveau par rapport aux 120 jours (`state/history.json`) et aux 60 derniers posts Buffer | 15 |
 
 ## 3. Résultat
-`reports/veille-<AAAA>-W<ss>.md` : les 6 à 9 meilleurs sujets classés (2 à 3 par thème : argent du quotidien, relation à l'argent, avant d'investir), chacun avec le problème humain, l'angle, 2 hooks proposés (`docs/HOOKS.md`), la source et la date, la note. La routine prend le meilleur sujet de chaque thème, sauf doublon.
+`reports/veille-<AAAA>-W<ss>.md` : les 6 à 9 meilleurs sujets classés (3 Bourse, 3 Crypto, 1 à 3 Confiance), chacun avec la question du débutant, le mécanisme, le chiffre ou le calcul, 2 hooks sans jargon (`docs/HOOKS.md`), la source et la date, la note, et « Reel : oui/non ». La routine prend 1 CONFIANCE et 2 ACQUISITION, au moins 1 Bourse et 1 Crypto, sauf doublon.
