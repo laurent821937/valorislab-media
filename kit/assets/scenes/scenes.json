@@ -1204,5 +1204,59 @@
   "file": "ia-v8-ordre-bourse-a.jpg",
   "veil": "top",
   "mood": "rebord de terrasse face à un palais à colonnes : tablette éteinte, stylo, balance en laiton (juste prix) — lieu : terrasse devant la Bourse, sans personne"
+ },
+ "ia-v8-reel-acheter-a": {
+  "role": "reel",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-30",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-reel-acheter-a.jpg",
+  "veil": "side",
+  "mood": "galerie en pierre, protagoniste adossé à une colonne, smartphone à deux mains, hésite avant de valider — lieu : galerie, pose : debout adossé",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-reel-bitcoin-b": {
+  "role": "reel",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-30",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-reel-bitcoin-b.jpg",
+  "veil": "side",
+  "mood": "toit-terrasse, protagoniste debout bras croisés, confiant — lieu : toit-terrasse, pose : debout bras croisés",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-reel-bitcoin-a": {
+  "role": "reel",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-30",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-reel-bitcoin-a.jpg",
+  "veil": "side",
+  "mood": "version haute définition de ia-v8-bitcoin-baisse-a pour les Reels",
+  "face": true,
+  "reference": "kit/assets/protagonist/ref-polo-noir.jpg"
+ },
+ "ia-v8-reel-bourse-a": {
+  "role": "reel",
+  "place": "full",
+  "logo": false,
+  "focus": "50% 50%",
+  "source": "ia",
+  "created": "2026-12-30",
+  "style": "v8-premium-bruxelles",
+  "file": "ia-v8-reel-bourse-a.jpg",
+  "veil": "side",
+  "mood": "version haute définition de ia-v8-ordre-bourse-a pour les Reels"
  }
 }
