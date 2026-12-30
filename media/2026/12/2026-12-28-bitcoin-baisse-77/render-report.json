@@ -17,7 +17,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 4,
-   "bytes": 271726,
+   "bytes": 284167,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -28,7 +28,7 @@
      "w": 407.328125,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "BITCOIN · LE VRAI RISQUE"
     },
     {
@@ -38,7 +38,7 @@
      "w": 574,
      "h": 390.0625,
      "font": 92,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "1 000 $ en Bitcoin. Un an plus tard : 233 $."
     },
     {
@@ -48,27 +48,17 @@
      "w": 574,
      "h": 96.46875,
      "font": 36,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Ce que cette chute t'apprend avant d'acheter."
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -78,7 +68,7 @@
      "w": 158.96875,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "01 / 07"
     },
     {
@@ -88,7 +78,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -105,7 +95,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 124940,
+   "bytes": 135044,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -116,7 +106,7 @@
      "w": 335.53125,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "LES CHIFFRES RÉELS"
     },
     {
@@ -126,7 +116,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Du sommet au creux, en un an."
     },
     {
@@ -136,7 +126,7 @@
      "w": 920,
      "h": 503.0625,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "1 000 $ 233 $ 8 nov. 2021 9 nov. 2022"
     },
     {
@@ -146,27 +136,17 @@
      "w": 920,
      "h": 28,
      "font": 22,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Source : Coin Metrics, prix quotidiens en dollars"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -176,7 +156,7 @@
      "w": 164.734375,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "02 / 07"
     },
     {
@@ -186,7 +166,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -203,7 +183,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 143574,
+   "bytes": 153226,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -214,7 +194,7 @@
      "w": 248.828125,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "L'HISTORIQUE"
     },
     {
@@ -224,7 +204,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Et ce n'était pas la première fois."
     },
     {
@@ -234,7 +214,7 @@
      "w": 91.046875,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "−85 %"
     },
     {
@@ -244,7 +224,7 @@
      "w": 92.890625,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "−84 %"
     },
     {
@@ -254,7 +234,7 @@
      "w": 88.53125,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "−77 %"
     },
     {
@@ -264,7 +244,7 @@
      "w": 169.859375,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "env. −60 %"
     },
     {
@@ -274,7 +254,7 @@
      "w": 920,
      "h": 464,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "2013 – 2015 −85 % 2017 – 2018 −84 % 2021 – 2022 −77 % Depuis octobre 2"
     },
     {
@@ -284,7 +264,7 @@
      "w": 920,
      "h": 28,
      "font": 22,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Source : Coin Metrics ; Nasdaq.com, 26/12/2026"
     },
     {
@@ -294,7 +274,7 @@
      "w": 164.234375,
      "h": 45,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "2013 – 2015"
     },
     {
@@ -304,7 +284,7 @@
      "w": 163.875,
      "h": 45,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "2017 – 2018"
     },
     {
@@ -314,7 +294,7 @@
      "w": 170.40625,
      "h": 45,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "2021 – 2022"
     },
     {
@@ -324,27 +304,17 @@
      "w": 524.234375,
      "h": 45,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Depuis octobre 2025 (au 26/12/2026)"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -354,7 +324,7 @@
      "w": 164.703125,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "03 / 07"
     },
     {
@@ -364,7 +334,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -381,7 +351,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 3,
-   "bytes": 263893,
+   "bytes": 275524,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -392,7 +362,7 @@
      "w": 180.8125,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "LE PIÈGE"
     },
     {
@@ -402,7 +372,7 @@
      "w": 568,
      "h": 235.3125,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "−77 %, puis +77 % ? Le compte n'y est pas."
     },
     {
@@ -412,27 +382,17 @@
      "w": 568,
      "h": 144.703125,
      "font": 36,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Pour revenir au départ, il fallait +329 %, et le sommet n'a été retrou"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -442,7 +402,7 @@
      "w": 166.5,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "04 / 07"
     },
     {
@@ -452,7 +412,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -469,7 +429,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 168032,
+   "bytes": 181822,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -480,7 +440,7 @@
      "w": 291.421875,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "LE CALCUL UTILE"
     },
     {
@@ -490,7 +450,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "La vraie question : combien, pas quand."
     },
     {
@@ -500,7 +460,7 @@
      "w": 920,
      "h": 48.234375,
      "font": 36,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Si ta part en crypto chute de 77 %, ton portefeuille perd :"
     },
     {
@@ -510,7 +470,7 @@
      "w": 147.015625,
      "h": 61,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "−3,9 %"
     },
     {
@@ -520,7 +480,7 @@
      "w": 162.53125,
      "h": 61,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "−15,4 %"
     },
     {
@@ -530,7 +490,7 @@
      "w": 168.9375,
      "h": 61,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "−38,5 %"
     },
     {
@@ -540,7 +500,7 @@
      "w": 920,
      "h": 126,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "A 5 % en crypto −3,9 %"
     },
     {
@@ -550,7 +510,7 @@
      "w": 920,
      "h": 126,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "B 20 % en crypto −15,4 %"
     },
     {
@@ -560,7 +520,7 @@
      "w": 920,
      "h": 126,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "C 50 % en crypto −38,5 %"
     },
     {
@@ -570,7 +530,7 @@
      "w": 920,
      "h": 39,
      "font": 30,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Exemple théorique, le reste du portefeuille ne bouge pas. Pas une reco"
     },
     {
@@ -580,7 +540,7 @@
      "w": 561.484375,
      "h": 43.1875,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "5 % en crypto"
     },
     {
@@ -590,7 +550,7 @@
      "w": 545.96875,
      "h": 43.1875,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "20 % en crypto"
     },
     {
@@ -600,27 +560,17 @@
      "w": 539.5625,
      "h": 43.1875,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "50 % en crypto"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -630,7 +580,7 @@
      "w": 164.78125,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "05 / 07"
     },
     {
@@ -640,7 +590,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -657,7 +607,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 132182,
+   "bytes": 145569,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -668,7 +618,7 @@
      "w": 199.421875,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "LE DÉCLIC"
     },
     {
@@ -678,7 +628,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Fixe ta perte maximale avant d'acheter."
     },
     {
@@ -688,7 +638,7 @@
      "w": 920,
      "h": 273,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "À ENREGISTRER ✓ J'écris la perte que je peux supporter ✓ Je calcule mo"
     },
     {
@@ -698,7 +648,7 @@
      "w": 846,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "✓ J'écris la perte que je peux supporter"
     },
     {
@@ -708,7 +658,7 @@
      "w": 846,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "✓ Je calcule mon montant investissable"
     },
     {
@@ -718,27 +668,17 @@
      "w": 846,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "✓ Mon épargne de sécurité reste à part"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -748,7 +688,7 @@
      "w": 165.484375,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "06 / 07"
     },
     {
@@ -758,7 +698,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -775,7 +715,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 288309,
+   "bytes": 299191,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -786,7 +726,7 @@
      "w": 279.21875,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "LA CONCLUSION"
     },
     {
@@ -796,7 +736,7 @@
      "w": 568,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Ton risque se calcule."
     },
     {
@@ -806,7 +746,7 @@
      "w": 568,
      "h": 187.1875,
      "font": 36,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "C'est l'étape 5 du kit Mon Plan Valoris : prêt à investir ? Perte maxi"
     },
     {
@@ -822,21 +762,11 @@
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -846,7 +776,7 @@
      "w": 163.171875,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "07 / 07"
     },
     {
@@ -856,7 +786,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -872,7 +802,7 @@
   "scale": 1,
   "overflow": false,
   "scene": "ia-v8-bitcoin-baisse-a",
-  "bytes": 269487,
+  "bytes": 281687,
   "W": 1080,
   "H": 1350,
   "boxes": [
@@ -883,7 +813,7 @@
     "w": 407.328125,
     "h": 52,
     "font": 22,
-    "color": "rgb(62, 58, 47)",
+    "color": "rgb(9, 47, 41)",
     "text": "BITCOIN · LE VRAI RISQUE"
    },
    {
@@ -893,7 +823,7 @@
     "w": 574,
     "h": 390.0625,
     "font": 92,
-    "color": "rgb(43, 36, 32)",
+    "color": "rgb(9, 47, 41)",
     "text": "1 000 $ en Bitcoin. Un an plus tard : 233 $."
    },
    {
@@ -903,27 +833,17 @@
     "w": 574,
     "h": 96.46875,
     "font": 36,
-    "color": "rgb(74, 64, 56)",
+    "color": "rgb(59, 77, 72)",
     "text": "Ce que cette chute t'apprend avant d'acheter."
    },
    {
     "role": "brand",
     "x": 201.5,
-    "y": 62,
-    "w": 312.8125,
-    "h": 40,
-    "font": 40,
-    "color": "rgb(43, 36, 32)",
-    "text": "VALORISLAB"
-   },
-   {
-    "role": "brand",
-    "x": 201.5,
-    "y": 110,
-    "w": 312.8125,
+    "y": 107.453125,
+    "w": 330,
     "h": 28,
     "font": 22,
-    "color": "rgb(142, 106, 44)",
+    "color": "rgb(125, 91, 41)",
     "text": "Finance Belgique"
    },
    {
@@ -933,7 +853,7 @@
     "w": 542.09375,
     "h": 33,
     "font": 20,
-    "color": "rgb(74, 64, 56)",
+    "color": "rgb(59, 77, 72)",
     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
    }
   ]

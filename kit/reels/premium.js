@@ -49,6 +49,18 @@ function bgs(t, L) {
     $(q + ' .far').style.transform = `translate(${20 * u}px,${-26 * u}px) scale(${1.05 + .07 * u})`;
   });
 }
+// signature : le fond nuit s'ouvre en cercle, l'anneau se trace, l'étoile se pose, le nom et la devise se dévoilent
+function signature(t, a) {
+  const k = mid(t, a, .85), p = 100 * mid(t, a + .4, .95), s = spring((t - a - 1.05) / .9), n = seg(t, a + 1.15, .8), d = seg(t, a + 1.45, .9), l = Math.max(0, t - a);
+  css('#z', {visibility: k > 0 ? 'visible' : 'hidden', clipPath: `circle(${1500 * k}px at 540px 760px)`});
+  css('#z .lg', {transform: `scale(${1 + .012 * l})`});
+  css('#z1', {webkitMaskImage: `conic-gradient(from 8deg at 50% 36%,#000 ${p}%,transparent ${p + .6}%)`});
+  css('#z2', {opacity: cl((t - a - 1.05) * 8), transform: `translateY(${-90 * (1 - Math.min(1, s))}px) scale(${.5 + .5 * s})`, transformOrigin: '50% 16%'});
+  css('#zg', {opacity: s > 0 ? .35 + .65 * Math.exp(-3 * Math.max(0, t - a - 1.2)) : 0, transform: `scale(${.4 + .6 * cl(s)})`});
+  css('#z3 img', {transform: `translateY(${(1 - n) * 110}%)`});
+  css('#z5', {clipPath: `inset(0 ${50 * (1 - d)}% 0 ${50 * (1 - d)}%)`, opacity: d});
+  css('#z4', {opacity: seg(t, a + 1.75, .7)});
+}
 function chrome(t) {
   const k = seg(t, -.35, 1);
   css('.head', {opacity: k}); css('#hair', {width: 936 * k + 'px'});

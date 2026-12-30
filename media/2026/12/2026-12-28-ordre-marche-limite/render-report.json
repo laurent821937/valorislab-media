@@ -17,7 +17,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 3,
-   "bytes": 271527,
+   "bytes": 285928,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -28,7 +28,7 @@
      "w": 579.875,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "ACHETER UNE ACTION · LE BON ORDRE"
     },
     {
@@ -38,7 +38,7 @@
      "w": 920,
      "h": 292.546875,
      "font": 92,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Tu cliques sur « Acheter ». Mais à quel prix ?"
     },
     {
@@ -48,27 +48,17 @@
      "w": 920,
      "h": 48.234375,
      "font": 36,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Deux types d'ordre, deux résultats très différents."
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -78,7 +68,7 @@
      "w": 158.96875,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "01 / 07"
     },
     {
@@ -88,7 +78,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -105,7 +95,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 153537,
+   "bytes": 165238,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -116,7 +106,7 @@
      "w": 170.71875,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "LA BASE"
     },
     {
@@ -126,7 +116,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Une action a toujours deux prix."
     },
     {
@@ -136,7 +126,7 @@
      "w": 920,
      "h": 96.46875,
      "font": 36,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Tu achètes au prix des vendeurs. Tu revends au prix des acheteurs."
     },
     {
@@ -146,7 +136,7 @@
      "w": 378,
      "h": 106,
      "font": 84,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "49,90 €"
     },
     {
@@ -156,7 +146,7 @@
      "w": 378,
      "h": 106,
      "font": 84,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "50,10 €"
     },
     {
@@ -166,7 +156,7 @@
      "w": 448,
      "h": 272,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Les acheteurs offrent 49,90 € ton prix de vente"
     },
     {
@@ -176,7 +166,7 @@
      "w": 448,
      "h": 272,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Les vendeurs demandent 50,10 € ton prix d'achat"
     },
     {
@@ -186,7 +176,7 @@
      "w": 920,
      "h": 39,
      "font": 30,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "L'écart s'appelle le « spread » : ici 0,20 €. Exemple fictif."
     },
     {
@@ -196,7 +186,7 @@
      "w": 378,
      "h": 40,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Les acheteurs offrent"
     },
     {
@@ -206,7 +196,7 @@
      "w": 378,
      "h": 40,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "ton prix de vente"
     },
     {
@@ -216,7 +206,7 @@
      "w": 378,
      "h": 40,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Les vendeurs demandent"
     },
     {
@@ -226,27 +216,17 @@
      "w": 378,
      "h": 40,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "ton prix d'achat"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -256,7 +236,7 @@
      "w": 164.734375,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "02 / 07"
     },
     {
@@ -266,7 +246,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -283,7 +263,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 133183,
+   "bytes": 143055,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -294,7 +274,7 @@
      "w": 340.65625,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "L'ORDRE AU MARCHÉ"
     },
     {
@@ -304,7 +284,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Tu acceptes le prix du moment."
     },
     {
@@ -314,7 +294,7 @@
      "w": 920,
      "h": 96.46875,
      "font": 36,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Tu commandes 20 actions le soir. Le lendemain, à l'ouverture, le cours"
     },
     {
@@ -324,7 +304,7 @@
      "w": 108.65625,
      "h": 52,
      "font": 38,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "38 €"
     },
     {
@@ -334,7 +314,7 @@
      "w": 528,
      "h": 45,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "EXEMPLE FICTIF"
     },
     {
@@ -344,7 +324,7 @@
      "w": 94.015625,
      "h": 52,
      "font": 38,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Écart"
     },
     {
@@ -354,7 +334,7 @@
      "w": 600,
      "h": 317,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "EXEMPLE FICTIF Prix vu : 50,10 € 1 002 € Prix payé : 52,00 € 1 040 € É"
     },
     {
@@ -364,7 +344,7 @@
      "w": 528,
      "h": 63,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Prix vu : 50,10 € 1 002 €"
     },
     {
@@ -374,27 +354,17 @@
      "w": 528,
      "h": 63,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Prix payé : 52,00 € 1 040 €"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -404,7 +374,7 @@
      "w": 164.703125,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "03 / 07"
     },
     {
@@ -414,7 +384,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -431,7 +401,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 277411,
+   "bytes": 289856,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -442,7 +412,7 @@
      "w": 273.953125,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "L'ORDRE LIMITÉ"
     },
     {
@@ -452,7 +422,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Ici, c'est toi qui fixes le plafond."
     },
     {
@@ -462,7 +432,7 @@
      "w": 920,
      "h": 96.46875,
      "font": 36,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Tu écris « 50,20 € maximum ». Au-dessus, ton ordre n'est pas exécuté."
     },
     {
@@ -472,27 +442,17 @@
      "w": 920,
      "h": 28,
      "font": 22,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Source : Wikifin, page mise à jour le 24/04/2026"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -502,7 +462,7 @@
      "w": 166.5,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "04 / 07"
     },
     {
@@ -512,7 +472,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -529,7 +489,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 132755,
+   "bytes": 142825,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -540,7 +500,7 @@
      "w": 299.984375,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "LA COMPARAISON"
     },
     {
@@ -550,7 +510,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Rapidité ou prix maîtrisé."
     },
     {
@@ -560,7 +520,7 @@
      "w": 920,
      "h": 139.1875,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "A Ordre au marché exécuté vite, prix non garanti"
     },
     {
@@ -570,7 +530,7 @@
      "w": 920,
      "h": 139.1875,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "B Ordre à cours limité prix maîtrisé, exécution non garantie"
     },
     {
@@ -580,7 +540,7 @@
      "w": 920,
      "h": 39,
      "font": 30,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "Limite irréaliste ? L'ordre ne passera jamais."
     },
     {
@@ -590,7 +550,7 @@
      "w": 732.5,
      "h": 43.1875,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Ordre au marché"
     },
     {
@@ -600,7 +560,7 @@
      "w": 732.5,
      "h": 40,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "exécuté vite, prix non garanti"
     },
     {
@@ -610,7 +570,7 @@
      "w": 732.5,
      "h": 43.1875,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Ordre à cours limité"
     },
     {
@@ -620,27 +580,17 @@
      "w": 732.5,
      "h": 40,
      "font": 32,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "prix maîtrisé, exécution non garantie"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -650,7 +600,7 @@
      "w": 164.78125,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "05 / 07"
     },
     {
@@ -660,7 +610,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -677,7 +627,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 124429,
+   "bytes": 137143,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -688,7 +638,7 @@
      "w": 199.421875,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "LE DÉCLIC"
     },
     {
@@ -698,7 +648,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Décide ton prix avant de cliquer."
     },
     {
@@ -708,7 +658,7 @@
      "w": 920,
      "h": 273,
      "font": 16,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "À ENREGISTRER ✓ Je regarde l'écart entre les deux prix ✓ J'écris mon p"
     },
     {
@@ -718,7 +668,7 @@
      "w": 846,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "✓ Je regarde l'écart entre les deux prix"
     },
     {
@@ -728,7 +678,7 @@
      "w": 846,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "✓ J'écris mon prix maximum"
     },
     {
@@ -738,27 +688,17 @@
      "w": 846,
      "h": 45,
      "font": 36,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "✓ Je compte les frais et la taxe boursière"
     },
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -768,7 +708,7 @@
      "w": 165.484375,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "06 / 07"
     },
     {
@@ -778,7 +718,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -795,7 +735,7 @@
    "scale": 1,
    "overflow": false,
    "title_lines": 2,
-   "bytes": 269965,
+   "bytes": 281020,
    "W": 1080,
    "H": 1350,
    "boxes": [
@@ -806,7 +746,7 @@
      "w": 279.21875,
      "h": 52,
      "font": 22,
-     "color": "rgb(62, 58, 47)",
+     "color": "rgb(9, 47, 41)",
      "text": "LA CONCLUSION"
     },
     {
@@ -816,7 +756,7 @@
      "w": 920,
      "h": 156.875,
      "font": 74,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "Avant le bouton, il y a le plan."
     },
     {
@@ -826,7 +766,7 @@
      "w": 920,
      "h": 93.59375,
      "font": 36,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "C'est l'étape 5 du kit Mon Plan Valoris : prêt à investir ? Calcule d'"
     },
     {
@@ -842,21 +782,11 @@
     {
      "role": "brand",
      "x": 201.5,
-     "y": 62,
-     "w": 312.8125,
-     "h": 40,
-     "font": 40,
-     "color": "rgb(43, 36, 32)",
-     "text": "VALORISLAB"
-    },
-    {
-     "role": "brand",
-     "x": 201.5,
-     "y": 110,
-     "w": 312.8125,
+     "y": 107.453125,
+     "w": 330,
      "h": 28,
      "font": 22,
-     "color": "rgb(142, 106, 44)",
+     "color": "rgb(125, 91, 41)",
      "text": "Finance Belgique"
     },
     {
@@ -866,7 +796,7 @@
      "w": 163.171875,
      "h": 64,
      "font": 30,
-     "color": "rgb(43, 36, 32)",
+     "color": "rgb(9, 47, 41)",
      "text": "07 / 07"
     },
     {
@@ -876,7 +806,7 @@
      "w": 542.09375,
      "h": 33,
      "font": 20,
-     "color": "rgb(74, 64, 56)",
+     "color": "rgb(59, 77, 72)",
      "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
     }
    ],
@@ -890,7 +820,7 @@
   "scale": 1,
   "overflow": false,
   "scene": "ia-v8-ordre-bourse-a",
-  "bytes": 268111,
+  "bytes": 282535,
   "W": 1080,
   "H": 1350,
   "boxes": [
@@ -901,7 +831,7 @@
     "w": 579.875,
     "h": 52,
     "font": 22,
-    "color": "rgb(62, 58, 47)",
+    "color": "rgb(9, 47, 41)",
     "text": "ACHETER UNE ACTION · LE BON ORDRE"
    },
    {
@@ -911,7 +841,7 @@
     "w": 920,
     "h": 292.546875,
     "font": 92,
-    "color": "rgb(43, 36, 32)",
+    "color": "rgb(9, 47, 41)",
     "text": "Tu cliques sur « Acheter ». Mais à quel prix ?"
    },
    {
@@ -921,27 +851,17 @@
     "w": 920,
     "h": 48.234375,
     "font": 36,
-    "color": "rgb(74, 64, 56)",
+    "color": "rgb(59, 77, 72)",
     "text": "Deux types d'ordre, deux résultats très différents."
    },
    {
     "role": "brand",
     "x": 201.5,
-    "y": 62,
-    "w": 312.8125,
-    "h": 40,
-    "font": 40,
-    "color": "rgb(43, 36, 32)",
-    "text": "VALORISLAB"
-   },
-   {
-    "role": "brand",
-    "x": 201.5,
-    "y": 110,
-    "w": 312.8125,
+    "y": 107.453125,
+    "w": 330,
     "h": 28,
     "font": 22,
-    "color": "rgb(142, 106, 44)",
+    "color": "rgb(125, 91, 41)",
     "text": "Finance Belgique"
    },
    {
@@ -951,7 +871,7 @@
     "w": 542.09375,
     "h": 33,
     "font": 20,
-    "color": "rgb(74, 64, 56)",
+    "color": "rgb(59, 77, 72)",
     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
    }
   ]

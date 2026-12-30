@@ -16,7 +16,7 @@
 @font-face{font-family:C;font-weight:500;font-style:italic;src:url(../fonts/cormorant-garamond-latin-500-italic.woff2)}
 @font-face{font-family:C;font-weight:600;font-style:italic;src:url(../fonts/cormorant-garamond-latin-600-italic.woff2)}
 @font-face{font-family:C;font-weight:600;src:url(../fonts/cormorant-garamond-latin-600-normal.woff2)}
-:root{--s:1;--iv:250,246,239;--ink:#2B2420;--mute:#4A4038;--gold:#8E6A2C;--gold-l:#C9A86E;--pill:rgba(228,226,211,.92);
+:root{--s:1;--iv:250,246,239;--ink:#092F29;--mute:#3B4D48;--gold:#967036;--gold-d:#7D5B29;--gold-l:#D3B98A;--pill:rgba(233,227,211,.94);
   --glass:rgba(255,253,248,.88);--right:{{ 56 if (veil in ["top","soft","none"] or s.type in ["cover","hook"] and not photo_src) else 0 }}px}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:{{ W }}px;height:{{ H }}px;overflow:hidden}
@@ -30,15 +30,16 @@ body{font-family:O,sans-serif;color:var(--ink);position:relative;
 .veil.soft{background:linear-gradient(180deg,rgba(var(--iv),.96) 0,rgba(var(--iv),.9) 58%,rgba(var(--iv),.55) 82%,rgba(var(--iv),.35) 100%)}
 .head{position:absolute;left:56px;right:56px;top:48px;height:104px;display:flex;align-items:center;gap:22px}
 .head img{width:100px;height:100px;object-fit:contain}
+.head img.wm{display:block;width:330px;height:auto}
 .head .sep{width:1.5px;height:66px;background:var(--gold-l)}
 .brand b{display:block;font-weight:400;font-size:40px;letter-spacing:.2em;line-height:1}
-.brand span{display:block;margin-top:8px;font-weight:400;font-size:22px;letter-spacing:.16em;color:var(--gold)}
+.brand span{display:block;margin-top:8px;font-weight:400;font-size:22px;letter-spacing:.16em;color:var(--gold-d)}
 .count{margin-left:auto;border:1.5px solid var(--gold-l);background:rgba(var(--iv),.82);border-radius:999px;padding:12px 30px;font-size:30px;font-weight:400;letter-spacing:.04em}
 .hair{position:absolute;left:56px;right:56px;top:172px;height:1.5px;background:linear-gradient(90deg,var(--gold-l),rgba(201,168,110,.15))}
 #main{position:absolute;left:56px;right:{{ 104 if veil in ["top","soft","none"] else 456 }}px;top:212px;bottom:{{ 214 }}px;display:flex;flex-direction:column;overflow:visible}
 body.t-cover #main,body.t-hook #main{right:{{ 104 if veil in ["top","soft","none"] else 450 }}px}
 .pill{align-self:flex-start;display:inline-flex;align-items:center;gap:14px;background:var(--pill);border-radius:999px;padding:12px 30px;
-  font-weight:600;font-size:calc(22px * var(--s));letter-spacing:.16em;text-transform:uppercase;color:#3E3A2F;margin-bottom:34px;white-space:nowrap}
+  font-weight:600;font-size:calc(22px * var(--s));letter-spacing:.16em;text-transform:uppercase;color:#092F29;margin-bottom:34px;white-space:nowrap}
 .title{font-weight:500;font-size:calc({{ 92 if s.type in ["cover","hook"] else 74 }}px * var(--s));line-height:1.06;letter-spacing:-.02em}
 .title em{font-style:normal;color:var(--gold);display:block}
 .title br+em,.title em.nl{display:block}
@@ -56,17 +57,17 @@ body.t-cover #main,body.t-hook #main{right:{{ 104 if veil in ["top","soft","none
 .card .t span{display:block;margin-top:6px;font-size:calc(32px * var(--s));color:var(--mute)}
 .card .v{flex:none;background:var(--pill);border-radius:999px;padding:8px 24px;font-weight:600;font-size:calc(36px * var(--s));white-space:nowrap}
 .card.out{opacity:.62}.card.out .v{text-decoration:line-through}
-.card.win{border-color:var(--gold);box-shadow:0 0 0 3px rgba(142,106,44,.25),0 16px 40px rgba(90,70,40,.12)}
+.card.win{border-color:var(--gold);box-shadow:0 0 0 3px rgba(150,112,54,.25),0 16px 40px rgba(90,70,40,.12)}
 .qbox{background:var(--pill);border-radius:30px;padding:26px 34px;display:flex;gap:24px;align-items:center;font-family:C;font-style:italic;font-weight:600;
   font-size:calc(42px * var(--s));line-height:1.2}
 .qbox i{flex:none;width:2px;align-self:stretch;background:var(--gold)}
 .big{font-weight:600;font-size:calc(150px * var(--s));letter-spacing:-.04em;line-height:1;color:var(--gold);white-space:nowrap}
 .big-l{font-size:calc(34px * var(--s));color:var(--mute);margin-top:8px}
 .recap{background:var(--glass);border:1.5px solid rgba(201,168,110,.75);border-radius:30px;padding:30px 36px;display:flex;flex-direction:column;gap:16px}
-.recap .sh{font-size:22px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.recap .sh{font-size:22px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-d)}
 .recap div.r{display:flex;gap:18px;align-items:baseline;font-size:calc(36px * var(--s));font-weight:500;line-height:1.25}.recap div.r b{color:var(--gold)}
 .receipt{width:600px;background:#fff;border-radius:22px;padding:30px 36px 32px;box-shadow:0 26px 60px rgba(90,70,40,.16)}
-.rh{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:22px;color:var(--gold);padding-bottom:16px;border-bottom:1.5px solid #EDE3D3}
+.rh{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:22px;color:var(--gold-d);padding-bottom:16px;border-bottom:1.5px solid #EDE3D3}
 .rr,.rt{display:flex;justify-content:space-between;gap:20px;font-size:30px;padding:12px 0}.rr{border-bottom:1px solid #F1EADC}
 .rt{font-weight:600;font-size:38px;padding-top:20px}.rt span:last-child{background:var(--pill);border-radius:14px;padding:2px 16px}
 .phone{width:470px;height:560px;border-radius:64px;background:#1b1a18;padding:12px;box-shadow:0 34px 70px rgba(60,45,25,.22)}
@@ -78,29 +79,29 @@ body.t-cover #main,body.t-hook #main{right:{{ 104 if veil in ["top","soft","none
 .chead b{display:block;font-size:26px;font-weight:600}.chead span{font-size:18px;color:#6c6257}
 .msg{max-width:84%;font-size:30px;line-height:1.28;padding:14px 20px;border-radius:24px;margin:0 6px 12px 4px;width:fit-content}
 .msg.them{background:#fff;border-bottom-left-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
-.msg.me{background:#8E6A2C;color:#fff;margin-left:auto;border-bottom-right-radius:8px}
+.msg.me{background:#967036;color:#fff;margin-left:auto;border-bottom-right-radius:8px}
 .msg.flag{outline:3px solid var(--gold-l);outline-offset:3px}
 .note{margin-top:22px;font-family:C;font-style:italic;font-size:calc(30px * var(--s));color:var(--mute);line-height:1.3}
 .source{margin-top:14px;font-size:22px;color:var(--mute)}
 .fict{position:absolute;left:56px;bottom:214px;background:rgba(var(--iv),.86);border:1px solid var(--gold-l);border-radius:999px;font-size:22px;color:var(--mute);padding:8px 20px}
 .foot{position:absolute;left:56px;bottom:176px;font-size:20px;color:var(--mute);letter-spacing:.02em;background:rgba(var(--iv),.7);border-radius:999px;padding:4px 14px}
 .cta{display:inline-flex;align-self:flex-start;align-items:center;gap:20px;margin-top:40px;color:#FAF6EF;border-radius:999px;padding:22px 40px 22px 30px;
-  background:linear-gradient(180deg,#A8803A 0,#7E5D24 100%);box-shadow:0 18px 40px rgba(110,80,30,.32),inset 0 1px 0 rgba(255,255,255,.35);font-weight:600;font-size:calc(38px * var(--s))}
+  background:#092F29;box-shadow:0 18px 40px rgba(9,47,41,.28);font-weight:600;font-size:calc(38px * var(--s))}
 .cta svg{width:44px;height:44px}
 .cta-line{font-size:calc(36px * var(--s));line-height:1.3;color:var(--mute)}.cta-line strong{color:var(--ink);font-weight:600}
 /* graphiques (27/12/2026) : barres, courbe, deux prix */
 .chart{background:var(--glass);border:1.5px solid rgba(201,168,110,.75);border-radius:30px;padding:34px 36px}
 .brow{margin-bottom:26px}.brow:last-child{margin-bottom:0}
 .brow .bl{display:flex;justify-content:space-between;gap:20px;font-size:32px;color:var(--mute);margin-bottom:10px}.brow .bl b{color:var(--ink);font-weight:600;font-size:36px}
-.brow .bt{height:24px}.brow .bt i{display:block;height:100%;background:#B08A48;border-radius:0 4px 4px 0}.brow.hl .bt i{background:#7E5D24}
-.chart svg{display:block;width:100%;overflow:visible}.chart svg text{font-family:O;fill:#4A4038;font-size:30px}.chart svg text.k{fill:#2B2420;font-weight:600;font-size:38px}
+.brow .bt{height:24px}.brow .bt i{display:block;height:100%;background:#B99A66;border-radius:0 4px 4px 0}.brow.hl .bt i{background:#092F29}
+.chart svg{display:block;width:100%;overflow:visible}.chart svg text{font-family:O;fill:#3B4D48;font-size:30px}.chart svg text.k{fill:#092F29;font-weight:600;font-size:38px}
 .book{display:flex;gap:24px}.book div{flex:1;background:var(--glass);border:1.5px solid rgba(201,168,110,.75);border-radius:30px;padding:32px 34px}
 .book span{display:block;font-size:32px;color:var(--mute)}.book b{display:block;font-weight:600;font-size:84px;letter-spacing:-.03em;margin:10px 0;white-space:nowrap}
 </style></head>
 {% set v = s.visual or {} %}
 <body class="t-{{ s.type }}">
 {% if photo_src %}<div class="photo"><img src="{{ photo_src }}" alt=""></div><div class="veil {{ veil }}"></div>{% endif %}
-<div class="head"><img src="{{ emblem }}" alt=""><div class="sep"></div><div class="brand"><b>VALORISLAB</b><span>Finance Belgique</span></div>
+<div class="head"><img src="{{ emblem }}" alt=""><div class="sep"></div><div class="brand"><img class="wm" src="../assets/logo-2027-nom.png" alt="VALORISLAB"><span>Finance Belgique</span></div>
   {% if s.type != "hook" %}<div class="count">{{ "%02d"|format(i) }} / {{ "%02d"|format(n) }}</div>{% endif %}</div>
 <div class="hair"></div>
 <div id="main">
@@ -134,7 +135,7 @@ body.t-cover #main,body.t-hook #main{right:{{ 104 if veil in ["top","soft","none
     {% if s.steps %}{% for it in s.steps %}<div class="card"><div class="l">{{ it.icon or loop.index }}</div><div class="bar"></div><div class="t"><b>{{ it.title|md }}</b>{% if it.sub %}<span>{{ it.sub|md }}</span>{% endif %}</div>{% if it.value %}<div class="v">{{ it.value }}</div>{% endif %}</div>{% endfor %}{% endif %}
     {% if s.big %}<div><div class="big">{{ s.big.value }}</div>{% if s.big.label %}<div class="big-l">{{ s.big.label|md }}</div>{% endif %}</div>{% endif %}
     {% if s.bars %}<div class="chart">{% for r in s.bars %}<div class="brow{% if r.hl %} hl{% endif %}"><div class="bl"><span>{{ r.label }}</span><b>{{ r.value }}</b></div><div class="bt"><i style="width:{{ r.pct }}%"></i></div></div>{% endfor %}</div>{% endif %}
-    {% if s.line %}<div class="chart"><svg viewBox="0 0 840 {{ s.line.h or 460 }}"><line x1="0" x2="840" y1="{{ s.line.base }}" y2="{{ s.line.base }}" stroke="#D9CBB0" stroke-width="1.5"/><polyline points="{{ s.line.points }}" fill="none" stroke="#8E6A2C" stroke-width="5" stroke-linejoin="round"/>{% for d in s.line.dots %}<circle cx="{{ d.x }}" cy="{{ d.y }}" r="10" fill="#8E6A2C" stroke="#FFFDF8" stroke-width="4"/>{% endfor %}{% for x in s.line.texts %}<text x="{{ x.x }}" y="{{ x.y }}" text-anchor="{{ x.a or 'start' }}"{% if x.k %} class="k"{% endif %}>{{ x.t }}</text>{% endfor %}</svg></div>{% endif %}
+    {% if s.line %}<div class="chart"><svg viewBox="0 0 840 {{ s.line.h or 460 }}"><line x1="0" x2="840" y1="{{ s.line.base }}" y2="{{ s.line.base }}" stroke="#D9CBB0" stroke-width="1.5"/><polyline points="{{ s.line.points }}" fill="none" stroke="#967036" stroke-width="5" stroke-linejoin="round"/>{% for d in s.line.dots %}<circle cx="{{ d.x }}" cy="{{ d.y }}" r="10" fill="#967036" stroke="#FFFDF8" stroke-width="4"/>{% endfor %}{% for x in s.line.texts %}<text x="{{ x.x }}" y="{{ x.y }}" text-anchor="{{ x.a or 'start' }}"{% if x.k %} class="k"{% endif %}>{{ x.t }}</text>{% endfor %}</svg></div>{% endif %}
     {% if s.book %}<div class="book">{% for b in s.book %}<div><span>{{ b.head }}</span><b>{{ b.value }}</b><span>{{ b.sub }}</span></div>{% endfor %}</div>{% endif %}
     {% if s.recap %}<div class="recap"><div class="sh">{{ s.recap.head or "À enregistrer" }}</div>{% for r in s.recap['items'] %}<div class="r"><b>✓</b><span>{{ r|md }}</span></div>{% endfor %}</div>{% endif %}
     {% if s.qbox %}<div class="qbox"><i></i><span>{{ s.qbox|md }}</span></div>{% endif %}

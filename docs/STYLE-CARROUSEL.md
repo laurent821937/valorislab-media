@@ -7,7 +7,7 @@ Modèles fournis par Laurent : `kit/assets/references/carrousel-v8/ref-01.jpg` �
 - **Voile ivoire** côté texte (`veil` : `side` = gauche, par défaut avec le protagoniste ; `top` = haut, pour une scène d'objets ; `soft` = voile plein, rare).
 - **En-tête** : emblème V doré + filet + « VALORISLAB » (capitales espacées) / « Finance Belgique » (or), compteur « 01 / 07 » dans une pilule à bord or, filet or sous l'en-tête.
 - **Pastille de rubrique** (beige, capitales espacées) : sur la couverture le `tag` (« INVESTIR EN BOURSE · LE PREMIER PAS »), ensuite le `kicker` de l'arc (« LE BLOCAGE », « LE CONTRE-PIED », « LA RÉALITÉ », « LA MÉTHODE », « LE DÉCLIC », « LA CONCLUSION »).
-- **Titre** Outfit Medium, casse de phrase, noir encre `#2B2420` ; la partie entre `*…*` passe **en or `#8E6A2C` sur sa propre ligne** (le contre-pied, la chute). Couverture 92 px (80 minimum, 5 lignes maximum), intérieur 74 px.
+- **Titre** Outfit Medium, casse de phrase, vert profond `#092F29` ; la partie entre `*…*` passe **en bronze `#967036` sur sa propre ligne** (le contre-pied, la chute). Couverture 92 px (80 minimum, 5 lignes maximum), intérieur 74 px.
 - **Filet or court**, puis le **sous-texte** Outfit Regular 36 px (gras = encre) ou une **citation** en Cormorant italique (`quote`, `qbox`, `note`).
 - **Cartes vitrées** (`steps`, `options`) : fond ivoire translucide, bord or, carré beige avec numéro ou lettre, filet or vertical, pastille de valeur à droite. Aussi : `recap`, `receipt`, `phone` + `messages` (conversation fictive, bulle `flag` cerclée d'or), `big`.
 - **Pied** discret : « valorislab.be · Contenu éducatif, pas un conseil financier » (au-dessus de la zone TikTok de 160 px).

@@ -504,7 +504,7 @@ def render_v8(c, a):
             report["warnings"].append(f"slide {i} : {words(txt)} mots (une idée par slide, 32 mots maximum hors bulles)")
     tmp = pathlib.Path(tempfile.mkdtemp(dir=KIT / "templates"))
     tmp_html = KIT / "templates" / "_render.html"
-    emblem = "../assets/logo-emblem.webp"
+    emblem = "../assets/logo-2027-embleme.png"  # logo officiel (Laurent, 30/12/2026)
 
     def shoot(page, s, i, nn, name):
         hx, hy = halo_for(f"{cid}-{name}")
