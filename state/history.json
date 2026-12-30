@@ -1109,7 +1109,7 @@
      "id": "6b30307e08ffecf39ea3aaa1",
      "dueAt": "2026-12-30T18:06:00+01:00",
      "format": "reel",
-     "file": "media/2026/12/reels/2026-12-30-bitcoin-233.mp4"
+     "file": "media/2026/12/reels/2026-12-30-bitcoin-233-premium.mp4"
     },
     "facebook": {
      "id": "6b303084eecc05c0d3adc07c",
@@ -1144,7 +1144,7 @@
      "id": "6b303090b240e18b871eb067",
      "dueAt": "2026-12-31T10:51:00+01:00",
      "format": "reel",
-     "file": "media/2026/12/reels/2026-12-31-ordre-prix.mp4"
+     "file": "media/2026/12/reels/2026-12-31-ordre-prix-premium.mp4"
     },
     "facebook": {
      "id": "6b3030976a8dfd2bf765cc01",
@@ -1840,6 +1840,24 @@
    "content_id": "v8-ordre-bourse-a",
    "reference": false,
    "note": "charte v8 premium Bruxelles"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "ia-v8-reel-acheter-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-reel-acheter-a",
+   "reference": true,
+   "note": "scène pour Reel Instagram"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "ia-v8-reel-bitcoin-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-reel-bitcoin-b",
+   "reference": true,
+   "note": "scène pour Reel Instagram"
   }
  ]
 }
