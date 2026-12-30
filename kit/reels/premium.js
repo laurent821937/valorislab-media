@@ -6,6 +6,9 @@ const io5 = x => { x = cl(x); return x < .5 ? 16 * x ** 5 : 1 - Math.pow(-2 * x 
 const spring = x => x <= 0 ? 0 : 1 - Math.exp(-6.2 * x) * Math.cos(7.5 * x);
 const seg = (t, a, d) => out5((t - a) / d), mid = (t, a, d) => io5((t - a) / d), lin = (t, a, d) => cl((t - a) / d);
 const nf = (x, n = 0) => x.toLocaleString('fr-FR', {minimumFractionDigits: n, maximumFractionDigits: n}).replace(/[\u202f\u00a0]/g, '\u00a0');
+// compteurs : le texte ne change qu'une fois par image, jamais dans les sous-images du flou de mouvement
+let NOW = 0;
+const txt = (q, s) => { const e = $(q), f = Math.floor(NOW * 30 + .001); if (e._f !== f) { e._f = f; e.textContent = s; } };
 const css = (q, o) => Object.assign((typeof q == 'string' ? $(q) : q).style, o);
 
 // titre : chaque ligne sort de son masque
@@ -31,6 +34,7 @@ function btn(q, t, a) {
 }
 // scènes : la sortante monte et se floute, l'entrante arrive déjà en mouvement
 function scenes(t, L) {
+  NOW = t;
   L.forEach(([q, a, b], i) => {
     const last = i == L.length - 1, o = last ? 0 : Math.pow(lin(t, b - .38, .38), 2.2), on = t >= a - .001 && (last || t < b);
     css(q, {opacity: on ? 1 - o : 0, visibility: on ? 'visible' : 'hidden', transform: `translateY(${-150 * o}px) scale(${1 - .03 * o})`, filter: o > 0 ? `blur(${14 * o}px)` : 'none'});
