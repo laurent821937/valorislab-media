@@ -1,5 +1,11 @@
 # Stratégie éditoriale VALORISLAB (validée par Laurent le 27/10/2026, ligne éditoriale refondue le 20/11/2026, **humanisée le 05/12/2026**)
 
+## Stratégie par réseau (Laurent, 30/12/2026, prime sur tout le reste)
+
+- **Facebook et TikTok : carrousels.** **Instagram : Reels en priorité, plus de carrousel.** 1 à 2 Reels par semaine, sur des sujets techniques Bourse et Crypto.
+- **Reel** : vidéo verticale 1080 × 1920, environ 24 s, animée (courbe, chiffres, prix qui bougent), accroche dans la première seconde, compréhensible sans le son, texte hors des zones de l'interface (rien d'important sous y 1550). Fichier `kit/reels/<date>-<slug>.html` (`base.css`, `base.js`), planche de contrôle puis rendu : `python3 kit/reels/render_reel.py <html> media/<AAAA>/<MM>/reels/<date>-<slug>.mp4`. Modèles : `2026-12-30-bitcoin-233.html`, `2026-12-31-ordre-prix.html`.
+- **Buffer** : `upload_asset` (url raw GitHub, `name` en .mp4), puis `assets: [{video: {id}}]`, `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `schedulingType: notification` (Laurent ajoute la musique). Légende sans renvoi à une slide.
+
 ## Retour de Laurent du 27/12/2026 : sujets techniques Bourse et Crypto, visuels jamais répétés (prime sur tout le reste)
 
 - **Les sujets CONFIANCE et ACQUISITION sont des sujets techniques Bourse ou Crypto**, expliqués simplement : fonctionnement des ordres, frais, risque, taille de position, ETF, sécurité et agrément des plateformes, volatilité… Cette règle annule « Plus aucun post technique » de la ligne v8.1. Plus de sujet « budget du quotidien » comme sujet principal ; le kit reste l'appel à l'action de la dernière slide.
