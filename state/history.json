@@ -1155,6 +1155,87 @@
      "dueAt": "2027-01-03T09:41:00+01:00"
     }
    }
+  },
+  {
+   "id": "2027-01-04-performance-date-depart",
+   "date": "2027-01-04",
+   "source": "auto",
+   "pillar": "crypto",
+   "theme": "avant-investir",
+   "serie": "confiance-methode",
+   "topic": "Lire une performance affichée : même crypto (ether), même date d'arrivée (22/08/2025), +228 % depuis le 08/04/2025 ou +0,4 % depuis le 08/11/2021 ; au 23/05/2026, −56 % depuis ce même sommet ; règle FSMA des 5 dernières années dans la publicité des produits financiers",
+   "keywords": [
+    "performance",
+    "rendement affiché",
+    "publicité crypto",
+    "FSMA",
+    "date de départ"
+   ],
+   "hook_style": "comparaison",
+   "buffer": {
+    "tiktok": {
+     "id": "6b376a67bb0f54f22d540e7e",
+     "dueAt": "2027-01-04T09:34:00+01:00"
+    },
+    "facebook": {
+     "id": "6b376a6e1ce30ac4b7ecc50e",
+     "dueAt": "2027-01-06T09:54:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2027-01-04-dividende-cours-baisse",
+   "date": "2027-01-04",
+   "source": "auto",
+   "pillar": "bourse",
+   "theme": "avant-investir",
+   "serie": "acquisition",
+   "topic": "Dividende : pourquoi le cours baisse le jour du détachement (exemple fictif : 50 actions à 40 € = 2 000 €, dividende de 2 € par action = 100 €, cours 38 €, précompte mobilier 30 % = 30 €, total 1 970 €)",
+   "keywords": [
+    "dividende",
+    "date de détachement",
+    "précompte mobilier",
+    "actions",
+    "rendement"
+   ],
+   "hook_style": "contre-pied",
+   "buffer": {
+    "facebook": {
+     "id": "6b376a755871fb99d5511141",
+     "dueAt": "2027-01-07T09:26:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b376a7b392b2fb2d398c806",
+     "dueAt": "2027-01-09T08:36:00+01:00"
+    }
+   }
+  },
+  {
+   "id": "2027-01-04-stablecoin-pas-stable",
+   "date": "2027-01-04",
+   "source": "auto",
+   "pillar": "crypto",
+   "theme": "avant-investir",
+   "serie": "acquisition",
+   "topic": "Stablecoin : ce qu'il garantit et ce qu'il ne garantit pas ; TerraUSD de 1 $ à presque zéro en quelques jours (mai 2022, BRI), plus de 40 milliards $ de pertes (ministère américain de la Justice) ; USDC à 0,97 $ le 11/03/2023 (Coin Metrics) ; remboursement à la valeur nominale prévu par MiCA, art. 49",
+   "keywords": [
+    "stablecoin",
+    "TerraUSD",
+    "USDC",
+    "MiCA",
+    "réserves"
+   ],
+   "hook_style": "mythe",
+   "buffer": {
+    "facebook": {
+     "id": "6b376a82392b2fb2d398c8a5",
+     "dueAt": "2027-01-08T08:45:00+01:00"
+    },
+    "tiktok": {
+     "id": "6b376a8957624d7ef7a43752",
+     "dueAt": "2027-01-10T09:41:00+01:00"
+    }
+   }
   }
  ],
  "ai_decors": [

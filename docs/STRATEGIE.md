@@ -235,6 +235,7 @@ Chaque contenu reçoit une note sur 100, calculée et justifiée dans le champ `
 
 ### Angles et exemples chiffrés déjà publiés (ne pas réutiliser avant 120 jours)
 Un même exemple chiffré, une même comparaison ou une même statistique qu'un post récent est un doublon, même si le titre change.
+- Semaine du 04/01/2027 (v8) : performance affichée (ether, +228 % ou +0,4 % au 22/08/2025, 1 000 $ → 1 439 $ ou 440 $ au 23/05/2026, 5 ans minimum FSMA) ; dividende (fictif 50 actions à 40 €, 100 € versés, total 1 970 €, image de la galette) ; stablecoin (TerraUSD 1 $ → presque 0, 40 milliards $, USDC 0,97 $, MiCA art. 49).
 - Semaine du 28/12/2026 (v8) : plateforme crypto agréée (MiCA, 1er juillet 2026, 6 prestataires signalés par la FSMA, registre ESMA) ; Bitcoin −77 % (1 000 $ → 233 $, +329 %, 28 mois, effet de 5, 20 ou 50 % en crypto) ; ordre au marché ou à cours limité (fictif 49,90 / 50,10 €, 20 actions, écart 38 €).
 - Semaine du 21/12/2026 (v8) : prêter de l'argent à un proche (fictif 600 € sur 1 500 € = 40 % du coussin ; 24 h, coussin intouchable, tout écrire) ; appli bancaire qu'on n'ose plus ouvrir (10 minutes, 3 chiffres, 5 minutes le dimanche) ; « il faut beaucoup d'argent pour investir » (fictif 2 300 € − 2 150 € = 150 €, dont 50 € investis et 100 € au coussin).
 - Semaine du 14/12/2026 (v8) : faux crédit avant les fêtes (FSMA 28/10/2026, 34 faux prêteurs, conversation fictive 2 000 € / 150 € de frais) ; argent dans le couple (prorata fictif 2 400 € et 1 600 € = 60 % / 40 %) ; envie de crypto au repas de Noël (attendre 7 jours, erreur Crypto n° 2).
