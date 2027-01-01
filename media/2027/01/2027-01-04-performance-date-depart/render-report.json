@@ -1,0 +1,799 @@
+{
+ "id": "2027-01-04-performance-date-depart",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2027/01/2027-01-04-performance-date-depart/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-performance-date-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 303384,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 405.171875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "PERFORMANCE · LE PIÈGE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 574,
+     "h": 390.0625,
+     "font": 92,
+     "color": "rgb(9, 47, 41)",
+     "text": "Même crypto. Même jour. +228 % ou 0 % ?"
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 754.5625,
+     "w": 574,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Les deux chiffres sont vrais. Voici le tour de magie."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-performance-date-depart/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 0.92,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 137497,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 147.421875,
+     "h": 49,
+     "font": 20.24,
+     "color": "rgb(9, 47, 41)",
+     "text": "LA PUB"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 295,
+     "w": 920,
+     "h": 144.3125,
+     "font": 68.08,
+     "color": "rgb(9, 47, 41)",
+     "text": "On te montre +228 %."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 505.8125,
+     "w": 920,
+     "h": 44.375,
+     "font": 33.12,
+     "color": "rgb(59, 77, 72)",
+     "text": "L'ether, une crypto, en un peu plus de 4 mois. Le calcul est juste."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 590.1875,
+     "w": 920,
+     "h": 472.84375,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "1 471 $ 4 831 $ 8 avril 2025 22 août 2025"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 1077.03125,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(59, 77, 72)",
+     "text": "Source : Coin Metrics, prix quotidiens en dollars"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-performance-date-depart/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 153814,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 284.4375,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LE HORS-CHAMP"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Recule le départ : +0,4 %."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 48.234375,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Même jour d'arrivée, départ au sommet de 2021."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 609.609375,
+     "w": 920,
+     "h": 472.84375,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "4 811 $ 4 831 $ 8 nov. 2021 22 août 2025"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 1096.453125,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(59, 77, 72)",
+     "text": "Source : Coin Metrics, prix quotidiens en dollars"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-performance-date-depart/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 159181,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 180.671875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LA SUITE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Attends 9 mois : tout change encore."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 48.234375,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "1 000 $ placés au départ valaient, le 23 mai 2026 :"
+    },
+    {
+     "role": "stat",
+     "x": 828.359375,
+     "y": 644.609375,
+     "w": 110.640625,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "1 439 $"
+    },
+    {
+     "role": "stat",
+     "x": 843.8125,
+     "y": 749.609375,
+     "w": 95.1875,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "440 $"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 609.609375,
+     "w": 920,
+     "h": 254,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "Départ : 8 avril 2025 1 439 $ Départ : 8 novembre 2021 440 $"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 885.609375,
+     "w": 920,
+     "h": 39,
+     "font": 30,
+     "color": "rgb(59, 77, 72)",
+     "text": "Dernières données disponibles : 23/05/2026. Avant frais et impôts."
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 938.609375,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(59, 77, 72)",
+     "text": "Source : Coin Metrics, calculs VALORISLAB"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 644.609375,
+     "w": 290.5,
+     "h": 45,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "Départ : 8 avril 2025"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 749.609375,
+     "w": 365.703125,
+     "h": 45,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "Départ : 8 novembre 2021"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-performance-date-depart/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 152527,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 188.671875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LA RÈGLE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Dans une pub, les dates comptent."
+    },
+    {
+     "role": "stat",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 150,
+     "font": 150,
+     "color": "rgb(150, 112, 54)",
+     "text": "5 ans"
+    },
+    {
+     "role": "statLabel",
+     "x": 56,
+     "y": 652.875,
+     "w": 920,
+     "h": 129,
+     "font": 34,
+     "color": "rgb(59, 77, 72)",
+     "text": "C'est le minimum à montrer quand la pub d'un produit financier cite un"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 803.875,
+     "w": 920,
+     "h": 39,
+     "font": 30,
+     "color": "rgb(59, 77, 72)",
+     "text": "Ou toute la vie du produit, s'il a moins de 5 ans."
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 856.875,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(59, 77, 72)",
+     "text": "Source : FSMA, circulaire 2015_16"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-performance-date-depart/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 126223,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Pas de dates ? Pas de valeur."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 273,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "À DEMANDER À CHAQUE FOIS ✓ Depuis quelle date ? ✓ Jusqu'à quelle date "
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 569.875,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "✓ Depuis quelle date ?"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 630.875,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "✓ Jusqu'à quelle date ?"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 691.875,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "✓ Et sur 5 ans, ça donne quoi ?"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-performance-date-depart/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-performance-date-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 295592,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Un vrai chiffre peut mentir."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 568,
+     "h": 187.1875,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "C'est l'étape 5 du kit Mon Plan Valoris : prêt à investir ? Chez VALOR"
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 748.5625,
+     "w": 420.609375,
+     "h": 92,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Kit gratuit en bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "fb": {
+  "file": "media/2027/01/2027-01-04-performance-date-depart/fb-01.jpg",
+  "scale": 1,
+  "overflow": false,
+  "scene": "ia-v8-performance-date-a",
+  "bytes": 300919,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 405.171875,
+    "h": 52,
+    "font": 22,
+    "color": "rgb(9, 47, 41)",
+    "text": "PERFORMANCE · LE PIÈGE"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 298,
+    "w": 574,
+    "h": 390.0625,
+    "font": 92,
+    "color": "rgb(9, 47, 41)",
+    "text": "Même crypto. Même jour. +228 % ou 0 % ?"
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 754.5625,
+    "w": 574,
+    "h": 96.46875,
+    "font": 36,
+    "color": "rgb(59, 77, 72)",
+    "text": "Les deux chiffres sont vrais. Voici le tour de magie."
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 107.453125,
+    "w": 330,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(125, 91, 41)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(59, 77, 72)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

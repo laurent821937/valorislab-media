@@ -1,0 +1,216 @@
+{
+ "date": "2027-01-04",
+ "charte": "v8",
+ "format": "ARC",
+ "bg": "light",
+ "theme": "avant-investir",
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 5,
+  "title": "prêt à investir ?"
+ },
+ "id": "2027-01-04-stablecoin-pas-stable",
+ "tag": "Crypto · Stablecoin",
+ "pillar": "crypto",
+ "serie": "acquisition",
+ "topic": "Stablecoin : ce qu'il garantit et ce qu'il ne garantit pas ; TerraUSD de 1 $ à presque zéro en quelques jours (mai 2022, BRI), plus de 40 milliards $ de pertes (ministère américain de la Justice) ; USDC à 0,97 $ le 11/03/2023 (Coin Metrics) ; remboursement à la valeur nominale prévu par MiCA, art. 49",
+ "keywords": [
+  "stablecoin",
+  "TerraUSD",
+  "USDC",
+  "MiCA",
+  "réserves"
+ ],
+ "seo": {
+  "keyword": "stablecoin",
+  "secondary": [
+   "crypto",
+   "dollar"
+  ],
+  "cluster": "crypto-securite"
+ },
+ "hook_style": "mythe",
+ "cta_photo": "ia-v8-stablecoin-peg-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "« Ça vaudra toujours 1 $. » *Puis presque zéro.*",
+   "subtitle": "Cette crypto était vendue comme « stable ».",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-stablecoin-peg-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "Le mot",
+   "photo": null,
+   "title": "Son nom : *un stablecoin.*",
+   "body": "Une crypto conçue pour suivre une monnaie, souvent le dollar. Beaucoup y garent leur argent entre deux achats.",
+   "qbox": "1 jeton = 1 $. En théorie."
+  },
+  {
+   "type": "text",
+   "kicker": "Mai 2022",
+   "photo": null,
+   "title": "TerraUSD : *quelques jours ont suffi.*",
+   "bars": [
+    {
+     "label": "Avant",
+     "value": "1 $",
+     "pct": 100
+    },
+    {
+     "label": "Quelques jours plus tard",
+     "value": "presque 0 $",
+     "pct": 2,
+     "hl": true
+    }
+   ],
+   "body": "Plus de **40 milliards de dollars** perdus par les investisseurs, avec la crypto liée.",
+   "source": "Banque des règlements internationaux ; Justice américaine"
+  },
+  {
+   "type": "text",
+   "kicker": "Mars 2023",
+   "photo": null,
+   "title": "L'USDC aussi *a été secoué.*",
+   "line": {
+    "h": 360,
+    "base": 300,
+    "points": "20.0,81.6 100.0,82.1 180.0,81.1 260.0,81.3 340.0,100.0 420.0,247.9 500.0,127.7 580.0,87.8 660.0,84.4 740.0,82.3 820.0,82.7",
+    "dots": [
+     {
+      "x": 420.0,
+      "y": 247.9
+     }
+    ],
+    "texts": [
+     {
+      "x": 20,
+      "y": 40,
+      "t": "1 $",
+      "k": 1
+     },
+     {
+      "x": 450,
+      "y": 252,
+      "t": "0,97 $",
+      "k": 1
+     },
+     {
+      "x": 0,
+      "y": 348,
+      "t": "6 mars"
+     },
+     {
+      "x": 840,
+      "y": 348,
+      "t": "16 mars 2023",
+      "a": "end"
+     }
+    ]
+   },
+   "body": "Une partie de ses réserves était dans une banque en faillite. Retour à 1 $ en 3 jours.",
+   "source": "Coin Metrics, prix quotidiens. Échelle agrandie."
+  },
+  {
+   "type": "text",
+   "kicker": "La clé",
+   "photo": null,
+   "title": "Stable, mais *grâce à quoi ?*",
+   "options": [
+    {
+     "letter": "A",
+     "label": "De l'argent en réserve",
+     "detail": "solide si les réserves le sont"
+    },
+    {
+     "letter": "B",
+     "label": "D'autres cryptos",
+     "detail": "qui peuvent chuter aussi"
+    },
+    {
+     "letter": "C",
+     "label": "Un algorithme",
+     "detail": "le cas de TerraUSD"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": null,
+   "title": "Demande *qui te rembourse.*",
+   "body": "Dans l'Union européenne, un jeton lié à une seule monnaie officielle doit être remboursable **à sa valeur, à tout moment**.",
+   "recap": {
+    "head": "Avant d'acheter, je cherche",
+    "items": [
+     "Le nom de l'émetteur",
+     "Son autorisation européenne",
+     "Ce que contiennent les réserves"
+    ]
+   },
+   "source": "Règlement européen MiCA, article 49"
+  },
+  {
+   "type": "cta",
+   "title": "« Stable » *ne veut pas dire garanti.*",
+   "body": "C'est l'étape 5 du kit **Mon Plan Valoris** : prêt à investir ? Avec la checklist feu vert.",
+   "button": "Kit gratuit en bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur le stablecoin : le protagoniste inquiet devant son téléphone au bord du canal, TerraUSD passé de 1 $ à presque zéro en mai 2022, l'USDC à 0,97 $ en mars 2023 et les 3 points à vérifier.",
+ "captions": {
+  "facebook": "Un stablecoin, c'est une crypto censée suivre le dollar : 1 jeton = 1 $. En mai 2022, l'un d'eux est tombé à presque zéro.\nLa question à poser avant d'acheter est en slide 6.\nTu savais qu'une crypto « stable » pouvait chuter comme ça ?\n\nSources : Banque des règlements internationaux, Coin Metrics, règlement européen MiCA. Aucun jeton n'est recommandé. Contenu éducatif, pas un conseil financier.\n\n#crypto #stablecoin #investir #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Stablecoin : stable, vraiment ?",
+  "tiktok": "Un stablecoin est censé valoir toujours 1 $. En mai 2022, l'un d'eux est tombé à presque zéro. Tout est en slide 6. Tu le savais ? Sources : BRI, Coin Metrics, règlement MiCA. Aucun jeton recommandé. Contenu éducatif, pas un conseil financier. #crypto #stablecoin #investir #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Banque des règlements internationaux, BIS Bulletin n° 69, 20/02/2023 : TerraUSD passé de 1 $ à presque zéro en quelques jours en mai 2022 (lu par recherche web le 01/01/2027)",
+  "U.S. Department of Justice, dossier Do Kwon : plus de 40 milliards de dollars de pertes sur UST et LUNA (lu par recherche web le 01/01/2027)",
+  "Coin Metrics, PriceUSD quotidien USDC : 0,9706 $ le 11/03/2023, 0,9989 $ le 13/03/2023, 0,9995 $ le 14/03/2023 ; réserves en partie dans une banque en faillite : Comité européen du risque systémique, 2025",
+  "Règlement (UE) 2023/1114 (MiCA), article 49 : remboursement à tout moment et à la valeur nominale (lu par recherche web le 01/01/2027)"
+ ],
+ "virality": {
+  "score": 89,
+  "detail": {
+   "retention": 22,
+   "couverture": 19,
+   "situation": 16,
+   "difference": 14,
+   "guide": 8,
+   "conformite": 10
+  },
+  "note": "Promesse connue de tous les débutants crypto, chute réelle et sourcée, question simple à retenir.",
+  "levers": [
+   "boucle ouverte",
+   "contre-pied",
+   "autorité douce",
+   "douleur et coût caché"
+  ],
+  "hook_variants": [
+   "« Ça vaudra toujours 1 $. » *Puis presque zéro.*",
+   "Une crypto « stable ». *Partie en quelques jours.*",
+   "40 milliards perdus. *Sur une crypto « stable ».*",
+   "Et si ton refuge *n'en était pas un ?*",
+   "Tu crois ton argent à l'abri. *Demande qui rembourse.*"
+  ],
+  "hook_variant_styles": [
+   "mythe",
+   "histoire",
+   "chiffre-choc",
+   "question-choc",
+   "contre-pied"
+  ],
+  "mecanismes": [
+   "Un seul graphique, un seul message",
+   "Recap à enregistrer"
+  ]
+ },
+ "spoilers": [
+  "qui te rembourse",
+  "qui rembourse"
+ ],
+ "fb": {}
+}

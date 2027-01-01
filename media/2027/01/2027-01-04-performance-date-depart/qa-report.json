@@ -1,0 +1,17 @@
+{
+ "id": "2027-01-04-performance-date-depart",
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "couverture très proche de 2026-12-28-phrase-enfance-argent (distance 5) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-28-salaire-connu-depenses-non (distance 3) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-28-imprevu-panne-voiture (distance 3) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-07-peur-investir (distance 7) : varier pose, composition ou couleur",
+  "couverture très proche de 2027-01-04-stablecoin-pas-stable (distance 8) : varier pose, composition ou couleur"
+ ],
+ "sheets": [
+  "/tmp/sp/qa/2027-01-04-performance-date-depart/feed.jpg",
+  "/tmp/sp/qa/2027-01-04-performance-date-depart/instagram-grid.jpg",
+  "/tmp/sp/qa/2027-01-04-performance-date-depart/tiktok-zones.jpg"
+ ]
+}

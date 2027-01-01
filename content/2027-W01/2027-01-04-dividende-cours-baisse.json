@@ -1,0 +1,225 @@
+{
+ "date": "2027-01-04",
+ "charte": "v8",
+ "format": "ARC",
+ "bg": "light",
+ "theme": "avant-investir",
+ "guide_error": {
+  "chapter": "kit_valoris",
+  "n": 5,
+  "title": "prêt à investir ?"
+ },
+ "id": "2027-01-04-dividende-cours-baisse",
+ "tag": "Actions · Le dividende",
+ "pillar": "bourse",
+ "serie": "acquisition",
+ "topic": "Dividende : pourquoi le cours baisse le jour du détachement (exemple fictif : 50 actions à 40 € = 2 000 €, dividende de 2 € par action = 100 €, cours 38 €, précompte mobilier 30 % = 30 €, total 1 970 €)",
+ "keywords": [
+  "dividende",
+  "date de détachement",
+  "précompte mobilier",
+  "actions",
+  "rendement"
+ ],
+ "seo": {
+  "keyword": "dividende",
+  "secondary": [
+   "action",
+   "précompte"
+  ],
+  "cluster": "investir-debutant"
+ },
+ "hook_style": "contre-pied",
+ "cta_photo": "ia-v8-dividende-part-b",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Tu reçois 100 €. *Tes actions perdent 100 €.*",
+   "subtitle": "Ce n'est pas un bug. Et presque personne ne l'explique.",
+   "visual": {
+    "type": "photo",
+    "photo": "ia-v8-dividende-part-a"
+   }
+  },
+  {
+   "type": "text",
+   "kicker": "Le mot",
+   "photo": null,
+   "title": "Ces 100 € ? *Un dividende.*",
+   "body": "Une entreprise peut verser une part de son bénéfice à ses actionnaires.",
+   "receipt": {
+    "title": "Exemple fictif",
+    "rows": [
+     [
+      "Tes actions",
+      "50"
+     ],
+     [
+      "Prix de chacune",
+      "40 €"
+     ],
+     [
+      "Dividende par action",
+      "2 €"
+     ]
+    ],
+    "total": [
+     "Tu reçois",
+     "100 €"
+    ]
+   },
+   "source": "Wikifin (définition)"
+  },
+  {
+   "type": "text",
+   "kicker": "Le jour J",
+   "photo": null,
+   "title": "Le matin même, *le prix baisse.*",
+   "book": [
+    {
+     "head": "La veille",
+     "value": "40 €",
+     "sub": "dividende inclus"
+    },
+    {
+     "head": "Le jour même",
+     "value": "38 €",
+     "sub": "dividende sorti"
+    }
+   ],
+   "body": "Les 2 € ont quitté l'entreprise. Son action vaut donc 2 € de moins.",
+   "note": "Exemple fictif. En vrai, le cours bouge aussi pour mille autres raisons."
+  },
+  {
+   "type": "text",
+   "kicker": "Le calcul",
+   "photo": null,
+   "title": "Additionne tout : *1 970 €.*",
+   "receipt": {
+    "title": "Exemple fictif · départ 2 000 €",
+    "rows": [
+     [
+      "50 actions à 38 €",
+      "1 900 €"
+     ],
+     [
+      "Dividende",
+      "+100 €"
+     ],
+     [
+      "Précompte 30 %",
+      "−30 €"
+     ]
+    ],
+    "total": [
+     "Total",
+     "1 970 €"
+    ]
+   },
+   "note": "Une partie du précompte peut se récupérer via la déclaration.",
+   "source": "Wikifin, taux de 30 % lu le 01/01/2027"
+  },
+  {
+   "type": "text",
+   "kicker": "Le piège",
+   "photo": null,
+   "title": "Acheter la veille *ne rapporte rien.*",
+   "steps": [
+    {
+     "title": "Tu achètes la veille",
+     "sub": "à 40 €"
+    },
+    {
+     "title": "Tu touches le dividende",
+     "sub": "2 €, moins 30 %"
+    },
+    {
+     "title": "Ton action vaut 38 €",
+     "sub": "et tu as payé des frais"
+    }
+   ],
+   "note": "Exemple fictif, à marché stable."
+  },
+  {
+   "type": "text",
+   "kicker": "Le déclic",
+   "photo": null,
+   "title": "Ton argent a juste *changé de poche.*",
+   "body": "Ce n'est pas un cadeau : c'est une part de ce que tu possédais déjà.",
+   "recap": {
+    "head": "À enregistrer",
+    "items": [
+     "Je regarde le total, pas le versement",
+     "Un gros dividende n'est pas un bon signe en soi",
+     "Il n'est jamais garanti"
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Regarde le gâteau. *Pas la part.*",
+   "body": "C'est l'étape 5 du kit **Mon Plan Valoris** : prêt à investir ? Guide, tableau de bord et plan 30 jours offerts.",
+   "button": "Kit gratuit : lien dans ma bio"
+  }
+ ],
+ "alt": "Carrousel VALORISLAB sur le dividende d'une action : galette dont une part est coupée dans une cuisine de Bruxelles, exemple fictif de 50 actions à 40 €, 100 € versés, cours qui passe à 38 € et total de 1 970 € après précompte.",
+ "captions": {
+  "instagram": "Un dividende de 100 € tombe sur ton compte. Le même jour, tes actions perdent 100 €.\nCe n'est pas un bug. Regarde jusqu'à la fin.\nTu le savais, toi ?\n\nBeaucoup de débutants achètent une action juste pour son dividende, sans regarder ce qui se passe le jour du versement. Ajoute le précompte, et le total surprend. Exemple fictif. Source : Wikifin. Contenu éducatif, pas un conseil financier.\n\n#bourse #dividende #investir #belgique\n\nKit gratuit : lien dans ma bio.",
+  "facebook": "Un dividende de 100 € tombe sur ton compte. Le même jour, tes actions perdent 100 €.\nCe n'est pas un bug, et le précompte s'ajoute. Le déclic est en slide 6.\nTu savais comment réagit une action ce jour-là ?\n\nExemple fictif. Source : Wikifin. Contenu éducatif, pas un conseil financier.\n\n#bourse #dividende #investir #belgique\n\nKit gratuit : lien dans ma bio.",
+  "tiktok_title": "Dividende : pourquoi ton action baisse",
+  "tiktok": "Un dividende de 100 € arrive. Le même jour, tes actions perdent 100 €. Ce n'est pas un bug : tout est en slide 6. Tu le savais, toi ? Exemple fictif. Source : Wikifin. Contenu éducatif, pas un conseil financier. #bourse #dividende #investir #belgique Kit gratuit : lien dans ma bio."
+ },
+ "sources": [
+  "Wikifin, « La fiscalité de l'épargne et des placements » : précompte mobilier de 30 % en principe sur les dividendes, montants de l'exercice d'imposition 2027 (lu le 01/01/2027) ; Wikifin, « Qu'est-ce qu'une action ? » (définition, dividende non garanti)",
+  "La finance pour tous et AMF (lus par recherche web le 01/01/2027) : au détachement, le cours baisse approximativement du montant du dividende",
+  "Calculs Python, exemple fictif : 50 × 40 = 2 000 € ; 50 × 2 = 100 € ; 50 × 38 = 1 900 € ; 30 % de 100 = 30 € ; 1 900 + 70 = 1 970 €"
+ ],
+ "virality": {
+  "score": 90,
+  "detail": {
+   "retention": 22,
+   "couverture": 19,
+   "situation": 18,
+   "difference": 13,
+   "guide": 8,
+   "conformite": 10
+  },
+  "note": "Paradoxe simple en chiffres ronds, métaphore de la galette en pleine Épiphanie, calcul complet avec le précompte.",
+  "levers": [
+   "contre-pied",
+   "boucle ouverte",
+   "douleur et coût caché",
+   "déculpabilisation"
+  ],
+  "hook_variants": [
+   "Tu reçois 100 €. *Tes actions en perdent 100.*",
+   "100 € tombent sur ton compte. *D'où viennent-ils ?*",
+   "Acheter la veille du versement. *L'erreur classique.*",
+   "Et si ce cadeau *venait de ta poche ?*",
+   "Ton action baisse ce matin. *Tout est normal.*"
+  ],
+  "hook_variant_styles": [
+   "contre-pied",
+   "histoire",
+   "erreur-commune",
+   "question-choc",
+   "scene"
+  ],
+  "mecanismes": [
+   "Ticket de caisse",
+   "Recap à enregistrer"
+  ]
+ },
+ "spoilers": [
+  "changé de poche",
+  "pas un cadeau",
+  "1 970"
+ ],
+ "fb": {},
+ "reel": {
+  "html": "kit/reels/2027-01-06-dividende-part.html",
+  "file": "media/2027/01/reels/2027-01-06-dividende-part.mp4",
+  "duration": 27.4,
+  "thumbnailOffset": 2600
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-04-stablecoin-pas-stable",
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "couverture très proche de 2026-12-14-argent-couple-non-dits (distance 3) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-28-phrase-enfance-argent (distance 5) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-21-preter-argent-proche (distance 7) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-28-salaire-connu-depenses-non (distance 5) : varier pose, composition ou couleur",
+  "couverture très proche de 2026-12-28-imprevu-panne-voiture (distance 5) : varier pose, composition ou couleur",
+  "couverture très proche de 2027-01-04-performance-date-depart (distance 8) : varier pose, composition ou couleur"
+ ],
+ "sheets": [
+  "/tmp/sp/qa/2027-01-04-stablecoin-pas-stable/feed.jpg",
+  "/tmp/sp/qa/2027-01-04-stablecoin-pas-stable/instagram-grid.jpg",
+  "/tmp/sp/qa/2027-01-04-stablecoin-pas-stable/tiktok-zones.jpg"
+ ]
+}

@@ -1,0 +1,859 @@
+{
+ "id": "2027-01-04-stablecoin-pas-stable",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2027/01/2027-01-04-stablecoin-pas-stable/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-stablecoin-peg-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 4,
+   "bytes": 313019,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 357.90625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "CRYPTO · STABLECOIN"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 574,
+     "h": 390.0625,
+     "font": 92,
+     "color": "rgb(9, 47, 41)",
+     "text": "« Ça vaudra toujours 1 $. » Puis presque zéro."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 754.5625,
+     "w": 574,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Cette crypto était vendue comme « stable »."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-stablecoin-pas-stable/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 122275,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 160.125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LE MOT"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Son nom : un stablecoin."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Une crypto conçue pour suivre une monnaie, souvent le dollar. Beaucoup"
+    },
+    {
+     "role": "body",
+     "x": 116,
+     "y": 683.84375,
+     "w": 356.078125,
+     "h": 50.390625,
+     "font": 42,
+     "color": "rgb(9, 47, 41)",
+     "text": "1 jeton = 1 $. En théorie."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 657.84375,
+     "w": 920,
+     "h": 102.390625,
+     "font": 42,
+     "color": "rgb(9, 47, 41)",
+     "text": "1 jeton = 1 $. En théorie."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-stablecoin-pas-stable/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 151536,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 183.890625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "MAI 2022"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "TerraUSD : quelques jours ont suffi."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Plus de 40 milliards de dollars perdus par les investisseurs, avec la "
+    },
+    {
+     "role": "stat",
+     "x": 897.375,
+     "y": 692.84375,
+     "w": 41.625,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "1 $"
+    },
+    {
+     "role": "stat",
+     "x": 749.015625,
+     "y": 797.84375,
+     "w": 189.984375,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "presque 0 $"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 657.84375,
+     "w": 920,
+     "h": 254,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "Avant 1 $ Quelques jours plus tard presque 0 $"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 925.84375,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(59, 77, 72)",
+     "text": "Source : Banque des règlements internationaux ; Justice américaine"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 692.84375,
+     "w": 83.59375,
+     "h": 45,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "Avant"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 797.84375,
+     "w": 337.828125,
+     "h": 45,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "Quelques jours plus tard"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-stablecoin-pas-stable/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 147223,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 207.078125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "MARS 2023"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "L'USDC aussi a été secoué."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Une partie de ses réserves était dans une banque en faillite. Retour à"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 657.84375,
+     "w": 920,
+     "h": 432.5625,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "1 $ 0,97 $ 6 mars 16 mars 2023"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 1104.40625,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(59, 77, 72)",
+     "text": "Source : Coin Metrics, prix quotidiens. Échelle agrandie."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-stablecoin-pas-stable/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 149088,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 152.875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LA CLÉ"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Stable, mais grâce à quoi ?"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "A De l'argent en réserve solide si les réserves le sont"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 656.0625,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "B D'autres cryptos qui peuvent chuter aussi"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 817.25,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "C Un algorithme le cas de TerraUSD"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 519.875,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "De l'argent en réserve"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 569.0625,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "solide si les réserves le sont"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 681.0625,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "D'autres cryptos"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 730.25,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "qui peuvent chuter aussi"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 842.25,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "Un algorithme"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 891.4375,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "le cas de TerraUSD"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-stablecoin-pas-stable/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 172089,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Demande qui te rembourse."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 144.703125,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Dans l'Union européenne, un jeton lié à une seule monnaie officielle d"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 706.078125,
+     "w": 920,
+     "h": 273,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "AVANT D'ACHETER, JE CHERCHE ✓ Le nom de l'émetteur ✓ Son autorisation "
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 993.078125,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(59, 77, 72)",
+     "text": "Source : Règlement européen MiCA, article 49"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 781.078125,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "✓ Le nom de l'émetteur"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 842.078125,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "✓ Son autorisation européenne"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 903.078125,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "✓ Ce que contiennent les réserves"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-stablecoin-pas-stable/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-stablecoin-peg-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 303628,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 568,
+     "h": 235.3125,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "« Stable » ne veut pas dire garanti."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 599.8125,
+     "w": 568,
+     "h": 140.390625,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "C'est l'étape 5 du kit Mon Plan Valoris : prêt à investir ? Avec la ch"
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 780.203125,
+     "w": 420.609375,
+     "h": 92,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Kit gratuit en bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "fb": {
+  "file": "media/2027/01/2027-01-04-stablecoin-pas-stable/fb-01.jpg",
+  "scale": 1,
+  "overflow": false,
+  "scene": "ia-v8-stablecoin-peg-a",
+  "bytes": 310905,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 357.90625,
+    "h": 52,
+    "font": 22,
+    "color": "rgb(9, 47, 41)",
+    "text": "CRYPTO · STABLECOIN"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 298,
+    "w": 574,
+    "h": 390.0625,
+    "font": 92,
+    "color": "rgb(9, 47, 41)",
+    "text": "« Ça vaudra toujours 1 $. » Puis presque zéro."
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 754.5625,
+    "w": 574,
+    "h": 96.46875,
+    "font": 36,
+    "color": "rgb(59, 77, 72)",
+    "text": "Cette crypto était vendue comme « stable »."
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 107.453125,
+    "w": 330,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(125, 91, 41)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(59, 77, 72)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

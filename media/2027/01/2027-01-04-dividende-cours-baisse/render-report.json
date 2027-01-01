@@ -1,0 +1,1009 @@
+{
+ "id": "2027-01-04-dividende-cours-baisse",
+ "charte": "v8",
+ "kit_version": "2026-12-05.1",
+ "format": "ARC",
+ "bg": "light",
+ "cover_visual": "photo",
+ "files": [
+  {
+   "file": "media/2027/01/2027-01-04-dividende-cours-baisse/feed-01.jpg",
+   "format": "feed",
+   "slide": 1,
+   "type": "cover",
+   "pose": null,
+   "scene": "ia-v8-dividende-part-a",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 3,
+   "bytes": 335681,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 394.328125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "ACTIONS · LE DIVIDENDE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 292.546875,
+     "font": 92,
+     "color": "rgb(9, 47, 41)",
+     "text": "Tu reçois 100 €. Tes actions perdent 100 €."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 657.046875,
+     "w": 920,
+     "h": 48.234375,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Ce n'est pas un bug. Et presque personne ne l'explique."
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 865.03125,
+     "y": 68,
+     "w": 158.96875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "01 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-dividende-cours-baisse/feed-02.jpg",
+   "format": "feed",
+   "slide": 2,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 143087,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 160.125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LE MOT"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Ces 100 € ? Un dividende."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Une entreprise peut verser une part de son bénéfice à ses actionnaires"
+    },
+    {
+     "role": "stat",
+     "x": 489.234375,
+     "y": 941.84375,
+     "w": 130.765625,
+     "h": 52,
+     "font": 38,
+     "color": "rgb(9, 47, 41)",
+     "text": "100 €"
+    },
+    {
+     "role": "statLabel",
+     "x": 92,
+     "y": 687.84375,
+     "w": 528,
+     "h": 45,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "EXEMPLE FICTIF"
+    },
+    {
+     "role": "statLabel",
+     "x": 92,
+     "y": 941.84375,
+     "w": 149.734375,
+     "h": 52,
+     "font": 38,
+     "color": "rgb(9, 47, 41)",
+     "text": "Tu reçois"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 657.84375,
+     "w": 600,
+     "h": 380,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "EXEMPLE FICTIF Tes actions 50 Prix de chacune 40 € Dividende par actio"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 1051.84375,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(59, 77, 72)",
+     "text": "Source : Wikifin (définition)"
+    },
+    {
+     "role": "listItem",
+     "x": 92,
+     "y": 732.84375,
+     "w": 528,
+     "h": 63,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "Tes actions 50"
+    },
+    {
+     "role": "listItem",
+     "x": 92,
+     "y": 795.84375,
+     "w": 528,
+     "h": 63,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "Prix de chacune 40 €"
+    },
+    {
+     "role": "listItem",
+     "x": 92,
+     "y": 858.84375,
+     "w": 528,
+     "h": 63,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "Dividende par action 2 €"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.265625,
+     "y": 68,
+     "w": 164.734375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "02 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-dividende-cours-baisse/feed-03.jpg",
+   "format": "feed",
+   "slide": 3,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 151671,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 194.078125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LE JOUR J"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Le matin même, le prix baisse."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Les 2 € ont quitté l'entreprise. Son action vaut donc 2 € de moins."
+    },
+    {
+     "role": "stat",
+     "x": 91,
+     "y": 740.84375,
+     "w": 378,
+     "h": 106,
+     "font": 84,
+     "color": "rgb(9, 47, 41)",
+     "text": "40 €"
+    },
+    {
+     "role": "stat",
+     "x": 563,
+     "y": 740.84375,
+     "w": 378,
+     "h": 106,
+     "font": 84,
+     "color": "rgb(9, 47, 41)",
+     "text": "38 €"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 657.84375,
+     "w": 448,
+     "h": 272,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "La veille 40 € dividende inclus"
+    },
+    {
+     "role": "card",
+     "x": 528,
+     "y": 657.84375,
+     "w": 448,
+     "h": 272,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "Le jour même 38 € dividende sorti"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 951.84375,
+     "w": 920,
+     "h": 39,
+     "font": 30,
+     "color": "rgb(59, 77, 72)",
+     "text": "Exemple fictif. En vrai, le cours bouge aussi pour mille autres raison"
+    },
+    {
+     "role": "listItem",
+     "x": 91,
+     "y": 690.84375,
+     "w": 378,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "La veille"
+    },
+    {
+     "role": "listItem",
+     "x": 91,
+     "y": 856.84375,
+     "w": 378,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "dividende inclus"
+    },
+    {
+     "role": "listItem",
+     "x": 563,
+     "y": 690.84375,
+     "w": 378,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "Le jour même"
+    },
+    {
+     "role": "listItem",
+     "x": 563,
+     "y": 856.84375,
+     "w": 378,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "dividende sorti"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.296875,
+     "y": 68,
+     "w": 164.703125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "03 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-dividende-cours-baisse/feed-04.jpg",
+   "format": "feed",
+   "slide": 4,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 141061,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 205.5625,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LE CALCUL"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Additionne tout : 1 970 €."
+    },
+    {
+     "role": "stat",
+     "x": 466.765625,
+     "y": 778.875,
+     "w": 153.234375,
+     "h": 52,
+     "font": 38,
+     "color": "rgb(9, 47, 41)",
+     "text": "1 970 €"
+    },
+    {
+     "role": "statLabel",
+     "x": 92,
+     "y": 524.875,
+     "w": 528,
+     "h": 45,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "EXEMPLE FICTIF · DÉPART 2 000 €"
+    },
+    {
+     "role": "statLabel",
+     "x": 92,
+     "y": 778.875,
+     "w": 86.578125,
+     "h": 52,
+     "font": 38,
+     "color": "rgb(9, 47, 41)",
+     "text": "Total"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 600,
+     "h": 380,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "EXEMPLE FICTIF · DÉPART 2 000 € 50 actions à 38 € 1 900 € Dividende +1"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 896.875,
+     "w": 920,
+     "h": 39,
+     "font": 30,
+     "color": "rgb(59, 77, 72)",
+     "text": "Une partie du précompte peut se récupérer via la déclaration."
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 949.875,
+     "w": 920,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(59, 77, 72)",
+     "text": "Source : Wikifin, taux de 30 % lu le 01/01/2027"
+    },
+    {
+     "role": "listItem",
+     "x": 92,
+     "y": 569.875,
+     "w": 528,
+     "h": 63,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "50 actions à 38 € 1 900 €"
+    },
+    {
+     "role": "listItem",
+     "x": 92,
+     "y": 632.875,
+     "w": 528,
+     "h": 63,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "Dividende +100 €"
+    },
+    {
+     "role": "listItem",
+     "x": 92,
+     "y": 695.875,
+     "w": 528,
+     "h": 63,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "Précompte 30 % −30 €"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 857.5,
+     "y": 68,
+     "w": 166.5,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "04 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-dividende-cours-baisse/feed-05.jpg",
+   "format": "feed",
+   "slide": 5,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 155600,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 180.8125,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LE PIÈGE"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Acheter la veille ne rapporte rien."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 494.875,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "1 Tu achètes la veille à 40 €"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 656.0625,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "2 Tu touches le dividende 2 €, moins 30 %"
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 817.25,
+     "w": 920,
+     "h": 139.1875,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "3 Ton action vaut 38 € et tu as payé des frais"
+    },
+    {
+     "role": "note",
+     "x": 56,
+     "y": 978.4375,
+     "w": 920,
+     "h": 39,
+     "font": 30,
+     "color": "rgb(59, 77, 72)",
+     "text": "Exemple fictif, à marché stable."
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 519.875,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "Tu achètes la veille"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 569.0625,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "à 40 €"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 681.0625,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "Tu touches le dividende"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 730.25,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "2 €, moins 30 %"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 842.25,
+     "w": 732.5,
+     "h": 43.1875,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "Ton action vaut 38 €"
+    },
+    {
+     "role": "listItem",
+     "x": 212.5,
+     "y": 891.4375,
+     "w": 732.5,
+     "h": 40,
+     "font": 32,
+     "color": "rgb(59, 77, 72)",
+     "text": "et tu as payé des frais"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 859.21875,
+     "y": 68,
+     "w": 164.78125,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "05 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-dividende-cours-baisse/feed-06.jpg",
+   "format": "feed",
+   "slide": 6,
+   "type": "text",
+   "pose": null,
+   "scene": null,
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 160624,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 199.421875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LE DÉCLIC"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Ton argent a juste changé de poche."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 96.46875,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "Ce n'est pas un cadeau : c'est une part de ce que tu possédais déjà."
+    },
+    {
+     "role": "card",
+     "x": 56,
+     "y": 657.84375,
+     "w": 920,
+     "h": 273,
+     "font": 16,
+     "color": "rgb(9, 47, 41)",
+     "text": "À ENREGISTRER ✓ Je regarde le total, pas le versement ✓ Un gros divide"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 732.84375,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "✓ Je regarde le total, pas le versement"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 793.84375,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "✓ Un gros dividende n'est pas un bon signe en soi"
+    },
+    {
+     "role": "listItem",
+     "x": 93,
+     "y": 854.84375,
+     "w": 846,
+     "h": 45,
+     "font": 36,
+     "color": "rgb(9, 47, 41)",
+     "text": "✓ Il n'est jamais garanti"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 858.515625,
+     "y": 68,
+     "w": 165.484375,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "06 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  },
+  {
+   "file": "media/2027/01/2027-01-04-dividende-cours-baisse/feed-07.jpg",
+   "format": "feed",
+   "slide": 7,
+   "type": "cta",
+   "pose": null,
+   "scene": "ia-v8-dividende-part-b",
+   "note": null,
+   "scale": 1,
+   "overflow": false,
+   "title_lines": 2,
+   "bytes": 333198,
+   "W": 1080,
+   "H": 1350,
+   "boxes": [
+    {
+     "role": "kicker",
+     "x": 56,
+     "y": 212,
+     "w": 279.21875,
+     "h": 52,
+     "font": 22,
+     "color": "rgb(9, 47, 41)",
+     "text": "LA CONCLUSION"
+    },
+    {
+     "role": "title",
+     "x": 56,
+     "y": 298,
+     "w": 920,
+     "h": 156.875,
+     "font": 74,
+     "color": "rgb(9, 47, 41)",
+     "text": "Regarde le gâteau. Pas la part."
+    },
+    {
+     "role": "lead",
+     "x": 56,
+     "y": 521.375,
+     "w": 920,
+     "h": 93.59375,
+     "font": 36,
+     "color": "rgb(59, 77, 72)",
+     "text": "C'est l'étape 5 du kit Mon Plan Valoris : prêt à investir ? Guide, tab"
+    },
+    {
+     "role": "button",
+     "x": 56,
+     "y": 654.96875,
+     "w": 610.53125,
+     "h": 92,
+     "font": 38,
+     "color": "rgb(250, 246, 239)",
+     "text": "Kit gratuit : lien dans ma bio"
+    },
+    {
+     "role": "brand",
+     "x": 201.5,
+     "y": 107.453125,
+     "w": 330,
+     "h": 28,
+     "font": 22,
+     "color": "rgb(125, 91, 41)",
+     "text": "Finance Belgique"
+    },
+    {
+     "role": "count",
+     "x": 860.828125,
+     "y": 68,
+     "w": 163.171875,
+     "h": 64,
+     "font": 30,
+     "color": "rgb(9, 47, 41)",
+     "text": "07 / 07"
+    },
+    {
+     "role": "disclaimer",
+     "x": 56,
+     "y": 1141,
+     "w": 542.09375,
+     "h": 33,
+     "font": 20,
+     "color": "rgb(59, 77, 72)",
+     "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+    }
+   ],
+   "hero": null
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "fb": {
+  "file": "media/2027/01/2027-01-04-dividende-cours-baisse/fb-01.jpg",
+  "scale": 1,
+  "overflow": false,
+  "scene": "ia-v8-dividende-part-a",
+  "bytes": 332298,
+  "W": 1080,
+  "H": 1350,
+  "boxes": [
+   {
+    "role": "kicker",
+    "x": 56,
+    "y": 212,
+    "w": 394.328125,
+    "h": 52,
+    "font": 22,
+    "color": "rgb(9, 47, 41)",
+    "text": "ACTIONS · LE DIVIDENDE"
+   },
+   {
+    "role": "title",
+    "x": 56,
+    "y": 298,
+    "w": 920,
+    "h": 292.546875,
+    "font": 92,
+    "color": "rgb(9, 47, 41)",
+    "text": "Tu reçois 100 €. Tes actions perdent 100 €."
+   },
+   {
+    "role": "lead",
+    "x": 56,
+    "y": 657.046875,
+    "w": 920,
+    "h": 48.234375,
+    "font": 36,
+    "color": "rgb(59, 77, 72)",
+    "text": "Ce n'est pas un bug. Et presque personne ne l'explique."
+   },
+   {
+    "role": "brand",
+    "x": 201.5,
+    "y": 107.453125,
+    "w": 330,
+    "h": 28,
+    "font": 22,
+    "color": "rgb(125, 91, 41)",
+    "text": "Finance Belgique"
+   },
+   {
+    "role": "disclaimer",
+    "x": 56,
+    "y": 1141,
+    "w": 542.09375,
+    "h": 33,
+    "font": 20,
+    "color": "rgb(59, 77, 72)",
+    "text": "valorislab.be · Contenu éducatif, pas un conseil financier"
+   }
+  ]
+ }
+}

@@ -1858,6 +1858,60 @@
    "content_id": "v8-reel-bitcoin-b",
    "reference": true,
    "note": "scène pour Reel Instagram"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "ia-v8-performance-date-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-performance-date-a",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "ia-v8-performance-date-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-performance-date-b",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "ia-v8-dividende-part-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-dividende-part-a",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "ia-v8-dividende-part-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-dividende-part-b",
+   "reference": false,
+   "note": "charte v8 premium Bruxelles"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "ia-v8-stablecoin-peg-a",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-stablecoin-peg-a",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "ia-v8-stablecoin-peg-b",
+   "generations": 1,
+   "status": "ok",
+   "content_id": "v8-stablecoin-peg-b",
+   "reference": true,
+   "note": "charte v8 premium Bruxelles"
   }
  ]
 }
